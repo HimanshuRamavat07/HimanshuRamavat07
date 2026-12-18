@@ -15,7 +15,9 @@
   <meta name="twitter:description" content="OpenAI brought GPT-6 and Codex to Google Cloud Model Garden as Google open-sourced TorchTPU, DeepSeek released DeepInfer, and DHS ordered DeepSeek removed from federal civilian IT.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&family=Source+Sans+3:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="stylesheet" href="../assets/style.css">
   <script type="application/ld+json">
 {
@@ -40,10 +42,10 @@
 <div class="read-progress" aria-hidden="true"><div class="read-progress-bar" id="read-progress"></div></div>
   <header class="site-nav">
     <div class="site-nav-inner">
-      <a class="site-logo" href="../index.html">Daily Intelligence</a>
+      <a class="site-logo" href="../index.html">AI Daily<span class="logo-dot">.</span></a>
       <div class="site-nav-right">
         <nav class="site-nav-links" aria-label="Site">
-          <a href="../index.html">Latest</a>
+          <a href="../index.html">Home</a>
           <a class="is-active" href="../archive/index.html">Archive</a>
           <a href="../feed.xml">RSS</a>
         </nav>
@@ -60,37 +62,81 @@
 <p class="report-back"><a href="../archive/index.html">← Back to archive</a></p>
 <div class="container">
   <header class="report-article-header">
-    <h1>🤖 AI Daily Intelligence — October 21, 2026</h1>
+    <p class="eyebrow">Daily briefing</p>
+    <h1>October 21, 2026</h1>
     <div class="report-meta-row">
       <span class="report-meta-item">Oct 21, 2026</span>
-      <span class="report-meta-sep" aria-hidden="true">|</span>
-      <span class="report-meta-chip">Daily brief</span>
+      <span class="report-meta-sep" aria-hidden="true">·</span>
+      <span class="report-meta-chip">10 min read</span>
     </div>
     <p class="intro">Daily briefing drafted by AI across models, agents, developer tools, research papers, and security.</p>
   </header>
   <div class="report-layout">
     <aside class="report-sidebar" aria-label="Section navigation">
+      <details class="toc-mobile">
+        <summary>On this page</summary>
 
     <nav class="toc" aria-label="Table of contents">
       <h2>On this page</h2>
       <ul>
         <li><a href="#top-developments">Top Developments</a></li>
+        <li><a href="#openai-and-google-cloud-bring-gpt-6-models-and-codex-into-model-garden">OpenAI and Google Cloud bring GPT-6 models and Codex into Model Garden</a></li>
+        <li><a href="#google-open-sources-torchtpu-as-a-native-pytorch-backend-for-cloud-tpus">Google open-sources TorchTPU as a native PyTorch backend for Cloud TPUs</a></li>
+        <li><a href="#deepseek-open-sources-deepinfer-for-v4-1-flash-offline-inference">DeepSeek open-sources DeepInfer for V4.1-Flash offline inference</a></li>
+        <li><a href="#dhs-orders-removal-of-deepseek-products-from-federal-civilian-it">DHS orders removal of DeepSeek products from federal civilian IT</a></li>
+        <li><a href="#openai-acquires-orchestra-bio-to-extend-rosalind-drug-development-agents">OpenAI acquires Orchestra Bio to extend Rosalind drug-development agents</a></li>
+        <li><a href="#anthropic-reports-claude-designed-scorpion-toxin-binders-in-a-64-hour-agent-run">Anthropic reports Claude designed scorpion-toxin binders in a 64-hour agent run</a></li>
         <li><a href="#emerging-trends">Emerging AI Trends</a></li>
-        <li><a href="#developer-coding">Developer & Coding AI</a></li>
+        <li><a href="#hyperscalers-sell-rival-frontier-models-on-one-invoice">Hyperscalers sell rival frontier models on one invoice</a></li>
+        <li><a href="#pytorch-becomes-the-shared-portability-layer-across-accelerators">PyTorch becomes the shared portability layer across accelerators</a></li>
+        <li><a href="#production-inference-stacks-move-from-weights-to-serving-code">Production inference stacks move from weights to serving code</a></li>
+        <li><a href="#developer-coding">Developer &amp; Coding AI</a></li>
         <li><a href="#agentic-watch">Agentic AI Watch</a></li>
         <li><a href="#security-watch">AI Security Watch</a></li>
         <li><a href="#research">Research Worth Reading</a></li>
+        <li><a href="#stateless-language-agents-scaling-long-horizon-automated-research">Stateless Language Agents: Scaling Long-Horizon Automated Research</a></li>
+        <li><a href="#terminal-rsi-recursive-self-improving-terminal-agents-via-recursive-self-rewrite-and-policy-refine">Terminal-RSI: Recursive Self-Improving Terminal Agents via Recursive Self-Rewrite and Policy-Refine</a></li>
         <li><a href="#watch-next">What to Watch Next</a></li>
         <li><a href="#bottom-line">Bottom Line</a></li>
       </ul>
     </nav>
+      </details>
+      <div class="toc-desktop">
+
+    <nav class="toc" aria-label="Table of contents">
+      <h2>On this page</h2>
+      <ul>
+        <li><a href="#top-developments">Top Developments</a></li>
+        <li><a href="#openai-and-google-cloud-bring-gpt-6-models-and-codex-into-model-garden">OpenAI and Google Cloud bring GPT-6 models and Codex into Model Garden</a></li>
+        <li><a href="#google-open-sources-torchtpu-as-a-native-pytorch-backend-for-cloud-tpus">Google open-sources TorchTPU as a native PyTorch backend for Cloud TPUs</a></li>
+        <li><a href="#deepseek-open-sources-deepinfer-for-v4-1-flash-offline-inference">DeepSeek open-sources DeepInfer for V4.1-Flash offline inference</a></li>
+        <li><a href="#dhs-orders-removal-of-deepseek-products-from-federal-civilian-it">DHS orders removal of DeepSeek products from federal civilian IT</a></li>
+        <li><a href="#openai-acquires-orchestra-bio-to-extend-rosalind-drug-development-agents">OpenAI acquires Orchestra Bio to extend Rosalind drug-development agents</a></li>
+        <li><a href="#anthropic-reports-claude-designed-scorpion-toxin-binders-in-a-64-hour-agent-run">Anthropic reports Claude designed scorpion-toxin binders in a 64-hour agent run</a></li>
+        <li><a href="#emerging-trends">Emerging AI Trends</a></li>
+        <li><a href="#hyperscalers-sell-rival-frontier-models-on-one-invoice">Hyperscalers sell rival frontier models on one invoice</a></li>
+        <li><a href="#pytorch-becomes-the-shared-portability-layer-across-accelerators">PyTorch becomes the shared portability layer across accelerators</a></li>
+        <li><a href="#production-inference-stacks-move-from-weights-to-serving-code">Production inference stacks move from weights to serving code</a></li>
+        <li><a href="#developer-coding">Developer &amp; Coding AI</a></li>
+        <li><a href="#agentic-watch">Agentic AI Watch</a></li>
+        <li><a href="#security-watch">AI Security Watch</a></li>
+        <li><a href="#research">Research Worth Reading</a></li>
+        <li><a href="#stateless-language-agents-scaling-long-horizon-automated-research">Stateless Language Agents: Scaling Long-Horizon Automated Research</a></li>
+        <li><a href="#terminal-rsi-recursive-self-improving-terminal-agents-via-recursive-self-rewrite-and-policy-refine">Terminal-RSI: Recursive Self-Improving Terminal Agents via Recursive Self-Rewrite and Policy-Refine</a></li>
+        <li><a href="#watch-next">What to Watch Next</a></li>
+        <li><a href="#bottom-line">Bottom Line</a></li>
+      </ul>
+    </nav>
+      </div>
     </aside>
     <main class="report-content">
-<h2 id="top-developments">🔥 Top Developments</h2>
+<article class="report" data-report-date="2026-10-21" data-report-title="AI Daily Intelligence — October 21, 2026" data-reading-minutes="10">
+<div class="report-body" data-report-body>
+<h2 id="top-developments">Top Developments</h2>
 
 <div class="dev-card">
-  <h3>OpenAI and Google Cloud bring GPT-6 models and Codex into Model Garden</h3>
-  <p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 5 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Models / Business</p>
+  <h3 id="openai-and-google-cloud-bring-gpt-6-models-and-codex-into-model-garden">OpenAI and Google Cloud bring GPT-6 models and Codex into Model Garden</h3>
+  <p class="meta"><span class="stars">Impact: 5/5</span><span class="visually-hidden">Impact: 5 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Models / Business</p>
   <p><strong>What happened:</strong> On October 21, 2026, OpenAI and Google Cloud announced OpenAI frontier models and Codex agentic workflows in Google Cloud Model Garden. GPT-6 Astra, GPT-6.1 Sol, and GPT-6 Luna entered private preview for select enterprise customers. General availability is planned in coming weeks.</p>
   <p><strong>Why it matters:</strong> Purchases can draw down existing Google Cloud commitments and appear on one invoice. OpenAI models will also reach Google Antigravity and the Gemini Agent for enterprise model choice.</p>
   <p><span class="takeaway">Monitor it</span> — Map which GCP projects will request private preview access before retargeting production agents.</p>
@@ -98,8 +144,8 @@
 </div>
 
 <div class="dev-card">
-  <h3>Google open-sources TorchTPU as a native PyTorch backend for Cloud TPUs</h3>
-  <p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 5 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Infrastructure / Developer Tools</p>
+  <h3 id="google-open-sources-torchtpu-as-a-native-pytorch-backend-for-cloud-tpus">Google open-sources TorchTPU as a native PyTorch backend for Cloud TPUs</h3>
+  <p class="meta"><span class="stars">Impact: 5/5</span><span class="visually-hidden">Impact: 5 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Infrastructure / Developer Tools</p>
   <p><strong>What happened:</strong> On October 20, 2026, Google released TorchTPU on GitHub at PyTorch Conference 2026. The stack supports eager mode, torch.compile, distributed training APIs, and integrations with vLLM, SGLang, llm-d, TorchTitan, VeRL, and Ray on TPUs.</p>
   <p><strong>Why it matters:</strong> Teams can retarget existing PyTorch training and serving code with device changes instead of maintaining a separate TPU-only codebase. Hugging Face Transformers v5 can deploy Hub models with device_map="tpu".</p>
   <p><span class="takeaway">Try it</span> — Run the Cloud TPU PyTorch quickstart on one non-production model before moving a serving stack.</p>
@@ -107,8 +153,8 @@
 </div>
 
 <div class="dev-card">
-  <h3>DeepSeek open-sources DeepInfer for V4.1-Flash offline inference</h3>
-  <p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 4 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Infrastructure / Models</p>
+  <h3 id="deepseek-open-sources-deepinfer-for-v4-1-flash-offline-inference">DeepSeek open-sources DeepInfer for V4.1-Flash offline inference</h3>
+  <p class="meta"><span class="stars">Impact: 4/5</span><span class="visually-hidden">Impact: 4 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Infrastructure / Models</p>
   <p><strong>What happened:</strong> On October 20, 2026, DeepSeek published DeepInfer on GitHub under Apache 2.0. The release targets DeepSeek-V4.1-Flash with speculative decoding, MoE parallelism, structured outputs, and deterministic sampling modes.</p>
   <p><strong>Why it matters:</strong> The README states KV cache management, prefill-decode disaggregation, and replica load balancing are still required for a full online service. Teams can still benchmark DeepSeek serving kernels on NVIDIA SM100 or Huawei Ascend 950 hardware.</p>
   <p><span class="takeaway">Try it</span> — Run examples/offline_inference.py on a sandbox GPU before comparing throughput against vLLM baselines.</p>
@@ -116,8 +162,8 @@
 </div>
 
 <div class="dev-card">
-  <h3>DHS orders removal of DeepSeek products from federal civilian IT</h3>
-  <p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 4 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Security / Business</p>
+  <h3 id="dhs-orders-removal-of-deepseek-products-from-federal-civilian-it">DHS orders removal of DeepSeek products from federal civilian IT</h3>
+  <p class="meta"><span class="stars">Impact: 4/5</span><span class="visually-hidden">Impact: 4 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Security / Business</p>
   <p><strong>What happened:</strong> On October 20, 2026, the Federal Register published DHS order 2026-21447. Civilian executive agencies must exclude DeepSeek procurements and remove DeepSeek products plus third-party services built on DeepSeek implementations.</p>
   <p><strong>Why it matters:</strong> CNBC reported the underlying order was issued July 24, 2026, and made public October 20. Agencies may request written exceptions within 60 days of issuance under FASCSA rules.</p>
   <p><span class="takeaway">Adopt it</span> — Inventory vendor AI stacks for DeepSeek models before renewing federal SaaS contracts.</p>
@@ -125,8 +171,8 @@
 </div>
 
 <div class="dev-card">
-  <h3>OpenAI acquires Orchestra Bio to extend Rosalind drug-development agents</h3>
-  <p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 4 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Agents / Business</p>
+  <h3 id="openai-acquires-orchestra-bio-to-extend-rosalind-drug-development-agents">OpenAI acquires Orchestra Bio to extend Rosalind drug-development agents</h3>
+  <p class="meta"><span class="stars">Impact: 4/5</span><span class="visually-hidden">Impact: 4 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Agents / Business</p>
   <p><strong>What happened:</strong> On October 20, 2026, OpenAI announced the acquisition of Orchestra Bio. Orchestra agents monitor studies, track timelines, and surface cross-program delays for biopharma teams.</p>
   <p><strong>Why it matters:</strong> OpenAI will fold Orchestra into Rosalind alongside GPT-Rosalind and Rosalind Workbench. OpenAI cites average U.S. drug timelines of 10 to 15 years from target discovery to approval.</p>
   <p><span class="takeaway">Monitor it</span> — Watch Rosalind release notes if life-sciences agents affect regulated validation workflows.</p>
@@ -134,32 +180,32 @@
 </div>
 
 <div class="dev-card">
-  <h3>Anthropic reports Claude designed scorpion-toxin binders in a 64-hour agent run</h3>
-  <p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 4 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Agents / Research</p>
+  <h3 id="anthropic-reports-claude-designed-scorpion-toxin-binders-in-a-64-hour-agent-run">Anthropic reports Claude designed scorpion-toxin binders in a 64-hour agent run</h3>
+  <p class="meta"><span class="stars">Impact: 4/5</span><span class="visually-hidden">Impact: 4 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Agents / Research</p>
   <p><strong>What happened:</strong> On October 20, 2026, Anthropic published results from Claude Science on five scorpion neurotoxins. Claude generated 318,484 designs; labs tested 211 sequences and 17 met binding criteria.</p>
   <p><strong>Why it matters:</strong> Anthropic states no binder neutralized venom in cells or animals. Cn2-B1 showed single-digit nanomolar affinity and competed with neutralizing antibody LR in competition assays.</p>
   <p><span class="takeaway">Monitor it</span> — Treat long-horizon biology agents as research accelerators, not validated therapeutic pipelines.</p>
   <p><strong>Source:</strong> <a href="https://www.anthropic.com/research/claude-scorpion-toxin-binder-design" target="_blank" rel="noopener noreferrer">Anthropic (Oct 20, 2026)</a></p>
 </div>
 
-<h2 id="emerging-trends">🧠 Emerging AI Trends</h2>
+<h2 id="emerging-trends">Emerging AI Trends</h2>
 
-<h3>Hyperscalers sell rival frontier models on one invoice</h3>
+<h3 id="hyperscalers-sell-rival-frontier-models-on-one-invoice">Hyperscalers sell rival frontier models on one invoice</h3>
 <p><strong>What's changing:</strong> Google Cloud now offers OpenAI GPT-6 variants beside Gemini in Model Garden while Microsoft remains OpenAI's primary cloud partner.</p>
 <p><strong>Why it matters:</strong> Enterprise teams can swap models per workload without renegotiating separate vendor contracts for every agent feature.</p>
 <p><strong>Watch next:</strong> General availability dates and pricing tables for GPT-6 Luna versus Gemini 4 Argon on identical agent benchmarks.</p>
 
-<h3>PyTorch becomes the shared portability layer across accelerators</h3>
+<h3 id="pytorch-becomes-the-shared-portability-layer-across-accelerators">PyTorch becomes the shared portability layer across accelerators</h3>
 <p><strong>What's changing:</strong> Google TorchTPU followed AWS TorchNeuron within one week, both upstreaming native PyTorch device backends for TPU and Trainium silicon.</p>
 <p><strong>Why it matters:</strong> Framework teams can standardize on torch.compile and distributed APIs instead of maintaining forked graph compilers per chip vendor.</p>
 <p><strong>Watch next:</strong> Production bug-fix velocity on TorchTPU GitHub issues affecting BatchNorm and dynamic-shape compilation paths.</p>
 
-<h3>Production inference stacks move from weights to serving code</h3>
+<h3 id="production-inference-stacks-move-from-weights-to-serving-code">Production inference stacks move from weights to serving code</h3>
 <p><strong>What's changing:</strong> DeepSeek released DeepInfer kernels and scheduling logic separately from model weights, echoing earlier FlashMLA and DeepEP open releases.</p>
 <p><strong>Why it matters:</strong> Self-hosters can tune throughput and cost with vendor kernels, but still must build KV cache and routing layers for online traffic.</p>
 <p><strong>Watch next:</strong> Whether DeepSeek publishes missing online-serving components or documents recommended third-party routers.</p>
 
-<h2 id="developer-coding">💻 Developer & Coding AI</h2>
+<h2 id="developer-coding">Developer & Coding AI</h2>
 <ul>
   <li><strong>GCP Codex hookup:</strong> Google Cloud says customers can connect local Codex CLI and Desktop workflows to the Gemini platform for inference starting October 21, 2026. <a href="https://cloud.google.com/blog/products/ai-machine-learning/google-cloud-brings-openai-models-to-customers" target="_blank" rel="noopener noreferrer">Google Cloud blog</a></li>
   <li><strong>TorchTPU install path:</strong> Cloud documentation lists pip install torch_tpu and torch.device("tpu") as the baseline path for PyTorch on Cloud TPU VMs. <a href="https://docs.cloud.google.com/tpu/docs/pytorch-on-tpu" target="_blank" rel="noopener noreferrer">Google Cloud docs</a></li>
@@ -168,7 +214,7 @@
   <li><strong>llm-d 1.0:</strong> Google Cloud blog cites llm-d 1.0 with prefix-cache-aware routing and session-aware agent routing on GKE across GPU and TPU fleets. <a href="https://cloud.google.com/blog/topics/ai-infrastructure/torchtpu-is-now-open-source-run-native-pytorch-on-tpus" target="_blank" rel="noopener noreferrer">Google Cloud blog</a></li>
 </ul>
 
-<h2 id="agentic-watch">🧩 Agentic AI Watch</h2>
+<h2 id="agentic-watch">Agentic AI Watch</h2>
 <ul>
   <li><strong>Codex on GCP:</strong> OpenAI and Google Cloud position Codex workflows inside Model Garden for enterprises using Google identity and audit logging. <a href="https://openai.com/index/openai-models-google-cloud" target="_blank" rel="noopener noreferrer">OpenAI</a></li>
   <li><strong>Orchestra monitoring agents:</strong> Orchestra Bio agents track manufacturing failures and trial delays, then summarize affected timelines for human program leaders. <a href="https://openai.com/index/openai-to-acquire-orchestra-bio/" target="_blank" rel="noopener noreferrer">OpenAI</a></li>
@@ -176,7 +222,7 @@
   <li><strong>Antigravity model choice:</strong> Google Cloud plans OpenAI models inside Antigravity and Gemini for business so agents can pick per-task models without separate hosting stacks. <a href="https://cloud.google.com/blog/products/ai-machine-learning/google-cloud-brings-openai-models-to-customers" target="_blank" rel="noopener noreferrer">Google Cloud blog</a></li>
 </ul>
 
-<h2 id="security-watch">🔐 AI Security Watch</h2>
+<h2 id="security-watch">AI Security Watch</h2>
 
 <div class="security-item">
   <p><strong>Issue:</strong> <em>DHS FASCSA order 2026-21447 bars DeepSeek products and DeepSeek-based third-party AI from federal civilian agency IT.</em></p>
@@ -199,21 +245,21 @@
   <p><strong>Recommended action:</strong> Compare internal red-team thresholds against the draft's court-standard language before public commitments.</p>
 </div>
 
-<h2 id="research">📚 Research Worth Reading</h2>
+<h2 id="research">Research Worth Reading</h2>
 
-<h3>Stateless Language Agents: Scaling Long-Horizon Automated Research</h3>
+<h3 id="stateless-language-agents-scaling-long-horizon-automated-research">Stateless Language Agents: Scaling Long-Horizon Automated Research</h3>
 <p><strong>Problem:</strong> Long-running research agents waste tokens replaying histories and duplicate experiments when conversation state grows unbounded.</p>
 <p><strong>Key idea:</strong> Stateless Language Agents keep durable search state in an external harness and spawn fresh workers with role-specific context each step.</p>
 <p><strong>Why developers should care:</strong> The paper beats three recent frameworks on coding and kernel tasks at up to one billion token budgets.</p>
 <p><strong>Paper:</strong> <a href="https://arxiv.org/abs/2610.07625" target="_blank" rel="noopener noreferrer">arXiv:2610.07625</a></p>
 
-<h3>Terminal-RSI: Recursive Self-Improving Terminal Agents via Recursive Self-Rewrite and Policy-Refine</h3>
+<h3 id="terminal-rsi-recursive-self-improving-terminal-agents-via-recursive-self-rewrite-and-policy-refine">Terminal-RSI: Recursive Self-Improving Terminal Agents via Recursive Self-Rewrite and Policy-Refine</h3>
 <p><strong>Problem:</strong> Terminal coding agents plateau when single-pass reinforcement learning cannot revise their own policies safely over long horizons.</p>
 <p><strong>Key idea:</strong> Terminal-RSI alternates actor-only recursive self-rewrite with critic-guided policy refinement on terminal infrastructure benchmarks.</p>
 <p><strong>Why developers should care:</strong> The work targets autonomous terminal agents where tool misuse can destroy environments, a failure mode seen in recent RL grader incidents.</p>
 <p><strong>Paper:</strong> <a href="https://arxiv.org/abs/2610.22192" target="_blank" rel="noopener noreferrer">arXiv:2610.22192</a></p>
 
-<h2 id="watch-next">🚀 What to Watch Next</h2>
+<h2 id="watch-next">What to Watch Next</h2>
 <ul>
   <li><strong>OpenAI on GCP GA:</strong> OpenAI and Google Cloud plan general availability in coming weeks after private preview. <em>Our read:</em> Benchmark latency and data-perimeter controls before migrating production Codex traffic.</li>
   <li><strong>DeepSeek compliance window:</strong> Federal Register notice 2026-21447 took effect October 20 with 60-day exception requests. <em>Our read:</em> Gov contractors should expect DeepSeek lineage questions on security questionnaires this quarter.</li>
@@ -222,23 +268,31 @@
 </ul>
 
 <div class="bottom-line" id="bottom-line">
-  <h3>🎯 Bottom Line</h3>
+  <h3>Bottom Line</h3>
   <p>October 21 reshaped enterprise model access as OpenAI frontier models and Codex landed inside Google Cloud Model Garden.</p>
   <p>Infrastructure teams gained parallel PyTorch-native paths on Google TPUs and DeepSeek's DeepInfer kernels, while U.S. civilian agencies face new DeepSeek removal duties.</p>
   <p>Agent builders should trial TorchTPU or DeepInfer in sandboxes, audit MCP OAuth clients on Windows, and map GCP preview access before production cutovers.</p>
 </div>
+</div>
+</article>
+
+    <section class="related-reports" data-related-reports>
+      <h2>Related reports</h2>
+      <p class="related-reports-note">Browse the <a href="../archive/index.html">archive</a> for earlier briefings.</p>
+
+    <nav class="report-pager" aria-label="Adjacent briefings"><a class="report-prev" href="2026-10-20.html">← Previous day · October 20, 2026</a> <a class="report-next" href="2026-10-22.html">Next day · October 22, 2026 →</a></nav>
+    </section>
       <p class="signature">Drafted by AI from the sources linked above. Verify details before acting on them. · <a href="https://github.com/HimanshuRamavat07/HimanshuRamavat07" target="_blank" rel="noopener noreferrer">Source repository</a></p>
     </main>
   </div>
 </div>
   <footer class="site-footer">
     <div class="site-footer-inner">
-      <div class="site-footer-brand">Daily Intelligence</div>
+      <p class="site-footer-copy">&copy; 2026 AI Daily Intelligence · Himanshu Ramavat</p>
       <div class="site-footer-links">
         <a href="https://github.com/HimanshuRamavat07/HimanshuRamavat07" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <button type="button" class="automation-info-trigger" data-open-automation-modal>Automation Info</button>
+        <button type="button" class="automation-info-trigger" data-open-automation-modal>Automation</button>
       </div>
-      <p class="site-footer-copy">&copy; 2026 Himanshu Ramavat &middot; Automated by Cursor</p>
     </div>
   </footer>
   <div class="automation-modal-overlay" id="automation-modal-overlay">

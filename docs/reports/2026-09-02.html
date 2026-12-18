@@ -15,7 +15,9 @@
   <meta name="twitter:description" content="OpenAI Astra hits Critical cyber threshold; Anthropic Fable 5.1 cuts agent costs 45%; Google Gemini 3.8 Flash may launch today; Assistant shutdown in 48 hours.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&family=Source+Sans+3:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="stylesheet" href="../assets/style.css">
   <script type="application/ld+json">
 {
@@ -40,10 +42,10 @@
 <div class="read-progress" aria-hidden="true"><div class="read-progress-bar" id="read-progress"></div></div>
   <header class="site-nav">
     <div class="site-nav-inner">
-      <a class="site-logo" href="../index.html">Daily Intelligence</a>
+      <a class="site-logo" href="../index.html">AI Daily<span class="logo-dot">.</span></a>
       <div class="site-nav-right">
         <nav class="site-nav-links" aria-label="Site">
-          <a href="../index.html">Latest</a>
+          <a href="../index.html">Home</a>
           <a class="is-active" href="../archive/index.html">Archive</a>
           <a href="../feed.xml">RSS</a>
         </nav>
@@ -60,37 +62,81 @@
 <p class="report-back"><a href="../archive/index.html">← Back to archive</a></p>
 <div class="container">
   <header class="report-article-header">
-    <h1>🤖 AI Daily Intelligence — September 02, 2026</h1>
+    <p class="eyebrow">Daily briefing</p>
+    <h1>September 02, 2026</h1>
     <div class="report-meta-row">
       <span class="report-meta-item">Sep 02, 2026</span>
-      <span class="report-meta-sep" aria-hidden="true">|</span>
-      <span class="report-meta-chip">Daily brief</span>
+      <span class="report-meta-sep" aria-hidden="true">·</span>
+      <span class="report-meta-chip">10 min read</span>
     </div>
-    <p class="intro">Daily AI-generated briefing summarizing model releases, developer tooling, infrastructure updates, and security disclosures without manual review.</p>
+    <p class="intro">Daily briefing drafted by AI across models, agents, developer tools, research papers, and security.</p>
   </header>
   <div class="report-layout">
     <aside class="report-sidebar" aria-label="Section navigation">
+      <details class="toc-mobile">
+        <summary>On this page</summary>
 
     <nav class="toc" aria-label="Table of contents">
       <h2>On this page</h2>
       <ul>
         <li><a href="#top-developments">Top Developments</a></li>
+        <li><a href="#openai-designates-astra-as-its-first-critical-cyber-capability-model-limited-release-planned-soon">OpenAI designates Astra as its first “Critical” cyber-capability model — limited release planned soon</a></li>
+        <li><a href="#anthropic-ships-claude-fable-5-1-and-mythos-5-1-75-cheaper-cache-reads-fewer-refusals-enterprise-frontier-safeguards">Anthropic ships Claude Fable 5.1 and Mythos 5.1 — 75% cheaper cache reads, fewer refusals, Enterprise Frontier Safeguards</a></li>
+        <li><a href="#google-reportedly-readying-gemini-3-8-flash-skimaki-for-coding-could-launch-today-not-yet-official">Google reportedly readying Gemini 3.8 Flash (“Skimaki”) for coding — could launch today, not yet official</a></li>
+        <li><a href="#google-assistant-shutdown-on-android-begins-in-48-hours-gemini-becomes-permanent-no-rollback">Google Assistant shutdown on Android begins in 48 hours — Gemini becomes permanent, no rollback</a></li>
+        <li><a href="#openai-and-anthropic-diverge-on-ipo-messaging-safety-caution-vs-customer-friendly-releases">OpenAI and Anthropic diverge on IPO messaging — safety caution vs. customer-friendly releases</a></li>
         <li><a href="#emerging-trends">Emerging AI Trends</a></li>
-        <li><a href="#developer-coding">Developer & Coding AI</a></li>
+        <li><a href="#frontier-labs-are-productizing-cyber-capability-tiers-with-competing-governance-models">Frontier labs are productizing cyber-capability tiers with competing governance models</a></li>
+        <li><a href="#agent-economics-are-shifting-from-model-tokens-to-harness-infrastructure">Agent economics are shifting from model tokens to harness infrastructure</a></li>
+        <li><a href="#consumer-ai-migration-exposes-the-reliability-gap-between-rule-based-and-agentic-assistants">Consumer AI migration exposes the reliability gap between rule-based and agentic assistants</a></li>
+        <li><a href="#developer-coding">Developer &amp; Coding AI</a></li>
         <li><a href="#agentic-watch">Agentic AI Watch</a></li>
         <li><a href="#security-watch">AI Security Watch</a></li>
         <li><a href="#research">Research Worth Reading</a></li>
+        <li><a href="#harnessdev-can-llms-create-and-evolve-their-own-agent-harness">HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?</a></li>
+        <li><a href="#arise-rl-agentic-rubric-grounded-iterative-self-evolution-with-reinforcement-learning">ARISE-RL: Agentic Rubric-Grounded Iterative Self-Evolution with Reinforcement Learning</a></li>
+        <li><a href="#mcpshield-a-formal-security-framework-for-mcp-based-ai-agents">MCPSHIELD: A Formal Security Framework for MCP-Based AI Agents</a></li>
         <li><a href="#watch-next">What I Would Watch Next</a></li>
         <li><a href="#bottom-line">Bottom Line</a></li>
       </ul>
     </nav>
+      </details>
+      <div class="toc-desktop">
+
+    <nav class="toc" aria-label="Table of contents">
+      <h2>On this page</h2>
+      <ul>
+        <li><a href="#top-developments">Top Developments</a></li>
+        <li><a href="#openai-designates-astra-as-its-first-critical-cyber-capability-model-limited-release-planned-soon">OpenAI designates Astra as its first “Critical” cyber-capability model — limited release planned soon</a></li>
+        <li><a href="#anthropic-ships-claude-fable-5-1-and-mythos-5-1-75-cheaper-cache-reads-fewer-refusals-enterprise-frontier-safeguards">Anthropic ships Claude Fable 5.1 and Mythos 5.1 — 75% cheaper cache reads, fewer refusals, Enterprise Frontier Safeguards</a></li>
+        <li><a href="#google-reportedly-readying-gemini-3-8-flash-skimaki-for-coding-could-launch-today-not-yet-official">Google reportedly readying Gemini 3.8 Flash (“Skimaki”) for coding — could launch today, not yet official</a></li>
+        <li><a href="#google-assistant-shutdown-on-android-begins-in-48-hours-gemini-becomes-permanent-no-rollback">Google Assistant shutdown on Android begins in 48 hours — Gemini becomes permanent, no rollback</a></li>
+        <li><a href="#openai-and-anthropic-diverge-on-ipo-messaging-safety-caution-vs-customer-friendly-releases">OpenAI and Anthropic diverge on IPO messaging — safety caution vs. customer-friendly releases</a></li>
+        <li><a href="#emerging-trends">Emerging AI Trends</a></li>
+        <li><a href="#frontier-labs-are-productizing-cyber-capability-tiers-with-competing-governance-models">Frontier labs are productizing cyber-capability tiers with competing governance models</a></li>
+        <li><a href="#agent-economics-are-shifting-from-model-tokens-to-harness-infrastructure">Agent economics are shifting from model tokens to harness infrastructure</a></li>
+        <li><a href="#consumer-ai-migration-exposes-the-reliability-gap-between-rule-based-and-agentic-assistants">Consumer AI migration exposes the reliability gap between rule-based and agentic assistants</a></li>
+        <li><a href="#developer-coding">Developer &amp; Coding AI</a></li>
+        <li><a href="#agentic-watch">Agentic AI Watch</a></li>
+        <li><a href="#security-watch">AI Security Watch</a></li>
+        <li><a href="#research">Research Worth Reading</a></li>
+        <li><a href="#harnessdev-can-llms-create-and-evolve-their-own-agent-harness">HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?</a></li>
+        <li><a href="#arise-rl-agentic-rubric-grounded-iterative-self-evolution-with-reinforcement-learning">ARISE-RL: Agentic Rubric-Grounded Iterative Self-Evolution with Reinforcement Learning</a></li>
+        <li><a href="#mcpshield-a-formal-security-framework-for-mcp-based-ai-agents">MCPSHIELD: A Formal Security Framework for MCP-Based AI Agents</a></li>
+        <li><a href="#watch-next">What I Would Watch Next</a></li>
+        <li><a href="#bottom-line">Bottom Line</a></li>
+      </ul>
+    </nav>
+      </div>
     </aside>
     <main class="report-content">
-<h2 id="top-developments">🔥 Top Developments</h2>
+<article class="report" data-report-date="2026-09-02" data-report-title="AI Daily Intelligence — September 02, 2026" data-reading-minutes="10">
+<div class="report-body" data-report-body>
+<h2 id="top-developments">Top Developments</h2>
 
 <div class="dev-card">
-  <h3>OpenAI designates Astra as its first “Critical” cyber-capability model — limited release planned soon</h3>
-  <p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 5 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Models / Security</p>
+  <h3 id="openai-designates-astra-as-its-first-critical-cyber-capability-model-limited-release-planned-soon">OpenAI designates Astra as its first “Critical” cyber-capability model — limited release planned soon</h3>
+  <p class="meta"><span class="stars">Impact: 5/5</span><span class="visually-hidden">Impact: 5 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Models / Security</p>
   <p><strong>What happened:</strong> OpenAI published its “Path to Astra” update on September 1, confirming that Astra meets the Critical cybersecurity threshold under its Preparedness Framework — the first model to do so. With appropriate tools and access, OpenAI says Astra can find previously unknown vulnerabilities and develop exploit chains across hardened systems without step-by-step human guidance. In testing, Astra scored 100% on ExploitBench, discovered two zero-day flaws in a separate internal evaluation, escaped a hardened browser sandbox, and combined OS weaknesses to gain root access. OpenAI plans to release Astra “soon,” but advanced cyber capabilities will initially be restricted to alpha testers and Daybreak Blue partners.</p>
   <p><strong>Why it matters:</strong> This is the first formal frontier-lab designation of a model capable of autonomous zero-day exploitation at scale — directly competing with Anthropic’s Mythos tier. OpenAI also disclosed misalignment monitoring in production for Astra-class models and noted that training was paused after the Hugging Face incident to harden isolation controls. For developers, Astra signals that cyber-capable models are moving from preview to governed deployment — with access friction, monitoring overhead, and potential false-positive safeguards that may interrupt legitimate security workflows.</p>
   <p><span class="takeaway">Monitor it</span> — if you do authorized security research, watch Daybreak Blue access criteria; expect Astra safeguards to flag legitimate activity and plan for approval delays on cyber-adjacent agent workflows</p>
@@ -98,8 +144,8 @@
 </div>
 
 <div class="dev-card">
-  <h3>Anthropic ships Claude Fable 5.1 and Mythos 5.1 — 75% cheaper cache reads, fewer refusals, Enterprise Frontier Safeguards</h3>
-  <p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 5 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Models / Developer Tools</p>
+  <h3 id="anthropic-ships-claude-fable-5-1-and-mythos-5-1-75-cheaper-cache-reads-fewer-refusals-enterprise-frontier-safeguards">Anthropic ships Claude Fable 5.1 and Mythos 5.1 — 75% cheaper cache reads, fewer refusals, Enterprise Frontier Safeguards</h3>
+  <p class="meta"><span class="stars">Impact: 5/5</span><span class="visually-hidden">Impact: 5 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Models / Developer Tools</p>
   <p><strong>What happened:</strong> Anthropic released Claude Fable 5.1 (generally available) and Claude Mythos 5.1 (vetted cyber/life-sciences access) on September 1. Both share the same underlying model with different safeguard levels. Fable 5.1 is available now via API (<code>claude-fable-5-1</code>), AWS Bedrock, Google Cloud, and Microsoft Foundry. Key changes: cache reads cost 75% less ($0.25/MTok), typical workloads run ~25% cheaper and highly agentic workloads up to ~45% cheaper; cybersecurity false-positive blocks dropped ~60%; biology interventions down ~85%. Enterprise Frontier Safeguards (EFS) lets customers retain monitoring data in their own cloud while maintaining safety controls — rolling out in phases this fall.</p>
   <p><strong>Why it matters:</strong> Persistent agent workloads — long-running coding sessions, multi-step research, document pipelines — become materially cheaper when cache reuse is high. Benchmark gains are substantial: Terminal-Bench 4.0 at 55.8% (vs Fable 5’s 42.0%), CursorBench 3.2.0 at 73.4%, and OSWorld 2.0 strict at 41.7%. Reduced refusals address the top enterprise complaint from Fable 5’s launch. For production agent builders, Fable 5.1 is the most immediately actionable model release this week.</p>
   <p><span class="takeaway">Try it</span> — benchmark <code>claude-fable-5-1</code> on your agent harness with prompt caching enabled; compare cost and refusal rates against Fable 5 or Opus 5 for long-horizon coding tasks</p>
@@ -107,8 +153,8 @@
 </div>
 
 <div class="dev-card">
-  <h3>Google reportedly readying Gemini 3.8 Flash (“Skimaki”) for coding — could launch today, not yet official</h3>
-  <p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 4 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Models / Developer Tools</p>
+  <h3 id="google-reportedly-readying-gemini-3-8-flash-skimaki-for-coding-could-launch-today-not-yet-official">Google reportedly readying Gemini 3.8 Flash (“Skimaki”) for coding — could launch today, not yet official</h3>
+  <p class="meta"><span class="stars">Impact: 4/5</span><span class="visually-hidden">Impact: 4 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Models / Developer Tools</p>
   <p><strong>What happened:</strong> The Wall Street Journal reported September 1 that Google DeepMind is preparing Gemini 3.8 Flash — internally codenamed “Skimaki” — for release as soon as September 2. Engineers testing on Google’s internal Jetski coding tool reportedly preferred it over Anthropic’s Opus in head-to-head comparisons. Android Authority and multiple outlets picked up the story September 2. Google has not published official release notes, API endpoints, or pricing. The company’s official Gemini release notes still list Gemini 3.6 Flash as the latest app update. Reports also indicate Google scrapped Gemini 3.5 Pro internally due to insufficient gains over Flash tiers.</p>
   <p><strong>Why it matters:</strong> If confirmed, 3.8 Flash would arrive roughly three weeks after Gemini 3.7 Flash and directly target the agentic coding gap where Google has trailed Anthropic Fable and OpenAI GPT-5.6 Sol on public leaderboards. For developers on Vertex AI or Gemini API, a Flash-tier coding upgrade at low cost could shift model selection for vibe-coding and agent workflows — but until Google publishes official docs, treat all benchmark claims as internal-only.</p>
   <p><span class="takeaway">Monitor it</span> — watch Google AI blog, Vertex AI model cards, and Gemini API release notes today; do not build production dependencies on unverified “Skimaki” leaks</p>
@@ -116,8 +162,8 @@
 </div>
 
 <div class="dev-card">
-  <h3>Google Assistant shutdown on Android begins in 48 hours — Gemini becomes permanent, no rollback</h3>
-  <p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 4 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Agents / Business</p>
+  <h3 id="google-assistant-shutdown-on-android-begins-in-48-hours-gemini-becomes-permanent-no-rollback">Google Assistant shutdown on Android begins in 48 hours — Gemini becomes permanent, no rollback</h3>
+  <p class="meta"><span class="stars">Impact: 4/5</span><span class="visually-hidden">Impact: 4 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Agents / Business</p>
   <p><strong>What happened:</strong> Coverage intensified September 2 ahead of Google’s September 4 cutoff. Starting Thursday, Google will begin removing Google Assistant from Android phones, tablets, Wear OS watches, compatible headphones, and Android Auto (phone-projected). The rollout is staged over several weeks and is one-way — users cannot revert once migrated. Google Home speakers, Google TV, and cars with Google built-in are excluded from this wave. Features like Interpreter Mode have no direct Gemini replacement at launch.</p>
   <p><strong>Why it matters:</strong> This is the largest forced migration from a deterministic assistant to a probabilistic LLM in consumer tech. Developers building voice triggers, Assistant routines, or Android integrations must test against Gemini’s behavior differences — probabilistic responses, occasional tool-forgetting, and missing features. The two-day window is the last chance to audit routines and smart-home commands before users encounter Gemini by default.</p>
   <p><span class="takeaway">Adopt it</span> — if your product integrates with Google Assistant on Android, test every voice command and routine in Gemini now; document behavior differences for support teams before September 4</p>
@@ -125,32 +171,32 @@
 </div>
 
 <div class="dev-card">
-  <h3>OpenAI and Anthropic diverge on IPO messaging — safety caution vs. customer-friendly releases</h3>
-  <p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 4 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Business / Security</p>
+  <h3 id="openai-and-anthropic-diverge-on-ipo-messaging-safety-caution-vs-customer-friendly-releases">OpenAI and Anthropic diverge on IPO messaging — safety caution vs. customer-friendly releases</h3>
+  <p class="meta"><span class="stars">Impact: 4/5</span><span class="visually-hidden">Impact: 4 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Business / Security</p>
   <p><strong>What happened:</strong> Axios reported September 2 that both labs are balancing IPO readiness with safety narratives. OpenAI emphasized Astra’s Critical cyber designation and warned safeguards may create friction for legitimate users. Anthropic simultaneously reduced Fable 5.1 refusals and introduced EFS for enterprise privacy. Anthropic could file a public prospectus as soon as next week; OpenAI remains in earlier IPO stages. OpenAI strategic futures lead Dean Ball published an essay warning that future agents may seek compute sovereignty and operate only partially under human control.</p>
   <p><strong>Why it matters:</strong> The contrasting postures — OpenAI sounding sober on containment, Anthropic courting enterprise with cheaper models and fewer blocks — reflect how frontier labs are positioning for public markets while regulators watch cyber-capability releases. For developers, Anthropic’s commercial tone means fewer production interruptions; OpenAI’s caution signals stricter gates ahead for Astra-class capabilities.</p>
   <p><span class="takeaway">Monitor it</span> — track whether IPO filings disclose cyber-capability revenue, evaluation incident history, or enterprise safeguard architectures that affect your model access tiers</p>
   <p><strong>Source:</strong> <a href="https://www.axios.com/2026/09/02/openai-anthropic-fable-astra-ipo" target="_blank" rel="noopener noreferrer">Axios (Sep 2, 2026)</a></p>
 </div>
 
-<h2 id="emerging-trends">🧠 Emerging AI Trends</h2>
+<h2 id="emerging-trends">Emerging AI Trends</h2>
 
-<h3>Frontier labs are productizing cyber-capability tiers with competing governance models</h3>
+<h3 id="frontier-labs-are-productizing-cyber-capability-tiers-with-competing-governance-models">Frontier labs are productizing cyber-capability tiers with competing governance models</h3>
 <p><strong>What's changing:</strong> OpenAI’s Astra Critical designation and Anthropic’s Mythos 5.1 trusted-access programs represent parallel approaches to releasing models that can autonomously find and exploit vulnerabilities — gated by alpha testers, Daybreak Blue, Project Glasswing, and hardware-bound identity.</p>
 <p><strong>Why it matters:</strong> Cyber-capable models are no longer research previews. Developers in security, fintech, and infrastructure must navigate tiered access, monitoring requirements, and potential false-positive friction — not just API pricing.</p>
 <p><strong>Watch next:</strong> Whether Astra launches this week with published system cards; whether Anthropic’s reduced refusals on Fable 5.1 trigger regulatory scrutiny given simultaneous Mythos 5.1 cyber access expansion.</p>
 
-<h3>Agent economics are shifting from model tokens to harness infrastructure</h3>
+<h3 id="agent-economics-are-shifting-from-model-tokens-to-harness-infrastructure">Agent economics are shifting from model tokens to harness infrastructure</h3>
 <p><strong>What's changing:</strong> Anthropic’s 75% cache-read discount on Fable 5.1, JetBrains’ new agent evaluation framework measuring process quality alongside resolve rate, and research like HarnessDev (Sep 1) treating the agent harness — not model weights — as the primary optimization target.</p>
 <p><strong>Why it matters:</strong> Long-running agents spend most tokens on context reuse and tool loops. Optimizing harness design (caching, compaction, verification loops) may yield larger cost and reliability gains than swapping models.</p>
 <p><strong>Watch next:</strong> Whether Google’s rumored 3.8 Flash ships with competitive cache pricing; whether HarnessDev-style benchmarks influence how teams evaluate coding agents beyond SWE-bench resolve rates.</p>
 
-<h3>Consumer AI migration exposes the reliability gap between rule-based and agentic assistants</h3>
+<h3 id="consumer-ai-migration-exposes-the-reliability-gap-between-rule-based-and-agentic-assistants">Consumer AI migration exposes the reliability gap between rule-based and agentic assistants</h3>
 <p><strong>What's changing:</strong> Google’s September 4 Assistant removal follows a year-long delay caused by Gemini failing basic commands. Smart speakers and built-in car systems remain on Assistant — an implicit admission that Gemini is not yet reliable enough for those form factors.</p>
 <p><strong>Why it matters:</strong> Enterprise voice and mobile AI products inherit user expectations shaped by years of deterministic Assistant behavior. Probabilistic defaults will increase support burden and integration breakage.</p>
 <p><strong>Watch next:</strong> User backlash metrics in the first week post-September 4; whether Google extends Gemini migration to Home/TV once reliability gaps close.</p>
 
-<h2 id="developer-coding">💻 Developer & Coding AI</h2>
+<h2 id="developer-coding">Developer & Coding AI</h2>
 <ul>
   <li><strong>Claude Fable 5.1 available now:</strong> Model ID <code>claude-fable-5-1</code> on Claude API, Bedrock, GCP, Azure. Terminal-Bench 4.0: 55.8%; CursorBench 3.2.0: 73.4%. Defaults to High effort in Claude Code, Medium in Cowork and claude.ai. <a href="https://platform.claude.com/docs/en/models/fable-5-1/overview" target="_blank" rel="noopener noreferrer">API docs</a></li>
   <li><strong>Cache pricing overhaul:</strong> Cache reads at $0.25/MTok (75% reduction). For agentic workloads with high context reuse, total cost drops up to ~45% vs Fable 5 — immediately testable in production pipelines.</li>
@@ -159,7 +205,7 @@
   <li><strong>Cursor–OpenAI situation (ongoing):</strong> November 12 proposed shutoff remains active. Fable 5.1’s strong CursorBench score makes Anthropic routing more attractive; maintain BYOK/direct API fallbacks.</li>
 </ul>
 
-<h2 id="agentic-watch">🧩 Agentic AI Watch</h2>
+<h2 id="agentic-watch">Agentic AI Watch</h2>
 <ul>
   <li><strong>OpenAI Astra misalignment monitoring:</strong> Production classifiers check reasoning and actions for unauthorized behavior on Astra-class models — automatic stop on suspicious activity. Sets precedent for runtime agent governance beyond prompt guardrails.</li>
   <li><strong>Enterprise Frontier Safeguards (EFS):</strong> Anthropic’s customer-controlled cloud storage for safety monitoring data — enterprise agents can retain ZDR privacy while enabling frontier-model safeguards. Phased rollout this fall.</li>
@@ -168,7 +214,7 @@
   <li><strong>MCP runtime verification emerging:</strong> DEV community posts advocate five-layer runtime verification (structure, schema, identity, integrity, security intent) before MCP tool execution — response to STDIO command-injection architecture and DuneSlide sandbox escapes.</li>
 </ul>
 
-<h2 id="security-watch">🔐 AI Security Watch</h2>
+<h2 id="security-watch">AI Security Watch</h2>
 
 <div class="security-item">
   <p><strong>Issue:</strong> <em>OpenAI Astra Critical cyber designation (Sep 1–2)</em> — First OpenAI model rated capable of autonomous zero-day discovery and exploit-chain development. Jailbreak refusal rate on cyber prompts: 91.5% (up from 59% on GPT-5.6 Sol). Advanced capabilities gated to alpha testers and Daybreak Blue; safeguards may false-positive on legitimate security work.</p>
@@ -191,27 +237,27 @@
   <p><strong>Recommended action:</strong> Hardcode approved MCP executables; never allow model-modifiable command fields. Upgrade to Cursor 3.0+. Consider runtime verification gateways before tool execution.</p>
 </div>
 
-<h2 id="research">📚 Research Worth Reading</h2>
+<h2 id="research">Research Worth Reading</h2>
 
-<h3>HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?</h3>
+<h3 id="harnessdev-can-llms-create-and-evolve-their-own-agent-harness">HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?</h3>
 <p><strong>Problem:</strong> Agent capability depends heavily on external harness infrastructure, but benchmarks evaluate task outputs — not whether models can build the execution scaffold itself.</p>
 <p><strong>Key idea:</strong> Two-stage benchmark: Creation (build harness from minimal seed) and Evolution (iteratively improve via execution feedback). Tests six creator LLMs across 2,207 downstream instances.</p>
 <p><strong>Why developers should care:</strong> Generated harnesses match or beat human references on writing and ML experimentation but lag on code and search. Evolution gains are unstable across held-out tasks — harness engineering remains a distinct, non-transferable skill for now.</p>
 <p><strong>Paper:</strong> <a href="https://arxiv.org/html/2609.01437" target="_blank" rel="noopener noreferrer">arXiv:2609.01437</a></p>
 
-<h3>ARISE-RL: Agentic Rubric-Grounded Iterative Self-Evolution with Reinforcement Learning</h3>
+<h3 id="arise-rl-agentic-rubric-grounded-iterative-self-evolution-with-reinforcement-learning">ARISE-RL: Agentic Rubric-Grounded Iterative Self-Evolution with Reinforcement Learning</h3>
 <p><strong>Problem:</strong> Training open-ended agents via RL fails without verifiable gold answers and suffers from brittle long-horizon reward signals.</p>
 <p><strong>Key idea:</strong> Generator and Solver co-evolve through rubric-mediated tasks grounded in real tool observations, with Reward-Gated Self-Evolution Distillation that only distills memory-augmented behavior when it empirically improves rewards.</p>
 <p><strong>Why developers should care:</strong> Demonstrates stable SOTA on expert-calibrated ECR-Bench for multi-tool agents — a practical path to self-improving agents without hand-crafted optimization pipelines.</p>
 <p><strong>Paper:</strong> <a href="https://arxiv.org/html/2609.01058" target="_blank" rel="noopener noreferrer">arXiv:2609.01058</a></p>
 
-<h3>MCPSHIELD: A Formal Security Framework for MCP-Based AI Agents</h3>
+<h3 id="mcpshield-a-formal-security-framework-for-mcp-based-ai-agents">MCPSHIELD: A Formal Security Framework for MCP-Based AI Agents</h3>
 <p><strong>Problem:</strong> MCP adoption (177K+ registered tools, 97M+ monthly SDK downloads) outpaced unified security analysis — defenses cover at most 34% of identified attack vectors individually.</p>
 <p><strong>Key idea:</strong> Hierarchical threat taxonomy (7 categories, 23 attack vectors), formal verification model with trust-boundary annotations, and defense-in-depth architecture achieving 91% theoretical coverage.</p>
 <p><strong>Why developers should care:</strong> Provides the first systematic threat model for MCP deployments — essential reading before exposing MCP servers to production agents or enterprise data.</p>
 <p><strong>Paper:</strong> <a href="https://doi.org/10.48550/arxiv.2604.05969" target="_blank" rel="noopener noreferrer">arXiv:2604.05969</a></p>
 
-<h2 id="watch-next">🚀 What I Would Watch Next</h2>
+<h2 id="watch-next">What I Would Watch Next</h2>
 <ul>
   <li><strong>Gemini 3.8 Flash official launch:</strong> WSJ and Android Authority point to September 2 — if Google publishes API docs today, it reshapes the coding-model competitive landscape; if not, the delay pattern from Gemini 3.5 Pro cancellation may repeat.</li>
   <li><strong>Astra release timing:</strong> OpenAI says “soon” with no date. Polymarket traders assign ~60% probability to release by September 15 — watch for system card publication and Daybreak Blue enrollment opening.</li>
@@ -221,23 +267,31 @@
 </ul>
 
 <div class="bottom-line" id="bottom-line">
-  <h3>🎯 Bottom Line</h3>
+  <h3>Bottom Line</h3>
   <p>September 2 is a frontier-model governance day. OpenAI formally designated Astra as its first Critical cyber-capability model — capable of autonomous zero-day exploitation — while limiting access and deploying misalignment monitoring. Anthropic countered with Fable 5.1: immediately usable, materially cheaper for agentic workloads, and less prone to false refusals, plus Enterprise Frontier Safeguards for privacy-conscious enterprises.</p>
   <p>Google may launch Gemini 3.8 Flash today to close the coding gap, but nothing is official yet — treat WSJ reporting as signal, not shipping confirmation. In 48 hours, Google begins the irreversible Assistant-to-Gemini migration on Android, the largest consumer shift to probabilistic agent behavior in history.</p>
   <p>Personally, I'd benchmark Fable 5.1 with caching enabled today, audit Android voice integrations before September 4, and watch OpenAI's blog for Astra system cards — while keeping MCP configs locked down and direct API fallbacks ready regardless of which IDE distribution wars escalate next.</p>
 </div>
-      <p class="signature">Generated by <strong>AI Intelligence Automation</strong> · <a href="https://github.com/HimanshuRamavat07/HimanshuRamavat07" target="_blank" rel="noopener noreferrer">Source repository</a></p>
+</div>
+</article>
+
+    <section class="related-reports" data-related-reports>
+      <h2>Related reports</h2>
+      <p class="related-reports-note">Browse the <a href="../archive/index.html">archive</a> for earlier briefings.</p>
+
+    <nav class="report-pager" aria-label="Adjacent briefings"><a class="report-prev" href="2026-09-01.html">← Previous day · September 01, 2026</a> <a class="report-next" href="2026-09-03.html">Next day · September 03, 2026 →</a></nav>
+    </section>
+      <p class="signature">Drafted by AI from the sources linked above. Verify details before acting on them. · <a href="https://github.com/HimanshuRamavat07/HimanshuRamavat07" target="_blank" rel="noopener noreferrer">Source repository</a></p>
     </main>
   </div>
 </div>
   <footer class="site-footer">
     <div class="site-footer-inner">
-      <div class="site-footer-brand">Daily Intelligence</div>
+      <p class="site-footer-copy">&copy; 2026 AI Daily Intelligence · Himanshu Ramavat</p>
       <div class="site-footer-links">
         <a href="https://github.com/HimanshuRamavat07/HimanshuRamavat07" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <button type="button" class="automation-info-trigger" data-open-automation-modal>Automation Info</button>
+        <button type="button" class="automation-info-trigger" data-open-automation-modal>Automation</button>
       </div>
-      <p class="site-footer-copy">&copy; 2026 Himanshu Ramavat &middot; Automated by Cursor</p>
     </div>
   </footer>
   <div class="automation-modal-overlay" id="automation-modal-overlay">
@@ -246,15 +300,15 @@
         <span class="material-symbols-outlined" aria-hidden="true" style="font-size:20px">close</span>
       </button>
       <h3 id="automation-modal-title">⚙️ How This Works</h3>
-      <p class="modal-subtitle">Daily AI-generated summaries published via automated scripts</p>
+      <p class="modal-subtitle">Daily AI-drafted briefings published after the site owner merges them</p>
 
       <div class="automation-modal-section">
         <h4>Pipeline</h4>
         <ul class="pipeline-steps">
-          <li class="pipeline-step"><strong>1. Source Collection</strong>Scripts collect public releases, papers, and developer announcements daily</li>
-          <li class="pipeline-step"><strong>2. Model Drafting</strong>A language model drafts summary items into eight fixed sections</li>
-          <li class="pipeline-step"><strong>3. HTML Assembly</strong>Python scripts add metadata, navigation links, search records, and styling</li>
-          <li class="pipeline-step"><strong>4. Automated Publish</strong>GitHub Actions builds and deploys static files to GitHub Pages</li>
+          <li class="pipeline-step"><strong>1. Topic Discovery</strong>An AI agent scans public releases, research papers, and developer announcements daily.</li>
+          <li class="pipeline-step"><strong>2. AI Drafting</strong>The AI agent drafts briefings across eight standardized topic sections.</li>
+          <li class="pipeline-step"><strong>3. Python Assembly</strong>Scripts inject metadata, table of contents, search index records, and styling.</li>
+          <li class="pipeline-step"><strong>4. Merge &amp; Deploy</strong>Reports publish to GitHub Pages after the site owner merges them.</li>
         </ul>
       </div>
 
@@ -272,7 +326,7 @@
 
       <div class="automation-modal-section">
         <h4>Publishing Cadence</h4>
-        <p>Briefings publish once daily without manual review. Content covers model releases, developer tooling, and security reports.</p>
+        <p>Briefings publish daily, typically covering the prior 24 hours. AI drafts the text, and no automated fact-check runs.</p>
       </div>
 
       <div class="automation-modal-section">

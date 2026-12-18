@@ -18,7 +18,16 @@ from extract_stories import (
     estimate_reading_minutes,
     extract_report,
 )
-from site_shell import asset_script, automation_modal, font_links, icon, search_overlay, site_footer, site_nav
+from site_shell import (
+    asset_script,
+    automation_modal,
+    favicon_links,
+    font_links,
+    icon,
+    search_overlay,
+    site_footer,
+    site_nav,
+)
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DOCS_DIR = REPO_ROOT / "docs"
@@ -135,13 +144,18 @@ def report_row(
     if date_label:
         meta_bits.append(f'<time class="report-row-date" datetime="{html.escape(iso_date)}">{html.escape(date_label)}</time>')
     if reading_minutes:
-        meta_bits.append(f'<span class="report-row-mins">{reading_minutes} min</span>')
+        meta_bits.append(f'<span class="report-row-mins">{reading_minutes} min read</span>')
+    chips = ""
     if topics:
-        topic_labels = ", ".join(TOPIC_LABELS.get(t, t) for t in topics)
-        meta_bits.append(f'<span class="report-row-topics">{html.escape(topic_labels)}</span>')
+        chip_html = "".join(
+            f'<span class="topic-chip">{html.escape(TOPIC_LABELS.get(t, t))}</span>' for t in topics
+        )
+        chips = f'\n        <span class="report-row-topics">{chip_html}</span>'
     meta = ""
     if meta_bits:
-        meta = f'\n        <span class="report-row-meta">{" · ".join(meta_bits)}</span>'
+        meta = f'\n        <span class="report-row-meta">{" · ".join(meta_bits)}</span>{chips}'
+    elif chips:
+        meta = chips
     topic_attr = html.escape(",".join(topics or ""), quote=True)
     year = iso_date[:4] if iso_date else ""
     month = iso_date[5:7] if len(iso_date) >= 7 else ""
@@ -152,15 +166,20 @@ def report_row(
         <span class="report-row-body">
           <span class="report-row-title">{html.escape(title)}</span>{desc_block}{meta}
         </span>
-        {arrow}
       </a>"""
 
 
-def _story_card(story, *, kind: str) -> str:
+def _story_card(story, *, kind: str, href: str = "") -> str:
     dek = f'<p class="story-dek">{html.escape(story.dek)}</p>' if story.dek else ""
-    return f"""      <article class="story-card story-card--{html.escape(kind)}" data-story-id="{html.escape(story.id)}">
-        <h3 class="story-headline">{html.escape(story.headline)}</h3>
-        {dek}
+    body = f"""        <span class="story-headline">{html.escape(story.headline)}</span>
+        {dek}"""
+    classes = f'story-card story-card--{html.escape(kind)}'
+    if href:
+        return f"""      <a class="{classes}" href="{html.escape(href)}" data-story-id="{html.escape(story.id)}">
+{body}
+      </a>"""
+    return f"""      <article class="{classes}" data-story-id="{html.escape(story.id)}">
+{body}
       </article>"""
 
 
@@ -176,7 +195,7 @@ def build_spectrum_split(reports: list[tuple[datetime, str, Path]]) -> str:
     report_href = f"reports/{latest_file}"
     cta = (
         f'<p class="full-briefing-cta"><a class="button" href="{html.escape(report_href)}">'
-        f"Read the full briefing {icon('arrow_forward', size='18px')}</a></p>"
+        f"Read the full briefing →</a></p>"
     )
 
     raw = latest_path.read_text(encoding="utf-8") if latest_path.is_file() else ""
@@ -194,14 +213,14 @@ def build_spectrum_split(reports: list[tuple[datetime, str, Path]]) -> str:
     lead_html = f"""
     <div class="spectrum-lead">
       <p class="label">Lead</p>
-      <h2 class="lead-headline">{html.escape(blocks.lead.headline)}</h2>
+      <h2 class="lead-headline"><a href="{html.escape(report_href)}">{html.escape(blocks.lead.headline)}</a></h2>
       {f'<p class="lead-dek">{html.escape(blocks.lead.dek)}</p>' if blocks.lead.dek else ''}
       {cta}
     </div>"""
 
     picks_html = ""
     if blocks.picks:
-        cards = "\n".join(_story_card(s, kind="pick") for s in blocks.picks)
+        cards = "\n".join(_story_card(s, kind="pick", href=report_href) for s in blocks.picks)
         picks_html = f"""
     <aside class="spectrum-picks" aria-label="Editor's picks">
       <p class="label">Editor's picks</p>
@@ -210,13 +229,13 @@ def build_spectrum_split(reports: list[tuple[datetime, str, Path]]) -> str:
       </div>
     </aside>"""
 
-    topic_sections = []
+    secondary: list[str] = []
     for slug in APPROVED_TOPICS:
         stories = blocks.topics.get(slug) or []
         if not stories:
             continue
-        cards = "\n".join(_story_card(s, kind="topic") for s in stories)
-        topic_sections.append(
+        cards = "\n".join(_story_card(s, kind="topic", href=report_href) for s in stories)
+        secondary.append(
             f"""
     <section class="topic-section" data-topic="{html.escape(slug)}" aria-labelledby="topic-{html.escape(slug)}">
       <h2 id="topic-{html.escape(slug)}">{html.escape(TOPIC_LABELS[slug])}</h2>
@@ -226,28 +245,24 @@ def build_spectrum_split(reports: list[tuple[datetime, str, Path]]) -> str:
     </section>"""
         )
 
-    more_html = ""
     if blocks.more:
-        cards = "\n".join(_story_card(s, kind="more") for s in blocks.more)
-        more_html = f"""
+        cards = "\n".join(_story_card(s, kind="more", href=report_href) for s in blocks.more)
+        secondary.append(
+            f"""
     <section class="more-today" aria-labelledby="more-today-heading">
       <h2 id="more-today-heading">More from today</h2>
       <div class="more-stories">
 {cards}
       </div>
     </section>"""
-
-    rail_html = ""
-    non_empty_topics = [s for s in APPROVED_TOPICS if blocks.topics.get(s)]
-    if len(non_empty_topics) >= 2:
-        links = "\n".join(
-            f'        <a href="#topic-{html.escape(slug)}">{html.escape(TOPIC_LABELS[slug])}</a>'
-            for slug in non_empty_topics
         )
-        rail_html = f"""
-    <nav class="topic-rail" aria-label="Topics today">
-{links}
-    </nav>"""
+
+    secondary_html = ""
+    if secondary:
+        secondary_html = f"""
+    <div class="home-secondary">
+{"".join(secondary)}
+    </div>"""
 
     return f"""
     <section class="spectrum-split" aria-label="Today's briefing highlights">
@@ -255,9 +270,7 @@ def build_spectrum_split(reports: list[tuple[datetime, str, Path]]) -> str:
 {lead_html}
 {picks_html}
       </div>
-{rail_html}
-{"".join(topic_sections)}
-{more_html}
+{secondary_html}
     </section>"""
 
 
@@ -270,20 +283,13 @@ def build_index_html(reports: list[tuple[datetime, str, Path]]) -> str:
     spectrum = build_spectrum_split(reports)
 
     hero_date = ""
-    prev_day = ""
     if reports:
-        latest_date, latest_file, _ = reports[0]
+        latest_date, _, _ = reports[0]
         iso = format_iso_date(latest_date)
         hero_date = (
             f'<time class="hero-date" datetime="{html.escape(iso)}">'
             f"{html.escape(format_display_date(latest_date))}</time>"
         )
-        if len(reports) > 1:
-            prev_date, prev_file, _ = reports[1]
-            prev_day = (
-                f'<p class="prev-day-link"><a href="reports/{html.escape(prev_file)}">'
-                f"← Previous day · {html.escape(format_display_date(prev_date))}</a></p>"
-            )
 
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -295,20 +301,20 @@ def build_index_html(reports: list[tuple[datetime, str, Path]]) -> str:
 {og_tags(title=SITE_TITLE, description=description, url=canonical)}
   <link rel="alternate" type="application/rss+xml" title="{SITE_TITLE} RSS" href="feed.xml">
 {font_links()}
+{favicon_links()}
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body class="page-home">
 {site_nav(home_href="index.html", archive_href="archive/index.html", rss_href="feed.xml", active="home")}
-  <main class="site-main">
-    <section class="hero hero-compact">
-      <div class="hero-line">
-        <h1>{SITE_TITLE}</h1>
-        {hero_date}
-      </div>
-      {prev_day}
+  <main class="site-main home-layout">
+    <section class="hero hero-home">
+      <p class="eyebrow">Daily briefing</p>
+      <h1>Today's intelligence<span class="logo-dot">.</span></h1>
+      <p class="subtitle">Concise, signal-first reporting on frontier AI research, policy, and infrastructure.</p>
+      {hero_date}
     </section>
 {spectrum}
-    <p class="archive-more home-archive-link"><a href="archive/index.html">Browse the archive {icon('arrow_right_alt', size='16px')}</a></p>
+    <p class="archive-more home-archive-link"><a href="archive/index.html">Browse the archive →</a></p>
   </main>
 {site_footer(github_href="https://github.com/HimanshuRamavat07/HimanshuRamavat07", rss_href="feed.xml")}
 {automation_modal()}
@@ -389,9 +395,9 @@ def build_archive_html(reports: list[tuple[datetime, str, Path]]) -> str:
             continue
         seen_months.add(key)
         rail_items.append(
-            f'        <a class="month-rail-link" href="#m-{key}" data-month-jump="{key}">{key}</a>'
+            f'        <a class="month-chip" href="#m-{key}" data-month-jump="{key}">{key}</a>'
         )
-    month_rail = "\n".join(rail_items)
+    month_index = "\n".join(rail_items)
 
     row_parts: list[str] = []
     seen_month_ids: set[str] = set()
@@ -426,19 +432,21 @@ def build_archive_html(reports: list[tuple[datetime, str, Path]]) -> str:
 {og_tags(title=f"Archive — {SITE_TITLE}", description=description, url=canonical)}
   <link rel="alternate" type="application/rss+xml" title="{SITE_TITLE} RSS" href="../feed.xml">
 {font_links()}
+{favicon_links(prefix="../")}
   <link rel="stylesheet" href="../assets/style.css">
 </head>
-<body class="page-home page-archive">
+<body class="page-archive">
 {site_nav(home_href="../index.html", archive_href="index.html", rss_href="../feed.xml", active="archive")}
   <main class="site-main archive-layout">
     <section class="hero hero-archive">
-      <h1>Report archive</h1>
-      <p class="subtitle">Chronological briefings with search and filters. {len(reports)} total.</p>
+      <p class="eyebrow">Technical journal</p>
+      <h1>Archive<span class="logo-dot">.</span></h1>
+      <p class="subtitle">{len(reports)} daily briefings. Search and filter by year, month, or topic.</p>
     </section>
     <div class="archive-controls" data-archive-controls>
       <label class="archive-search-label">
         <span class="visually-hidden">Search archive</span>
-        <input type="search" id="archive-search" placeholder="Search titles and deks…" autocomplete="off">
+        <input type="search" id="archive-search" placeholder="Search briefings…" autocomplete="off">
       </label>
       <div class="archive-filters">
         <label>Year
@@ -461,18 +469,16 @@ def build_archive_html(reports: list[tuple[datetime, str, Path]]) -> str:
         </label>
       </div>
     </div>
-    <div class="archive-with-rail">
-      <nav class="month-rail" aria-label="Months">
-{month_rail}
-      </nav>
-      <section class="archive-section" aria-labelledby="archive-heading">
-        <h2 id="archive-heading">All reports ({len(reports)})</h2>
-        <div class="report-list" id="archive-report-list">
+    <nav class="month-index" aria-label="Months">
+{month_index}
+    </nav>
+    <section class="archive-section" aria-labelledby="archive-heading">
+      <h2 id="archive-heading" class="archive-heading">All reports ({len(reports)})</h2>
+      <div class="report-list" id="archive-report-list">
 {body}
-        </div>
-        <p class="archive-empty" id="archive-empty" hidden>No briefings match these filters.</p>
-      </section>
-    </div>
+      </div>
+      <p class="archive-empty" id="archive-empty" hidden>No briefings match these filters.</p>
+    </section>
   </main>
 {site_footer(github_href="https://github.com/HimanshuRamavat07/HimanshuRamavat07", rss_href="../feed.xml")}
 {automation_modal()}
