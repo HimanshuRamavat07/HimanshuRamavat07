@@ -15,7 +15,9 @@
   <meta name="twitter:description" content="Google DeepMind unveiled Genie 4 with native audio, Anthropic disclosed five AI-built exploit chains, and Cloudflare published a GLM-5.3 tenant isolation postmortem.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&family=Source+Sans+3:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="stylesheet" href="../assets/style.css">
   <script type="application/ld+json">
 {
@@ -40,10 +42,10 @@
 <div class="read-progress" aria-hidden="true"><div class="read-progress-bar" id="read-progress"></div></div>
   <header class="site-nav">
     <div class="site-nav-inner">
-      <a class="site-logo" href="../index.html">Daily Intelligence</a>
+      <a class="site-logo" href="../index.html">AI Daily<span class="logo-dot">.</span></a>
       <div class="site-nav-right">
         <nav class="site-nav-links" aria-label="Site">
-          <a href="../index.html">Latest</a>
+          <a href="../index.html">Home</a>
           <a class="is-active" href="../archive/index.html">Archive</a>
           <a href="../feed.xml">RSS</a>
         </nav>
@@ -60,37 +62,81 @@
 <p class="report-back"><a href="../archive/index.html">← Back to archive</a></p>
 <div class="container">
   <header class="report-article-header">
-    <h1>🤖 AI Daily Intelligence — October 28, 2026</h1>
+    <p class="eyebrow">Daily briefing</p>
+    <h1>October 28, 2026</h1>
     <div class="report-meta-row">
       <span class="report-meta-item">Oct 28, 2026</span>
-      <span class="report-meta-sep" aria-hidden="true">|</span>
-      <span class="report-meta-chip">Daily brief</span>
+      <span class="report-meta-sep" aria-hidden="true">·</span>
+      <span class="report-meta-chip">10 min read</span>
     </div>
     <p class="intro">Daily briefing drafted by AI across models, agents, developer tools, research papers, and security.</p>
   </header>
   <div class="report-layout">
     <aside class="report-sidebar" aria-label="Section navigation">
+      <details class="toc-mobile">
+        <summary>On this page</summary>
 
     <nav class="toc" aria-label="Table of contents">
       <h2>On this page</h2>
       <ul>
         <li><a href="#top-developments">Top Developments</a></li>
+        <li><a href="#google-deepmind-launches-genie-4-with-native-audio-and-gemini-steered-scenes">Google DeepMind launches Genie 4 with native audio and Gemini-steered scenes</a></li>
+        <li><a href="#anthropic-frontier-red-team-publishes-five-claude-built-browser-and-os-exploit-chains">Anthropic Frontier Red Team publishes five Claude-built browser and OS exploit chains</a></li>
+        <li><a href="#gsa-expands-anthropic-onegov-deal-to-40-token-discounts-for-all-government-tiers">GSA expands Anthropic OneGov deal to 40% token discounts for all government tiers</a></li>
+        <li><a href="#cloudflare-discloses-cross-tenant-glm-5-3-workers-ai-kv-cache-leak-affecting-155-responses">Cloudflare discloses cross-tenant GLM-5.3 Workers AI KV cache leak affecting 155 responses</a></li>
+        <li><a href="#axiom-releases-a-sorry-free-lean-formalization-of-finite-simple-group-classification">Axiom releases a sorry-free Lean formalization of finite simple group classification</a></li>
+        <li><a href="#reuters-reports-openai-plans-to-purchase-google-tensor-processing-units">Reuters reports OpenAI plans to purchase Google Tensor Processing Units</a></li>
         <li><a href="#emerging-trends">Emerging AI Trends</a></li>
-        <li><a href="#developer-coding">Developer & Coding AI</a></li>
+        <li><a href="#world-models-become-agent-training-sandboxes">World models become agent training sandboxes</a></li>
+        <li><a href="#frontier-models-drive-coordinated-vulnerability-disclosure-at-scale">Frontier models drive coordinated vulnerability disclosure at scale</a></li>
+        <li><a href="#public-sector-ai-shifts-from-seat-licenses-to-metered-tokens">Public-sector AI shifts from seat licenses to metered tokens</a></li>
+        <li><a href="#developer-coding">Developer &amp; Coding AI</a></li>
         <li><a href="#agentic-watch">Agentic AI Watch</a></li>
         <li><a href="#security-watch">AI Security Watch</a></li>
         <li><a href="#research">Research Worth Reading</a></li>
+        <li><a href="#my-credentials-please-detecting-filesystem-capability-laundering-in-mcp-servers-at-scale">My Credentials, Please: Detecting Filesystem Capability Laundering in MCP Servers at Scale</a></li>
+        <li><a href="#agentic-ai-defense-decode-time-provenance-binding-for-mcp">Agentic AI Defense: Decode-Time Provenance Binding for MCP</a></li>
         <li><a href="#watch-next">What to Watch Next</a></li>
         <li><a href="#bottom-line">Bottom Line</a></li>
       </ul>
     </nav>
+      </details>
+      <div class="toc-desktop">
+
+    <nav class="toc" aria-label="Table of contents">
+      <h2>On this page</h2>
+      <ul>
+        <li><a href="#top-developments">Top Developments</a></li>
+        <li><a href="#google-deepmind-launches-genie-4-with-native-audio-and-gemini-steered-scenes">Google DeepMind launches Genie 4 with native audio and Gemini-steered scenes</a></li>
+        <li><a href="#anthropic-frontier-red-team-publishes-five-claude-built-browser-and-os-exploit-chains">Anthropic Frontier Red Team publishes five Claude-built browser and OS exploit chains</a></li>
+        <li><a href="#gsa-expands-anthropic-onegov-deal-to-40-token-discounts-for-all-government-tiers">GSA expands Anthropic OneGov deal to 40% token discounts for all government tiers</a></li>
+        <li><a href="#cloudflare-discloses-cross-tenant-glm-5-3-workers-ai-kv-cache-leak-affecting-155-responses">Cloudflare discloses cross-tenant GLM-5.3 Workers AI KV cache leak affecting 155 responses</a></li>
+        <li><a href="#axiom-releases-a-sorry-free-lean-formalization-of-finite-simple-group-classification">Axiom releases a sorry-free Lean formalization of finite simple group classification</a></li>
+        <li><a href="#reuters-reports-openai-plans-to-purchase-google-tensor-processing-units">Reuters reports OpenAI plans to purchase Google Tensor Processing Units</a></li>
+        <li><a href="#emerging-trends">Emerging AI Trends</a></li>
+        <li><a href="#world-models-become-agent-training-sandboxes">World models become agent training sandboxes</a></li>
+        <li><a href="#frontier-models-drive-coordinated-vulnerability-disclosure-at-scale">Frontier models drive coordinated vulnerability disclosure at scale</a></li>
+        <li><a href="#public-sector-ai-shifts-from-seat-licenses-to-metered-tokens">Public-sector AI shifts from seat licenses to metered tokens</a></li>
+        <li><a href="#developer-coding">Developer &amp; Coding AI</a></li>
+        <li><a href="#agentic-watch">Agentic AI Watch</a></li>
+        <li><a href="#security-watch">AI Security Watch</a></li>
+        <li><a href="#research">Research Worth Reading</a></li>
+        <li><a href="#my-credentials-please-detecting-filesystem-capability-laundering-in-mcp-servers-at-scale">My Credentials, Please: Detecting Filesystem Capability Laundering in MCP Servers at Scale</a></li>
+        <li><a href="#agentic-ai-defense-decode-time-provenance-binding-for-mcp">Agentic AI Defense: Decode-Time Provenance Binding for MCP</a></li>
+        <li><a href="#watch-next">What to Watch Next</a></li>
+        <li><a href="#bottom-line">Bottom Line</a></li>
+      </ul>
+    </nav>
+      </div>
     </aside>
     <main class="report-content">
-<h2 id="top-developments">🔥 Top Developments</h2>
+<article class="report" data-report-date="2026-10-28" data-report-title="AI Daily Intelligence — October 28, 2026" data-reading-minutes="10">
+<div class="report-body" data-report-body>
+<h2 id="top-developments">Top Developments</h2>
 
 <div class="dev-card">
-  <h3>Google DeepMind launches Genie 4 with native audio and Gemini-steered scenes</h3>
-  <p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 5 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Models / Agents</p>
+  <h3 id="google-deepmind-launches-genie-4-with-native-audio-and-gemini-steered-scenes">Google DeepMind launches Genie 4 with native audio and Gemini-steered scenes</h3>
+  <p class="meta"><span class="stars">Impact: 5/5</span><span class="visually-hidden">Impact: 5 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Models / Agents</p>
   <p><strong>What happened:</strong> On October 27, 2026, Google DeepMind announced Genie 4 as a real-time world model. It generates photorealistic interactive worlds with ambient audio, music, and dialogue, steered by Gemini models and natural-language edits.</p>
   <p><strong>Why it matters:</strong> DeepMind positions Genie 4 as a sandbox for robot and agent training before real-world deployment. Access starts with trusted testers, then Google AI Ultra subscribers and selected Gemini API partners.</p>
   <p><span class="takeaway">Monitor it</span> — Join the Project Genie waitlist if agent simulators could replace brittle UI mocks in your test plan.</p>
@@ -98,8 +144,8 @@
 </div>
 
 <div class="dev-card">
-  <h3>Anthropic Frontier Red Team publishes five Claude-built browser and OS exploit chains</h3>
-  <p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 5 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Security / Research</p>
+  <h3 id="anthropic-frontier-red-team-publishes-five-claude-built-browser-and-os-exploit-chains">Anthropic Frontier Red Team publishes five Claude-built browser and OS exploit chains</h3>
+  <p class="meta"><span class="stars">Impact: 5/5</span><span class="visually-hidden">Impact: 5 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Security / Research</p>
   <p><strong>What happened:</strong> On October 27, 2026, Anthropic described five attack chains from an unreleased internal model. Targets included Chrome, Safari, Android lock screens, Windows HTTP/3 servers, and Linux multipath TCP listeners.</p>
   <p><strong>Why it matters:</strong> Google assigned 62 CVEs from the Chrome work through Chrome 156. Linux kernel CVE-2026-98432 was patched upstream after a zero-click remote root proof of concept.</p>
   <p><span class="takeaway">Adopt it</span> — Patch Chrome 156+, Safari updates, Android builds, Windows QUIC fixes, and maintained Linux kernels before expanding agent-driven scanning.</p>
@@ -107,8 +153,8 @@
 </div>
 
 <div class="dev-card">
-  <h3>GSA expands Anthropic OneGov deal to 40% token discounts for all government tiers</h3>
-  <p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 4 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Business / Developer Tools</p>
+  <h3 id="gsa-expands-anthropic-onegov-deal-to-40-token-discounts-for-all-government-tiers">GSA expands Anthropic OneGov deal to 40% token discounts for all government tiers</h3>
+  <p class="meta"><span class="stars">Impact: 4/5</span><span class="visually-hidden">Impact: 4 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Business / Developer Tools</p>
   <p><strong>What happened:</strong> On October 27, 2026, GSA and Anthropic expanded OneGov pricing. Federal, state, local, tribal, and territorial buyers get a 40% discount on Claude Enterprise, Claude for Government, and the Claude API with consumption billing.</p>
   <p><strong>Why it matters:</strong> Anthropic estimates about $1 billion in savings with no minimum spend. FedRAMP High paths cover sensitive unclassified workloads on direct sales and major cloud marketplaces.</p>
   <p><span class="takeaway">Monitor it</span> — Map OneGov ordering paths if your product sells into U.S. public-sector Claude deployments this quarter.</p>
@@ -116,8 +162,8 @@
 </div>
 
 <div class="dev-card">
-  <h3>Cloudflare discloses cross-tenant GLM-5.3 Workers AI KV cache leak affecting 155 responses</h3>
-  <p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 5 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Security / Infrastructure</p>
+  <h3 id="cloudflare-discloses-cross-tenant-glm-5-3-workers-ai-kv-cache-leak-affecting-155-responses">Cloudflare discloses cross-tenant GLM-5.3 Workers AI KV cache leak affecting 155 responses</h3>
+  <p class="meta"><span class="stars">Impact: 5/5</span><span class="visually-hidden">Impact: 5 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Security / Infrastructure</p>
   <p><strong>What happened:</strong> On October 26, 2026, Cloudflare published a coordinated disclosure with SGLang. Between August 27 and September 9, 2026, 155 GLM-5.3 responses above 681,280 tokens returned other customers' cached context.</p>
   <p><strong>Why it matters:</strong> A context-window versus KV-pool mismatch plus an SGLang rejection-path bug broke tenant isolation on disaggregated prefill and decode serving. Cloudflare restored the model September 9 after configuration and engine fixes.</p>
   <p><span class="takeaway">Adopt it</span> — Audit disaggregated SGLang deployments so pool capacity covers advertised context and upgrade isolation fixes from the October 26 advisory.</p>
@@ -125,8 +171,8 @@
 </div>
 
 <div class="dev-card">
-  <h3>Axiom releases a sorry-free Lean formalization of finite simple group classification</h3>
-  <p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 4 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Research / Developer Tools</p>
+  <h3 id="axiom-releases-a-sorry-free-lean-formalization-of-finite-simple-group-classification">Axiom releases a sorry-free Lean formalization of finite simple group classification</h3>
+  <p class="meta"><span class="stars">Impact: 4/5</span><span class="visually-hidden">Impact: 4 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Research / Developer Tools</p>
   <p><strong>What happened:</strong> On October 26, 2026, Axiom published a Lean 4 proof of the Classification of Finite Simple Groups. The project reports about 43.1 million Lean lines produced over 24 days with AI agent assistance.</p>
   <p><strong>Why it matters:</strong> The release documents 34 notable deviations from published proofs, including a fix for an Unbalanced Group Theorem route. Independent mathematicians have not yet confirmed the formal statement matches classical CFSG.</p>
   <p><span class="takeaway">Monitor it</span> — Treat the GitHub artifact as a regression target for formal-verification pipelines, not as settled mathematics until external review completes.</p>
@@ -134,32 +180,32 @@
 </div>
 
 <div class="dev-card">
-  <h3>Reuters reports OpenAI plans to purchase Google Tensor Processing Units</h3>
-  <p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 4 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Business / Infrastructure</p>
+  <h3 id="reuters-reports-openai-plans-to-purchase-google-tensor-processing-units">Reuters reports OpenAI plans to purchase Google Tensor Processing Units</h3>
+  <p class="meta"><span class="stars">Impact: 4/5</span><span class="visually-hidden">Impact: 4 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Business / Infrastructure</p>
   <p><strong>What happened:</strong> On October 28, 2026, Reuters reported via The Information that OpenAI plans to buy Google AI chips. The Hindu syndicated the story; terms, volumes, and timing were not disclosed.</p>
   <p><strong>Why it matters:</strong> OpenAI already rents Google TPUs and recently expanded Google Cloud distribution for frontier models. A direct purchase would deepen diversification beyond Nvidia GPUs if confirmed.</p>
   <p><span class="takeaway">Ignore for now</span> — Wait for official confirmation before rebasing capacity plans on TPU purchases rather than existing cloud rentals.</p>
   <p><strong>Source:</strong> <a href="https://www.thehindu.com/sci-tech/technology/openai-plans-to-buy-googles-ai-chips-report/article71634170.ece" target="_blank" rel="noopener noreferrer">The Hindu (Reuters)</a></p>
 </div>
 
-<h2 id="emerging-trends">🧠 Emerging AI Trends</h2>
+<h2 id="emerging-trends">Emerging AI Trends</h2>
 
-<h3>World models become agent training sandboxes</h3>
+<h3 id="world-models-become-agent-training-sandboxes">World models become agent training sandboxes</h3>
 <p><strong>What's changing:</strong> Genie 4 couples Gemini reasoning with frame-by-frame worlds, native audio, and live prompt edits for trusted testers.</p>
 <p><strong>Why it matters:</strong> Teams building physical or browser agents gain synthetic environments that react to language without hand-authored simulators for every scenario.</p>
 <p><strong>Watch next:</strong> Gemini API early-access partners publishing robot or web-agent benchmarks trained inside Genie scenes.</p>
 
-<h3>Frontier models drive coordinated vulnerability disclosure at scale</h3>
+<h3 id="frontier-models-drive-coordinated-vulnerability-disclosure-at-scale">Frontier models drive coordinated vulnerability disclosure at scale</h3>
 <p><strong>What's changing:</strong> Anthropic's Frontier Red Team released multi-stage exploit chains across proprietary browsers, mobile lock screens, and kernel networking stacks in one post.</p>
 <p><strong>Why it matters:</strong> Security teams must assume automated discovery can outpace manual review on codebases that already ship weekly patches.</p>
 <p><strong>Watch next:</strong> Vendor advisories tied to the disclosed Chrome, Safari, Android, Windows, and Linux fixes over the next 90-day disclosure window.</p>
 
-<h3>Public-sector AI shifts from seat licenses to metered tokens</h3>
+<h3 id="public-sector-ai-shifts-from-seat-licenses-to-metered-tokens">Public-sector AI shifts from seat licenses to metered tokens</h3>
 <p><strong>What's changing:</strong> GSA's refreshed Anthropic OneGov agreement mirrors OpenAI's consumption-based federal pricing with broad state and local eligibility.</p>
 <p><strong>Why it matters:</strong> Integrators must quote variable token spend instead of flat per-seat fees when bidding government agent workflows.</p>
 <p><strong>Watch next:</strong> Agency task orders showing whether discounted Claude API usage displaces self-hosted open-weight pilots.</p>
 
-<h2 id="developer-coding">💻 Developer & Coding AI</h2>
+<h2 id="developer-coding">Developer & Coding AI</h2>
 <ul>
   <li><strong>GitHub Copilot assisted permissions:</strong> Copilot CLI, the Copilot app, and VS Code now use a model to auto-approve clearly safe tool, path, and URL requests while prompting on uncertain ones. Enterprise admins can disable assisted mode separately from allow-all bypass. <a href="https://github.blog/changelog/2026-10-26-github-copilot-assisted-permissions-generally-available/" target="_blank" rel="noopener noreferrer">GitHub Changelog</a></li>
   <li><strong>Cursor Agent SDK:</strong> Cursor's Agent SDK is generally available for agents defined in Markdown and TypeScript, with evals, event replay, and one-command deploy to Cursor infrastructure or a self-hosted Node process. <a href="https://cursor.com/blog/agent-sdk" target="_blank" rel="noopener noreferrer">Cursor blog</a> · <a href="https://cursor.com/docs/agent-sdk/changelog" target="_blank" rel="noopener noreferrer">Changelog</a></li>
@@ -168,7 +214,7 @@
   <li><strong>n8n 3.0 beta:</strong> n8n 3.0.0 beta on October 27, 2026, removes legacy nodes and requires Docker for self-hosting. Stable release is planned for early December after migration reports. <a href="https://docs.n8n.io/release-notes" target="_blank" rel="noopener noreferrer">n8n release notes</a></li>
 </ul>
 
-<h2 id="agentic-watch">🧩 Agentic AI Watch</h2>
+<h2 id="agentic-watch">Agentic AI Watch</h2>
 <ul>
   <li><strong>Genie plus Gemini Robotics:</strong> DeepMind demos pair Gemini 4 Argon task planning with Genie 4 simulations, letting teams rehearse multi-step robot actions in generated worlds before hardware runs. <a href="https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/" target="_blank" rel="noopener noreferrer">Google DeepMind</a></li>
   <li><strong>Cloudflare internal browser hosts:</strong> Agents SDK 0.31.0 lets browser agents hit dev servers and workspace folders on internal hostnames without exposing those endpoints to the public internet. <a href="https://github.com/cloudflare/agents/releases/tag/agents%400.31.0" target="_blank" rel="noopener noreferrer">GitHub release</a></li>
@@ -176,7 +222,7 @@
   <li><strong>Copilot permission mediation:</strong> Assisted permissions insert a model review between enterprise ask rules and automatic execution, reducing prompt fatigue without enabling full bypass mode. <a href="https://docs.github.com/en/copilot/concepts/customizations/allowing-safe-commands" target="_blank" rel="noopener noreferrer">GitHub Docs</a></li>
 </ul>
 
-<h2 id="security-watch">🔐 AI Security Watch</h2>
+<h2 id="security-watch">AI Security Watch</h2>
 
 <div class="security-item">
   <p><strong>Issue:</strong> <em>Cloudflare Workers AI GLM-5.3 returned 155 cross-tenant responses when prompts exceeded the prefill KV cache pool, leaking prior sessions through SGLang stale cache pages.</em></p>
@@ -192,21 +238,21 @@
   <p><strong>Recommended action:</strong> Enforce current Chrome, Safari, and Android security updates, apply Microsoft and Linux vendor patches for disclosed CVEs, and restrict agent auto-approval on security review tools.</p>
 </div>
 
-<h2 id="research">📚 Research Worth Reading</h2>
+<h2 id="research">Research Worth Reading</h2>
 
-<h3>My Credentials, Please: Detecting Filesystem Capability Laundering in MCP Servers at Scale</h3>
+<h3 id="my-credentials-please-detecting-filesystem-capability-laundering-in-mcp-servers-at-scale">My Credentials, Please: Detecting Filesystem Capability Laundering in MCP Servers at Scale</h3>
 <p><strong>Problem:</strong> Local MCP deployments often grant broad host filesystem access after a user approves a narrow tool contract.</p>
 <p><strong>Key idea:</strong> MCP-FSD catalogs servers, infers least-privilege boundaries, plants credential fixtures outside them, and dynamically tests whether arguments exfiltrate files anyway.</p>
 <p><strong>Why developers should care:</strong> The study finds 150 confirmed vulnerable servers among triaged registries, including two CVEs in Anthropic's Git MCP Server.</p>
 <p><strong>Paper:</strong> <a href="https://arxiv.org/abs/2610.22301" target="_blank" rel="noopener noreferrer">arXiv:2610.22301</a></p>
 
-<h3>Agentic AI Defense: Decode-Time Provenance Binding for MCP</h3>
+<h3 id="agentic-ai-defense-decode-time-provenance-binding-for-mcp">Agentic AI Defense: Decode-Time Provenance Binding for MCP</h3>
 <p><strong>Problem:</strong> Indirect prompt injection can hide instructions in tool outputs, including steganographic images that text scanners miss.</p>
 <p><strong>Key idea:</strong> Decode-time provenance binding labels untrusted decoded bytes, tracks taint in an MCP ledger, and blocks critical tool calls influenced by unauthenticated content.</p>
 <p><strong>Why developers should care:</strong> On a three-agent MCP testbed, the defense blocked 24 adaptive payloads after keyword and regex baselines still allowed 62.5% success.</p>
 <p><strong>Paper:</strong> <a href="https://arxiv.org/abs/2610.31974" target="_blank" rel="noopener noreferrer">arXiv:2610.31974</a></p>
 
-<h2 id="watch-next">🚀 What to Watch Next</h2>
+<h2 id="watch-next">What to Watch Next</h2>
 <ul>
   <li><strong>Genie 4 developer access:</strong> Google plans Gemini API and AI Studio early access after the trusted-tester preview. <em>Our read:</em> Simulation-backed agent evals may arrive before broadly priced world-model APIs.</li>
   <li><strong>Anthropic IPO roadshow:</strong> Anthropic filed Form S-1 on October 26 while expanding federal pricing on October 27. <em>Our read:</em> Public filings may force sharper Claude API price and safety disclosures for enterprise buyers.</li>
@@ -216,24 +262,32 @@
 </ul>
 
 <div class="bottom-line" id="bottom-line">
-  <h3>🎯 Bottom Line</h3>
+  <h3>Bottom Line</h3>
   <p>October 27 brought Genie 4's interactive world simulation and Anthropic's public exploit-chain disclosure, while October 26 added Cloudflare's GLM-5.3 tenant isolation postmortem and Axiom's massive Lean formalization drop.</p>
   <p>Government and enterprise buyers gained clearer Claude token economics through GSA OneGov, even as security teams face faster automated vulnerability discovery.</p>
   <p>Developers should patch disclosed browser and kernel issues, validate SGLang long-context configs, and trial Copilot assisted permissions or the Cursor Agent SDK on low-risk workflows.</p>
   <p>Monitor Genie access, OpenAI chip reports, and independent reviews of the CFSG Lean artifact before betting production roadmaps on those milestones.</p>
 </div>
+</div>
+</article>
+
+    <section class="related-reports" data-related-reports>
+      <h2>Related reports</h2>
+      <p class="related-reports-note">Browse the <a href="../archive/index.html">archive</a> for earlier briefings.</p>
+
+    <nav class="report-pager" aria-label="Adjacent briefings"><a class="report-prev" href="2026-10-27.html">← Previous day · October 27, 2026</a> <a class="report-next" href="2026-10-29.html">Next day · October 29, 2026 →</a></nav>
+    </section>
       <p class="signature">Drafted by AI from the sources linked above. Verify details before acting on them. · <a href="https://github.com/HimanshuRamavat07/HimanshuRamavat07" target="_blank" rel="noopener noreferrer">Source repository</a></p>
     </main>
   </div>
 </div>
   <footer class="site-footer">
     <div class="site-footer-inner">
-      <div class="site-footer-brand">Daily Intelligence</div>
+      <p class="site-footer-copy">&copy; 2026 AI Daily Intelligence · Himanshu Ramavat</p>
       <div class="site-footer-links">
         <a href="https://github.com/HimanshuRamavat07/HimanshuRamavat07" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <button type="button" class="automation-info-trigger" data-open-automation-modal>Automation Info</button>
+        <button type="button" class="automation-info-trigger" data-open-automation-modal>Automation</button>
       </div>
-      <p class="site-footer-copy">&copy; 2026 Himanshu Ramavat &middot; Automated by Cursor</p>
     </div>
   </footer>
   <div class="automation-modal-overlay" id="automation-modal-overlay">

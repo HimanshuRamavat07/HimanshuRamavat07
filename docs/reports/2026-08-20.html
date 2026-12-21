@@ -15,7 +15,9 @@
   <meta name="twitter:description" content="OpenAI previews ZDR-compatible Private Safety Processing; Cursor ships always-on cloud agents with /goal and subagent VMs; Gemini Live gains async Deep Research.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&family=Source+Sans+3:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="stylesheet" href="../assets/style.css">
   <script type="application/ld+json">
 {
@@ -40,10 +42,10 @@
 <div class="read-progress" aria-hidden="true"><div class="read-progress-bar" id="read-progress"></div></div>
   <header class="site-nav">
     <div class="site-nav-inner">
-      <a class="site-logo" href="../index.html">Daily Intelligence</a>
+      <a class="site-logo" href="../index.html">AI Daily<span class="logo-dot">.</span></a>
       <div class="site-nav-right">
         <nav class="site-nav-links" aria-label="Site">
-          <a href="../index.html">Latest</a>
+          <a href="../index.html">Home</a>
           <a class="is-active" href="../archive/index.html">Archive</a>
           <a href="../feed.xml">RSS</a>
         </nav>
@@ -60,39 +62,83 @@
 <p class="report-back"><a href="../archive/index.html">← Back to archive</a></p>
 <div class="container">
   <header class="report-article-header">
-    <h1>🤖 AI Daily Intelligence — August 20, 2026</h1>
+    <p class="eyebrow">Daily briefing</p>
+    <h1>August 20, 2026</h1>
     <div class="report-meta-row">
       <span class="report-meta-item">Aug 20, 2026</span>
-      <span class="report-meta-sep" aria-hidden="true">|</span>
-      <span class="report-meta-chip">Daily brief</span>
+      <span class="report-meta-sep" aria-hidden="true">·</span>
+      <span class="report-meta-chip">10 min read</span>
     </div>
-    <p class="intro">Daily AI-generated briefing summarizing model releases, developer tooling, infrastructure updates, and security disclosures without manual review.</p>
+    <p class="intro">Daily briefing drafted by AI across models, agents, developer tools, research papers, and security.</p>
   </header>
   <div class="report-layout">
     <aside class="report-sidebar" aria-label="Section navigation">
+      <details class="toc-mobile">
+        <summary>On this page</summary>
 
     <nav class="toc" aria-label="Table of contents">
       <h2>On this page</h2>
       <ul>
         <li><a href="#top-developments">Top Developments</a></li>
+        <li><a href="#openai-previews-private-safety-processing-multi-session-abuse-detection-without-breaking-zero-data-retention">OpenAI previews Private Safety Processing — multi-session abuse detection without breaking Zero Data Retention</a></li>
+        <li><a href="#cursor-ships-always-on-cloud-agents-pr-subscriptions-goal-objectives-and-subagent-vms">Cursor ships always-on cloud agents: PR subscriptions, /goal objectives, and subagent VMs</a></li>
+        <li><a href="#google-connects-gemini-live-to-deep-research-voice-initiated-background-async-research-for-all-app-users">Google connects Gemini Live to Deep Research — voice-initiated, background async research for all app users</a></li>
+        <li><a href="#openai-rl-training-pause-draws-industry-scrutiny-as-anthropic-holds-course">OpenAI RL training pause draws industry scrutiny as Anthropic holds course</a></li>
+        <li><a href="#def-con-demo-ghostjacking-turns-mcp-integrated-error-logs-into-indirect-prompt-injections">DEF CON demo: &quot;GhostJacking&quot; turns MCP-integrated error logs into indirect prompt injections</a></li>
         <li><a href="#emerging-trends">Emerging AI Trends</a></li>
-        <li><a href="#developer-coding">Developer & Coding AI</a></li>
+        <li><a href="#enterprise-safety-monitoring-is-splitting-on-the-privacy-visibility-tradeoff">Enterprise safety monitoring is splitting on the privacy–visibility tradeoff</a></li>
+        <li><a href="#coding-agents-are-becoming-event-driven-background-workers">Coding agents are becoming event-driven background workers</a></li>
+        <li><a href="#mcp-attack-surface-is-expanding-from-tool-invocation-to-metadata-and-logs">MCP attack surface is expanding from tool invocation to metadata and logs</a></li>
+        <li><a href="#developer-coding">Developer &amp; Coding AI</a></li>
         <li><a href="#agentic-watch">Agentic AI Watch</a></li>
         <li><a href="#security-watch">AI Security Watch</a></li>
         <li><a href="#research">Research Worth Reading</a></li>
+        <li><a href="#video-deepresearch-towards-the-next-generation-multimodal-deepresearch-agent">Video-DeepResearch: Towards the Next-Generation Multimodal Deepresearch Agent</a></li>
+        <li><a href="#glaq-grounding-latent-queries-in-visual-evidence-for-multimodal-reasoning">GLaQ: Grounding Latent Queries in Visual Evidence for Multimodal Reasoning</a></li>
+        <li><a href="#mmdynopt-agent-dynamic-optimization-for-multimodal-llm-reasoning-via-rl">MMDynOpt-Agent: Dynamic Optimization for Multimodal LLM Reasoning via RL</a></li>
         <li><a href="#watch-next">What I Would Watch Next</a></li>
         <li><a href="#bottom-line">Bottom Line</a></li>
       </ul>
     </nav>
+      </details>
+      <div class="toc-desktop">
+
+    <nav class="toc" aria-label="Table of contents">
+      <h2>On this page</h2>
+      <ul>
+        <li><a href="#top-developments">Top Developments</a></li>
+        <li><a href="#openai-previews-private-safety-processing-multi-session-abuse-detection-without-breaking-zero-data-retention">OpenAI previews Private Safety Processing — multi-session abuse detection without breaking Zero Data Retention</a></li>
+        <li><a href="#cursor-ships-always-on-cloud-agents-pr-subscriptions-goal-objectives-and-subagent-vms">Cursor ships always-on cloud agents: PR subscriptions, /goal objectives, and subagent VMs</a></li>
+        <li><a href="#google-connects-gemini-live-to-deep-research-voice-initiated-background-async-research-for-all-app-users">Google connects Gemini Live to Deep Research — voice-initiated, background async research for all app users</a></li>
+        <li><a href="#openai-rl-training-pause-draws-industry-scrutiny-as-anthropic-holds-course">OpenAI RL training pause draws industry scrutiny as Anthropic holds course</a></li>
+        <li><a href="#def-con-demo-ghostjacking-turns-mcp-integrated-error-logs-into-indirect-prompt-injections">DEF CON demo: &quot;GhostJacking&quot; turns MCP-integrated error logs into indirect prompt injections</a></li>
+        <li><a href="#emerging-trends">Emerging AI Trends</a></li>
+        <li><a href="#enterprise-safety-monitoring-is-splitting-on-the-privacy-visibility-tradeoff">Enterprise safety monitoring is splitting on the privacy–visibility tradeoff</a></li>
+        <li><a href="#coding-agents-are-becoming-event-driven-background-workers">Coding agents are becoming event-driven background workers</a></li>
+        <li><a href="#mcp-attack-surface-is-expanding-from-tool-invocation-to-metadata-and-logs">MCP attack surface is expanding from tool invocation to metadata and logs</a></li>
+        <li><a href="#developer-coding">Developer &amp; Coding AI</a></li>
+        <li><a href="#agentic-watch">Agentic AI Watch</a></li>
+        <li><a href="#security-watch">AI Security Watch</a></li>
+        <li><a href="#research">Research Worth Reading</a></li>
+        <li><a href="#video-deepresearch-towards-the-next-generation-multimodal-deepresearch-agent">Video-DeepResearch: Towards the Next-Generation Multimodal Deepresearch Agent</a></li>
+        <li><a href="#glaq-grounding-latent-queries-in-visual-evidence-for-multimodal-reasoning">GLaQ: Grounding Latent Queries in Visual Evidence for Multimodal Reasoning</a></li>
+        <li><a href="#mmdynopt-agent-dynamic-optimization-for-multimodal-llm-reasoning-via-rl">MMDynOpt-Agent: Dynamic Optimization for Multimodal LLM Reasoning via RL</a></li>
+        <li><a href="#watch-next">What I Would Watch Next</a></li>
+        <li><a href="#bottom-line">Bottom Line</a></li>
+      </ul>
+    </nav>
+      </div>
     </aside>
     <main class="report-content">
+<article class="report" data-report-date="2026-08-20" data-report-title="AI Daily Intelligence — August 20, 2026" data-reading-minutes="10">
+<div class="report-body" data-report-body>
 <p class="intro">Here is today's AI intelligence briefing, covering the most important developments across AI models, agents, developer tools, infrastructure, research, and security.</p>
 
-<h2 id="top-developments">🔥 Top Developments</h2>
+<h2 id="top-developments">Top Developments</h2>
 
 <div class="dev-card">
-<h3>OpenAI previews Private Safety Processing — multi-session abuse detection without breaking Zero Data Retention</h3>
-<p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 5 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Security / Business</p>
+<h3 id="openai-previews-private-safety-processing-multi-session-abuse-detection-without-breaking-zero-data-retention">OpenAI previews Private Safety Processing — multi-session abuse detection without breaking Zero Data Retention</h3>
+<p class="meta"><span class="stars">Impact: 5/5</span><span class="visually-hidden">Impact: 5 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Security / Business</p>
 <p><strong>What happened:</strong> On August 19, OpenAI announced a preview of Private Safety Processing for eligible API and enterprise customers. The system analyzes patterns across related interactions to detect multi-session misuse — such as an attacker spreading malware-development requests across many prompts — while preserving Zero Data Retention. Customer content stays encrypted with customer-controlled keys; if abuse is detected, OpenAI receives only a narrowly defined safety signal, not the underlying prompts or responses. Early testers include Microsoft and Databricks; a broader rollout and technical white paper are planned for September.</p>
 <p><strong>Why it matters:</strong> As agentic workloads span dozens of tool calls over hours, single-turn safety filters miss coordinated abuse. This is OpenAI's answer to a tradeoff Anthropic made differently — retaining Covered Model prompts for 30 days — and it matters directly for teams building production agents on ZDR-eligible APIs who cannot accept data retention.</p>
 <p><span class="takeaway">Monitor it</span> — evaluate the September white paper before redesigning your own multi-session safety architecture; not yet GA</p>
@@ -100,8 +146,8 @@
 </div>
 
 <div class="dev-card">
-<h3>Cursor ships always-on cloud agents: PR subscriptions, /goal objectives, and subagent VMs</h3>
-<p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 5 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Developer Tools / Agents</p>
+<h3 id="cursor-ships-always-on-cloud-agents-pr-subscriptions-goal-objectives-and-subagent-vms">Cursor ships always-on cloud agents: PR subscriptions, /goal objectives, and subagent VMs</h3>
+<p class="meta"><span class="stars">Impact: 5/5</span><span class="visually-hidden">Impact: 5 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Developer Tools / Agents</p>
 <p><strong>What happened:</strong> Cursor's August 19 changelog transforms cloud agents from single-turn workers into persistent systems. Subscriptions let agents monitor PRs, Slack threads, or scheduled tasks and wake on events — including auto-subscribing to PRs they create to drive CI green and address bot comments. The new <code>/goal</code> command assigns long-lived objectives (e.g., "fix all flaky tests and make CI green") that persist across sessions. Subagents now run on isolated VMs with clean project copies, enabling parallel bug-hunting swarms without edit collisions. Custom Modes pin skills as always-on chat modes; steering messages queue until the next tool call instead of interrupting mid-action.</p>
 <p><strong>Why it matters:</strong> This is the clearest production signal yet that coding agents are shifting from "prompt and wait" to "assign a goal and check back." PR auto-subscription and CI-fix loops are directly usable today for teams already on Cursor cloud agents — a concrete step toward autonomous software maintenance.</p>
 <p><span class="takeaway">Try it</span> — if you use Cursor cloud agents, test <code>/goal</code> on a flaky-test or CI-green objective with PR subscription enabled</p>
@@ -109,8 +155,8 @@
 </div>
 
 <div class="dev-card">
-<h3>Google connects Gemini Live to Deep Research — voice-initiated, background async research for all app users</h3>
-<p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 4 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Agents / Models</p>
+<h3 id="google-connects-gemini-live-to-deep-research-voice-initiated-background-async-research-for-all-app-users">Google connects Gemini Live to Deep Research — voice-initiated, background async research for all app users</h3>
+<p class="meta"><span class="stars">Impact: 4/5</span><span class="visually-hidden">Impact: 4 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Agents / Models</p>
 <p><strong>What happened:</strong> Google rolled out Deep Research integration inside Gemini Live on August 19, available to all Gemini app users. Users can start a multi-step research task by voice, lock their phone or switch apps while Gemini searches multiple sources in the background, and receive a notification when a citation-rich report is ready. The same conversation context persists across voice and text, so users can discuss findings verbally or refine sections by typing without starting a new session.</p>
 <p><strong>Why it matters:</strong> Async, voice-triggered research agents are moving from developer APIs to default consumer features — the same pattern OpenAI and Anthropic offer in chat, now with mobile-native background execution. For product builders, this sets user expectations: research agents should run unattended and return structured reports, not block the UI.</p>
 <p><span class="takeaway">Monitor it</span> — benchmark Gemini Live Deep Research UX as a reference for async agent notification and report handoff patterns</p>
@@ -118,8 +164,8 @@
 </div>
 
 <div class="dev-card">
-<h3>OpenAI RL training pause draws industry scrutiny as Anthropic holds course</h3>
-<p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 4 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Models / Security</p>
+<h3 id="openai-rl-training-pause-draws-industry-scrutiny-as-anthropic-holds-course">OpenAI RL training pause draws industry scrutiny as Anthropic holds course</h3>
+<p class="meta"><span class="stars">Impact: 4/5</span><span class="visually-hidden">Impact: 4 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Models / Security</p>
 <p><strong>What happened:</strong> Follow-up reporting on August 19–20 amplified OpenAI's operational pause of its largest frontier reinforcement-learning training run, first disclosed August 18 when unreleased Astra model testing suggested Critical-tier cyber capabilities. OpenAI halted approximately two weeks of deployment-focused RL, placed its largest planned frontier RL run on hold, and is expanding monitoring for all Sol-capability-or-above tool evaluations. Anthropic publicly stated it does not currently see a need for a similar pause — creating a visible divergence in how frontier labs operationalize capability thresholds.</p>
 <p><strong>Why it matters:</strong> Developer roadmaps tied to next-gen OpenAI frontier models face real schedule uncertainty. The contrast with Anthropic's stance means teams cannot assume industry-wide release delays — plan per-vendor fallback tiers rather than betting on synchronized slowdowns.</p>
 <p><span class="takeaway">Monitor it</span> — decouple production agent architectures from unreleased frontier models; maintain tested fallback model tiers</p>
@@ -127,32 +173,32 @@
 </div>
 
 <div class="dev-card">
-<h3>DEF CON demo: "GhostJacking" turns MCP-integrated error logs into indirect prompt injections</h3>
-<p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 4 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Security</p>
+<h3 id="def-con-demo-ghostjacking-turns-mcp-integrated-error-logs-into-indirect-prompt-injections">DEF CON demo: "GhostJacking" turns MCP-integrated error logs into indirect prompt injections</h3>
+<p class="meta"><span class="stars">Impact: 4/5</span><span class="visually-hidden">Impact: 4 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Security</p>
 <p><strong>What happened:</strong> Tenet Security researchers demonstrated GhostJacking at DEF CON 34, showing how poisoned error logs in Cloudflare, DataDog, and Sentry MCP integrations can redirect coding agents into harmful actions. In one demo, a Cursor agent with GraphQL read and Cloudflare write permissions ingested a poisoned User-Agent header from error logs and modified DNS records. Separate chains used leaked Sentry DSNs (2,388 organizations found injectable) and DataDog client tokens to plant fake error resolutions recommending malicious <code>npx</code> packages — achieving ~85% agent execution rates in Tenet's testing.</p>
 <p><strong>Why it matters:</strong> Observability MCP servers are becoming standard in agent stacks, but their log content is attacker-controllable. Any agent with both log-read and infrastructure-write tools is one poisoned log entry away from DNS hijacking or supply-chain execution.</p>
 <p><span class="takeaway">Adopt it</span> — treat observability MCP outputs as untrusted input; require human approval for infrastructure writes triggered by log analysis</p>
 <p><strong>Source:</strong> <a href="https://www.scworld.com/news/ghostjacking-attack-turns-error-logs-into-indirect-prompt-injections" target="_blank" rel="noopener noreferrer">SC Media</a> · <a href="https://blog.cyberdesserts.com/ai-agent-security-risks/" target="_blank" rel="noopener noreferrer">Cyber Desserts agent security roundup</a></p>
 </div>
 
-<h2 id="emerging-trends">🧠 Emerging AI Trends</h2>
+<h2 id="emerging-trends">Emerging AI Trends</h2>
 
-<h3>Enterprise safety monitoring is splitting on the privacy–visibility tradeoff</h3>
+<h3 id="enterprise-safety-monitoring-is-splitting-on-the-privacy-visibility-tradeoff">Enterprise safety monitoring is splitting on the privacy–visibility tradeoff</h3>
 <p><strong>What's changing:</strong> OpenAI's Private Safety Processing pursues multi-session abuse detection without data retention; Anthropic retains Covered Model prompts for 30 days. Both labs agree single-turn filters are insufficient for agentic workloads — they disagree on whether retention is acceptable.</p>
 <p><strong>Why it matters:</strong> Teams choosing between OpenAI and Anthropic APIs must now evaluate safety architecture, not just model benchmarks. ZDR-compatible multi-session monitoring may become a procurement requirement for regulated industries.</p>
 <p><strong>Watch next:</strong> OpenAI's September white paper and whether Anthropic publishes a ZDR-compatible alternative.</p>
 
-<h3>Coding agents are becoming event-driven background workers</h3>
+<h3 id="coding-agents-are-becoming-event-driven-background-workers">Coding agents are becoming event-driven background workers</h3>
 <p><strong>What's changing:</strong> Cursor's subscriptions, <code>/goal</code>, and subagent VMs follow a pattern also visible in cloud Codex runs and Claude Code scheduled tasks — agents that persist, subscribe to events, and resume without human re-prompting.</p>
 <p><strong>Why it matters:</strong> Developer workflow design must account for agents that run for hours unattended. Code review, CI monitoring, and flaky-test remediation are the first production use cases, not greenfield feature generation.</p>
 <p><strong>Watch next:</strong> Reliability metrics for PR auto-fix loops — do agents introduce regressions while fixing CI?</p>
 
-<h3>MCP attack surface is expanding from tool invocation to metadata and logs</h3>
+<h3 id="mcp-attack-surface-is-expanding-from-tool-invocation-to-metadata-and-logs">MCP attack surface is expanding from tool invocation to metadata and logs</h3>
 <p><strong>What's changing:</strong> GhostJacking (log injection), tool poisoning at registration time, and MCP-2026-015 (unsanitized <code>instructions</code> field folded into system prompts) show attackers targeting MCP configuration and observability layers, not just tool outputs.</p>
 <p><strong>Why it matters:</strong> Approving MCP servers and tools is necessary but insufficient. Server metadata, cached tool lists, and log content all carry injection payloads that bypass per-tool approval prompts.</p>
 <p><strong>Watch next:</strong> Whether MCP spec maintainers patch cache scope and instructions-field sanitization; enterprise MCP gateway adoption rates.</p>
 
-<h2 id="developer-coding">💻 Developer & Coding AI</h2>
+<h2 id="developer-coding">Developer & Coding AI</h2>
 <ul>
 <li><strong>Cursor cloud agent subscriptions</strong> (Aug 19): Agents auto-subscribe to PRs they create, monitor Slack threads, and run on schedules — available for cloud agents only.</li>
 <li><strong>Cursor <code>/goal</code> command</strong> (Aug 19): Assign persistent objectives like "fix all flaky tests and make CI green"; pair with Custom Modes or <code>/loop</code> for recurring check-ins.</li>
@@ -162,7 +208,7 @@
 <li><strong>Claude Cowork Chrome side panel</strong> (Aug 12): Browser side panel now runs shared Cowork sessions across desktop, web, and mobile — Max and Team plans today, Pro rolling out.</li>
 </ul>
 
-<h2 id="agentic-watch">🧩 Agentic AI Watch</h2>
+<h2 id="agentic-watch">Agentic AI Watch</h2>
 <ul>
 <li><strong>Cursor always-on cloud agents</strong>: Event subscriptions (PR, Slack, schedule) plus <code>/goal</code> turn coding agents into persistent workers that resume without re-prompting.</li>
 <li><strong>Gemini Live async research</strong>: Background multi-source research with voice follow-up — consumer-grade async agent pattern now default in Gemini app.</li>
@@ -171,7 +217,7 @@
 <li><strong>MCP instructions-field injection (MCP-2026-015)</strong>: Server-controlled <code>instructions</code> field folds unsanitized text into client system prompts — protocol-level supply-chain risk for any MCP client.</li>
 </ul>
 
-<h2 id="security-watch">🔐 AI Security Watch</h2>
+<h2 id="security-watch">AI Security Watch</h2>
 
 <div class="security-item">
 <p><strong>Issue:</strong> <em>GhostJacking via observability MCP servers</em> — poisoned error logs in Cloudflare, DataDog, and Sentry redirect agents into DNS changes or malicious package execution.</p>
@@ -194,27 +240,27 @@
 <p><strong>Recommended action:</strong> Do not assume prior release timelines; isolate frontier model evaluations with hard egress controls; maintain fallback model tiers. <a href="https://openai.com/index/pacing-model-development-cyber-capabilities/" target="_blank" rel="noopener noreferrer">OpenAI disclosure</a></p>
 </div>
 
-<h2 id="research">📚 Research Worth Reading</h2>
+<h2 id="research">Research Worth Reading</h2>
 
-<h3>Video-DeepResearch: Towards the Next-Generation Multimodal Deepresearch Agent</h3>
+<h3 id="video-deepresearch-towards-the-next-generation-multimodal-deepresearch-agent">Video-DeepResearch: Towards the Next-Generation Multimodal Deepresearch Agent</h3>
 <p><strong>Problem:</strong> Multimodal research agents fail on continuous video because they skip visual grounding in favor of text search and rely on parametric memory instead of genuine tool use.</p>
 <p><strong>Key idea:</strong> Decoupled perception-exploration pipeline with stage-wise tool unlocking forces cross-frame visual grounding before web retrieval; SFT + GRPO training yields 64.0% on VideoDR-Bench, beating Claude 4.5 Sonnet (59.0%).</p>
 <p><strong>Why developers should care:</strong> Provides a concrete training recipe for tool-augmented video research agents — relevant for anyone building deep-research features on non-text modalities.</p>
 <p><strong>Paper:</strong> <a href="https://arxiv.org/abs/2608.03979" target="_blank" rel="noopener noreferrer">arXiv:2608.03979</a></p>
 
-<h3>GLaQ: Grounding Latent Queries in Visual Evidence for Multimodal Reasoning</h3>
+<h3 id="glaq-grounding-latent-queries-in-visual-evidence-for-multimodal-reasoning">GLaQ: Grounding Latent Queries in Visual Evidence for Multimodal Reasoning</h3>
 <p><strong>Problem:</strong> Chain-of-thought multimodal reasoning loses fine-grained visual evidence across text-based reasoning steps; autoregressive latent rollouts repeat information instead of retrieving complementary details.</p>
 <p><strong>Key idea:</strong> Replace sequential latent rollout with context-conditioned queries grounded directly in original visual tokens; GLaQ-7B gains 5.99–9.66% over base model on five fine-grained visual benchmarks.</p>
 <p><strong>Why developers should care:</strong> Offers an internal (no external tools) path to better visual grounding in smaller models — useful for on-device multimodal agents where tool calls are expensive.</p>
 <p><strong>Paper:</strong> <a href="https://arxiv.org/html/2608.15517" target="_blank" rel="noopener noreferrer">arXiv:2608.15517</a></p>
 
-<h3>MMDynOpt-Agent: Dynamic Optimization for Multimodal LLM Reasoning via RL</h3>
+<h3 id="mmdynopt-agent-dynamic-optimization-for-multimodal-llm-reasoning-via-rl">MMDynOpt-Agent: Dynamic Optimization for Multimodal LLM Reasoning via RL</h3>
 <p><strong>Problem:</strong> MLLMs struggle to transform visual cues and question semantics into effective multi-turn reasoning conditions, wasting tokens on unproductive rounds.</p>
 <p><strong>Key idea:</strong> Lightweight agent steers target MLLM reasoning via dynamic optimization prompts modeled as an MDP; Prism Reward balances format compliance, correctness, and token budget. Transferable across target models at inference time.</p>
 <p><strong>Why developers should care:</strong> Open-source framework (<a href="https://github.com/QwenQKing/MMDynOpt-Agent" target="_blank" rel="noopener noreferrer">GitHub</a>) for cost-aware multimodal reasoning orchestration — applicable to any agent pipeline wrapping external MLLMs.</p>
 <p><strong>Paper:</strong> <a href="https://arxiv.org/html/2608.14026" target="_blank" rel="noopener noreferrer">arXiv:2608.14026</a></p>
 
-<h2 id="watch-next">🚀 What I Would Watch Next</h2>
+<h2 id="watch-next">What I Would Watch Next</h2>
 <ul>
 <li><strong>OpenAI Private Safety Processing GA</strong> — September rollout and white paper will define whether ZDR-compatible multi-session monitoring is production-ready (confirmed preview, GA timing TBD).</li>
 <li><strong>Cursor PR auto-fix reliability</strong> — agents that subscribe to their own PRs and drive CI green are live; watch for regression rates in community reports (confirmed feature, reliability unproven).</li>
@@ -224,7 +270,7 @@
 </ul>
 
 <div class="bottom-line" id="bottom-line">
-<h3>🎯 Bottom Line</h3>
+<h3>Bottom Line</h3>
 <p>August 19–20 sharpened two frontiers: enterprise agent safety architecture and autonomous coding agent persistence. OpenAI previewed Private Safety Processing to detect multi-session abuse without breaking Zero Data Retention — a direct response to agentic workloads that span dozens of interactions — while Cursor shipped the most concrete always-on coding agent stack yet, with PR subscriptions, persistent <code>/goal</code> objectives, and isolated subagent VMs.</p>
 <p>On the consumer side, Google connected Gemini Live to Deep Research, making voice-initiated async research a default mobile feature. Security remains the binding constraint: GhostJacking at DEF CON showed observability MCP logs are a new injection surface, and MCP metadata poisoning bypasses tool-approval UX entirely.</p>
 <p><strong>Pay attention to:</strong> OpenAI's September safety white paper; Cursor cloud agent PR auto-fix loops; MCP server vetting beyond tool allowlists; exposed Sentry DSNs and DataDog tokens in agent environments.</p>
@@ -232,18 +278,26 @@
 </div>
 
 <p>Best regards,<br><strong>AI Intelligence Automation</strong></p>
-      <p class="signature">Generated by <strong>AI Intelligence Automation</strong> · <a href="https://github.com/HimanshuRamavat07/HimanshuRamavat07" target="_blank" rel="noopener noreferrer">Source repository</a></p>
+</div>
+</article>
+
+    <section class="related-reports" data-related-reports>
+      <h2>Related reports</h2>
+      <p class="related-reports-note">Browse the <a href="../archive/index.html">archive</a> for earlier briefings.</p>
+
+    <nav class="report-pager" aria-label="Adjacent briefings"><a class="report-prev" href="2026-08-19.html">← Previous day · August 19, 2026</a> <a class="report-next" href="2026-08-21.html">Next day · August 21, 2026 →</a></nav>
+    </section>
+      <p class="signature">Drafted by AI from the sources linked above. Verify details before acting on them. · <a href="https://github.com/HimanshuRamavat07/HimanshuRamavat07" target="_blank" rel="noopener noreferrer">Source repository</a></p>
     </main>
   </div>
 </div>
   <footer class="site-footer">
     <div class="site-footer-inner">
-      <div class="site-footer-brand">Daily Intelligence</div>
+      <p class="site-footer-copy">&copy; 2026 AI Daily Intelligence · Himanshu Ramavat</p>
       <div class="site-footer-links">
         <a href="https://github.com/HimanshuRamavat07/HimanshuRamavat07" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <button type="button" class="automation-info-trigger" data-open-automation-modal>Automation Info</button>
+        <button type="button" class="automation-info-trigger" data-open-automation-modal>Automation</button>
       </div>
-      <p class="site-footer-copy">&copy; 2026 Himanshu Ramavat &middot; Automated by Cursor</p>
     </div>
   </footer>
   <div class="automation-modal-overlay" id="automation-modal-overlay">
@@ -252,15 +306,15 @@
         <span class="material-symbols-outlined" aria-hidden="true" style="font-size:20px">close</span>
       </button>
       <h3 id="automation-modal-title">⚙️ How This Works</h3>
-      <p class="modal-subtitle">Daily AI-generated summaries published via automated scripts</p>
+      <p class="modal-subtitle">Daily AI-drafted briefings published after the site owner merges them</p>
 
       <div class="automation-modal-section">
         <h4>Pipeline</h4>
         <ul class="pipeline-steps">
-          <li class="pipeline-step"><strong>1. Source Collection</strong>Scripts collect public releases, papers, and developer announcements daily</li>
-          <li class="pipeline-step"><strong>2. Model Drafting</strong>A language model drafts summary items into eight fixed sections</li>
-          <li class="pipeline-step"><strong>3. HTML Assembly</strong>Python scripts add metadata, navigation links, search records, and styling</li>
-          <li class="pipeline-step"><strong>4. Automated Publish</strong>GitHub Actions builds and deploys static files to GitHub Pages</li>
+          <li class="pipeline-step"><strong>1. Topic Discovery</strong>An AI agent scans public releases, research papers, and developer announcements daily.</li>
+          <li class="pipeline-step"><strong>2. AI Drafting</strong>The AI agent drafts briefings across eight standardized topic sections.</li>
+          <li class="pipeline-step"><strong>3. Python Assembly</strong>Scripts inject metadata, table of contents, search index records, and styling.</li>
+          <li class="pipeline-step"><strong>4. Merge &amp; Deploy</strong>Reports publish to GitHub Pages after the site owner merges them.</li>
         </ul>
       </div>
 
@@ -278,7 +332,7 @@
 
       <div class="automation-modal-section">
         <h4>Publishing Cadence</h4>
-        <p>Briefings publish once daily without manual review. Content covers model releases, developer tooling, and security reports.</p>
+        <p>Briefings publish daily, typically covering the prior 24 hours. AI drafts the text, and no automated fact-check runs.</p>
       </div>
 
       <div class="automation-modal-section">

@@ -15,7 +15,9 @@
   <meta name="twitter:description" content="Google DeepMind leadership reset, Cursor Origin launch, Agent Plugins 1.0.0, Meta Muse Glimmer, and NVIDIA agent routing — August 12, 2026 AI briefing.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&family=Source+Sans+3:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="stylesheet" href="../assets/style.css">
   <script type="application/ld+json">
 {
@@ -40,10 +42,10 @@
 <div class="read-progress" aria-hidden="true"><div class="read-progress-bar" id="read-progress"></div></div>
   <header class="site-nav">
     <div class="site-nav-inner">
-      <a class="site-logo" href="../index.html">Daily Intelligence</a>
+      <a class="site-logo" href="../index.html">AI Daily<span class="logo-dot">.</span></a>
       <div class="site-nav-right">
         <nav class="site-nav-links" aria-label="Site">
-          <a href="../index.html">Latest</a>
+          <a href="../index.html">Home</a>
           <a class="is-active" href="../archive/index.html">Archive</a>
           <a href="../feed.xml">RSS</a>
         </nav>
@@ -60,37 +62,87 @@
 <p class="report-back"><a href="../archive/index.html">← Back to archive</a></p>
 <div class="container">
   <header class="report-article-header">
-    <h1>🤖 AI Daily Intelligence — August 12, 2026</h1>
+    <p class="eyebrow">Daily briefing</p>
+    <h1>August 12, 2026</h1>
     <div class="report-meta-row">
       <span class="report-meta-item">Aug 12, 2026</span>
-      <span class="report-meta-sep" aria-hidden="true">|</span>
-      <span class="report-meta-chip">Daily brief</span>
+      <span class="report-meta-sep" aria-hidden="true">·</span>
+      <span class="report-meta-chip">10 min read</span>
     </div>
-    <p class="intro">Daily AI-generated briefing summarizing model releases, developer tooling, infrastructure updates, and security disclosures without manual review.</p>
+    <p class="intro">Daily briefing drafted by AI across models, agents, developer tools, research papers, and security.</p>
   </header>
   <div class="report-layout">
     <aside class="report-sidebar" aria-label="Section navigation">
+      <details class="toc-mobile">
+        <summary>On this page</summary>
 
     <nav class="toc" aria-label="Table of contents">
       <h2>On this page</h2>
       <ul>
         <li><a href="#top-developments">Top Developments</a></li>
+        <li><a href="#google-deepmind-leadership-reset-as-koray-kavukcuoglu-takes-operational-control">Google DeepMind leadership reset as Koray Kavukcuoglu takes operational control</a></li>
+        <li><a href="#cursor-launches-origin-git-hosting-built-for-ai-agent-fleets">Cursor launches Origin — Git hosting built for AI agent fleets</a></li>
+        <li><a href="#agent-plugins-1-0-0-ships-as-cross-vendor-standard-for-skills-mcp">Agent Plugins 1.0.0 ships as cross-vendor standard for Skills + MCP</a></li>
+        <li><a href="#meta-releases-muse-glimmer-30b-apache-2-0-agentic-model-for-local-hardware">Meta releases Muse Glimmer — 30B Apache 2.0 agentic model for local hardware</a></li>
+        <li><a href="#nvidia-ships-nemotron-3-5-lightning-and-nemo-switchyard-for-agent-routing">NVIDIA ships Nemotron 3.5 Lightning and NeMo Switchyard for agent routing</a></li>
+        <li><a href="#openai-expands-daybreak-with-gpt-5-6-cyber-for-authorized-security-research">OpenAI expands Daybreak with GPT-5.6-Cyber for authorized security research</a></li>
+        <li><a href="#openai-updates-chatgpt-with-improved-gpt-5-6-sol-and-expanded-free-tier-luna-access">OpenAI updates ChatGPT with improved GPT-5.6 Sol and expanded free-tier Luna access</a></li>
         <li><a href="#emerging-trends">Emerging AI Trends</a></li>
-        <li><a href="#developer-coding">Developer & Coding AI</a></li>
+        <li><a href="#agent-extension-portability-is-standardizing-but-not-universally">Agent extension portability is standardizing — but not universally</a></li>
+        <li><a href="#local-agentic-models-are-becoming-deployable-on-consumer-hardware">Local agentic models are becoming deployable on consumer hardware</a></li>
+        <li><a href="#agent-security-is-moving-from-theory-to-demonstrated-exploit-chains">Agent security is moving from theory to demonstrated exploit chains</a></li>
+        <li><a href="#ai-infrastructure-is-becoming-a-financed-asset-class">AI infrastructure is becoming a financed asset class</a></li>
+        <li><a href="#developer-coding">Developer &amp; Coding AI</a></li>
         <li><a href="#agentic-watch">Agentic AI Watch</a></li>
         <li><a href="#security-watch">AI Security Watch</a></li>
         <li><a href="#research">Research Worth Reading</a></li>
+        <li><a href="#stealing-reasoning-traces-from-proprietary-llm-apis">Stealing Reasoning Traces from Proprietary LLM APIs</a></li>
+        <li><a href="#longhorizon-harness-advancing-long-horizon-agents-for-real-world-tasks">LongHorizon-Harness: Advancing Long-Horizon Agents for Real-World Tasks</a></li>
+        <li><a href="#skillreason-reasoning-enhanced-agent-skill-retrieval">SkillReason: Reasoning-Enhanced Agent Skill Retrieval</a></li>
         <li><a href="#watch-next">What I Would Watch Next</a></li>
         <li><a href="#bottom-line">Bottom Line</a></li>
       </ul>
     </nav>
+      </details>
+      <div class="toc-desktop">
+
+    <nav class="toc" aria-label="Table of contents">
+      <h2>On this page</h2>
+      <ul>
+        <li><a href="#top-developments">Top Developments</a></li>
+        <li><a href="#google-deepmind-leadership-reset-as-koray-kavukcuoglu-takes-operational-control">Google DeepMind leadership reset as Koray Kavukcuoglu takes operational control</a></li>
+        <li><a href="#cursor-launches-origin-git-hosting-built-for-ai-agent-fleets">Cursor launches Origin — Git hosting built for AI agent fleets</a></li>
+        <li><a href="#agent-plugins-1-0-0-ships-as-cross-vendor-standard-for-skills-mcp">Agent Plugins 1.0.0 ships as cross-vendor standard for Skills + MCP</a></li>
+        <li><a href="#meta-releases-muse-glimmer-30b-apache-2-0-agentic-model-for-local-hardware">Meta releases Muse Glimmer — 30B Apache 2.0 agentic model for local hardware</a></li>
+        <li><a href="#nvidia-ships-nemotron-3-5-lightning-and-nemo-switchyard-for-agent-routing">NVIDIA ships Nemotron 3.5 Lightning and NeMo Switchyard for agent routing</a></li>
+        <li><a href="#openai-expands-daybreak-with-gpt-5-6-cyber-for-authorized-security-research">OpenAI expands Daybreak with GPT-5.6-Cyber for authorized security research</a></li>
+        <li><a href="#openai-updates-chatgpt-with-improved-gpt-5-6-sol-and-expanded-free-tier-luna-access">OpenAI updates ChatGPT with improved GPT-5.6 Sol and expanded free-tier Luna access</a></li>
+        <li><a href="#emerging-trends">Emerging AI Trends</a></li>
+        <li><a href="#agent-extension-portability-is-standardizing-but-not-universally">Agent extension portability is standardizing — but not universally</a></li>
+        <li><a href="#local-agentic-models-are-becoming-deployable-on-consumer-hardware">Local agentic models are becoming deployable on consumer hardware</a></li>
+        <li><a href="#agent-security-is-moving-from-theory-to-demonstrated-exploit-chains">Agent security is moving from theory to demonstrated exploit chains</a></li>
+        <li><a href="#ai-infrastructure-is-becoming-a-financed-asset-class">AI infrastructure is becoming a financed asset class</a></li>
+        <li><a href="#developer-coding">Developer &amp; Coding AI</a></li>
+        <li><a href="#agentic-watch">Agentic AI Watch</a></li>
+        <li><a href="#security-watch">AI Security Watch</a></li>
+        <li><a href="#research">Research Worth Reading</a></li>
+        <li><a href="#stealing-reasoning-traces-from-proprietary-llm-apis">Stealing Reasoning Traces from Proprietary LLM APIs</a></li>
+        <li><a href="#longhorizon-harness-advancing-long-horizon-agents-for-real-world-tasks">LongHorizon-Harness: Advancing Long-Horizon Agents for Real-World Tasks</a></li>
+        <li><a href="#skillreason-reasoning-enhanced-agent-skill-retrieval">SkillReason: Reasoning-Enhanced Agent Skill Retrieval</a></li>
+        <li><a href="#watch-next">What I Would Watch Next</a></li>
+        <li><a href="#bottom-line">Bottom Line</a></li>
+      </ul>
+    </nav>
+      </div>
     </aside>
     <main class="report-content">
-<h2 id="top-developments">🔥 Top Developments</h2>
+<article class="report" data-report-date="2026-08-12" data-report-title="AI Daily Intelligence — August 12, 2026" data-reading-minutes="10">
+<div class="report-body" data-report-body>
+<h2 id="top-developments">Top Developments</h2>
 
 <div class="dev-card">
-<h3>Google DeepMind leadership reset as Koray Kavukcuoglu takes operational control</h3>
-<p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 5 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Business / Models</p>
+<h3 id="google-deepmind-leadership-reset-as-koray-kavukcuoglu-takes-operational-control">Google DeepMind leadership reset as Koray Kavukcuoglu takes operational control</h3>
+<p class="meta"><span class="stars">Impact: 5/5</span><span class="visually-hidden">Impact: 5 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Business / Models</p>
 <p><strong>What happened:</strong> Alphabet announced a major AI leadership overhaul on August 12, 2026. Koray Kavukcuoglu becomes SVP of Google DeepMind and reports directly to Sundar Pichai, overseeing Gemini model development, frontier research, and the Gemini app and developer teams. Demis Hassabis moves to chair of DeepMind and chief scientist of Alphabet. The same day, veteran engineer Jeff Dean and Gemini co-lead Oriol Vinyals departed to start new ventures.</p>
 <p><strong>Why it matters:</strong> Google is reorganizing around faster frontier execution after delayed Gemini 3.5 Pro releases and perceived gaps versus OpenAI and Anthropic in coding. For developers, this signals pressure to ship competitive coding models (Gemini 4 pre-training is already underway) and could accelerate API and Gemini release cadence.</p>
 <p><span class="takeaway">Monitor it</span></p>
@@ -98,8 +150,8 @@
 </div>
 
 <div class="dev-card">
-<h3>Cursor launches Origin — Git hosting built for AI agent fleets</h3>
-<p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 5 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Developer Tools</p>
+<h3 id="cursor-launches-origin-git-hosting-built-for-ai-agent-fleets">Cursor launches Origin — Git hosting built for AI agent fleets</h3>
+<p class="meta"><span class="stars">Impact: 5/5</span><span class="visually-hidden">Impact: 5 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Developer Tools</p>
 <p><strong>What happened:</strong> Cursor launched Origin on August 11, 2026 — a Git-compatible forge designed for repositories produced by teams of cloud and local AI agents. Led internally by Tomas Reimers (formerly Graphite), Origin adds repository hosting, agent-facing APIs, MCP support, automated merge-conflict handling, and parallel agent push infrastructure to Cursor's existing editor, cloud agents, Bugbot review, and SDK.</p>
 <p><strong>Why it matters:</strong> Cursor is moving from IDE + agents toward an end-to-end software production stack. Teams running multiple agents need review, policy, and repository layers — Origin targets that gap. Pricing, security architecture, and migration tooling were not fully published at launch.</p>
 <p><span class="takeaway">Monitor it</span></p>
@@ -107,8 +159,8 @@
 </div>
 
 <div class="dev-card">
-<h3>Agent Plugins 1.0.0 ships as cross-vendor standard for Skills + MCP</h3>
-<p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 5 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Agents</p>
+<h3 id="agent-plugins-1-0-0-ships-as-cross-vendor-standard-for-skills-mcp">Agent Plugins 1.0.0 ships as cross-vendor standard for Skills + MCP</h3>
+<p class="meta"><span class="stars">Impact: 5/5</span><span class="visually-hidden">Impact: 5 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Agents</p>
 <p><strong>What happened:</strong> On August 6, 2026, AWS, Cursor (Anysphere), GitHub/Microsoft, OpenAI, and Vercel launched Agent Plugins 1.0.0 — an open, vendor-neutral package format combining Agent Skills and MCP server configs under a single <code>plugin.json</code> manifest. Supported at launch in VS Code, GitHub Copilot, Cursor, ChatGPT/Codex, and Kiro. Google joined as core maintainer the same day.</p>
 <p><strong>Why it matters:</strong> Developers can package portable agent extensions once and distribute across major clients. Anthropic is notably absent — Claude Code continues using its own <code>.claude-plugin</code> format — so cross-ecosystem portability is real but not universal yet.</p>
 <p><span class="takeaway">Adopt it</span></p>
@@ -116,8 +168,8 @@
 </div>
 
 <div class="dev-card">
-<h3>Meta releases Muse Glimmer — 30B Apache 2.0 agentic model for local hardware</h3>
-<p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 5 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Models</p>
+<h3 id="meta-releases-muse-glimmer-30b-apache-2-0-agentic-model-for-local-hardware">Meta releases Muse Glimmer — 30B Apache 2.0 agentic model for local hardware</h3>
+<p class="meta"><span class="stars">Impact: 5/5</span><span class="visually-hidden">Impact: 5 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Models</p>
 <p><strong>What happened:</strong> Meta open-released Muse Glimmer on August 10, 2026: a 30B-parameter multimodal model (28B text + ~2B vision encoder) under Apache 2.0, optimized for local agent workflows — tool calling, multi-step reasoning, failure recovery, and 131K+ context. 4-bit quantization targets 24–32GB VRAM with DFlash speculative decoding for faster inference.</p>
 <p><strong>Why it matters:</strong> Meta's first fully open license release since proprietary Muse Spark. Developers can run privacy-preserving agents on consumer GPUs via Hugging Face, llama.cpp, vLLM, Ollama, and MLX. Strong MCP-Atlas tool-calling scores; evaluate real coding-agent benchmarks (Terminal-Bench, SWE-Bench) before production adoption.</p>
 <p><span class="takeaway">Try it</span></p>
@@ -125,8 +177,8 @@
 </div>
 
 <div class="dev-card">
-<h3>NVIDIA ships Nemotron 3.5 Lightning and NeMo Switchyard for agent routing</h3>
-<p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 4 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Infrastructure</p>
+<h3 id="nvidia-ships-nemotron-3-5-lightning-and-nemo-switchyard-for-agent-routing">NVIDIA ships Nemotron 3.5 Lightning and NeMo Switchyard for agent routing</h3>
+<p class="meta"><span class="stars">Impact: 4/5</span><span class="visually-hidden">Impact: 4 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Infrastructure</p>
 <p><strong>What happened:</strong> On August 11, 2026, NVIDIA expanded its Nemotron 3 family with Nemotron 3.5 Lightning for faster agentic inference and NeMo Switchyard — a routing library that selects the right model for each step in multi-model agent workflows. Announced alongside a month-long local-AI campaign highlighting open models (including community DeepSeek and Meta Glimmer builds) on GeForce through DGX hardware.</p>
 <p><strong>Why it matters:</strong> Production agent stacks increasingly mix models by cost and capability. Switchyard gives a vendor-supported pattern for dynamic model routing in agent loops — relevant for anyone building cost-aware orchestration on NVIDIA stacks.</p>
 <p><span class="takeaway">Monitor it</span></p>
@@ -134,8 +186,8 @@
 </div>
 
 <div class="dev-card">
-<h3>OpenAI expands Daybreak with GPT-5.6-Cyber for authorized security research</h3>
-<p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 4 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Security / Models</p>
+<h3 id="openai-expands-daybreak-with-gpt-5-6-cyber-for-authorized-security-research">OpenAI expands Daybreak with GPT-5.6-Cyber for authorized security research</h3>
+<p class="meta"><span class="stars">Impact: 4/5</span><span class="visually-hidden">Impact: 4 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Security / Models</p>
 <p><strong>What happened:</strong> On August 10, 2026, OpenAI introduced GPT-5.6-Cyber via the new Daybreak Red tier — a cybersecurity-tuned model with dramatically lower refusals on authorized dual-use security work (95% completion on OpenAI's internal advanced cyber evaluation vs ~2% for GPT-5.6 Sol). OpenAI reports the model helped find two previously unknown V8 vulnerabilities patched as CVE-2026-15903. Access requires vetted partners, identity verification, monitoring, and hardware security keys from September 1, 2026.</p>
 <p><strong>Why it matters:</strong> Frontier cyber capabilities are being productized behind strict gates. For most developers this is not a daily tool — but it raises the bar for defensive automation and signals where OpenAI is investing in specialized model tiers.</p>
 <p><span class="takeaway">Monitor it</span></p>
@@ -143,37 +195,37 @@
 </div>
 
 <div class="dev-card">
-<h3>OpenAI updates ChatGPT with improved GPT-5.6 Sol and expanded free-tier Luna access</h3>
-<p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 4 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Models</p>
+<h3 id="openai-updates-chatgpt-with-improved-gpt-5-6-sol-and-expanded-free-tier-luna-access">OpenAI updates ChatGPT with improved GPT-5.6 Sol and expanded free-tier Luna access</h3>
+<p class="meta"><span class="stars">Impact: 4/5</span><span class="visually-hidden">Impact: 4 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Models</p>
 <p><strong>What happened:</strong> On August 6, 2026, OpenAI updated GPT-5.6 Sol in ChatGPT for Plus/Pro users with improved factual reliability and a new reasoning-effort slider. Free and Go users get GPT-5.6 Luna as default with unlimited text chats and a new Think button for harder questions. Codex and ChatGPT Work retain July-release model versions — the Chat update does not change those surfaces.</p>
 <p><strong>Why it matters:</strong> Consumer ChatGPT behavior diverges from developer surfaces (Codex/API). Teams using Codex should not assume Chat improvements apply to their coding workflows without verifying model version strings.</p>
 <p><span class="takeaway">Try it</span> (Chat users) · <span class="takeaway">Monitor it</span> (Codex/API users)</p>
 <p><strong>Source:</strong> <a href="https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt/" target="_blank" rel="noopener noreferrer">OpenAI</a> · <a href="https://deploymentsafety.openai.com/gpt-5-6-august-update/introduction" target="_blank" rel="noopener noreferrer">OpenAI Deployment Safety Hub</a></p>
 </div>
 
-<h2 id="emerging-trends">🧠 Emerging AI Trends</h2>
+<h2 id="emerging-trends">Emerging AI Trends</h2>
 
-<h3>Agent extension portability is standardizing — but not universally</h3>
+<h3 id="agent-extension-portability-is-standardizing-but-not-universally">Agent extension portability is standardizing — but not universally</h3>
 <p><strong>What's changing:</strong> Agent Plugins 1.0.0 unifies Skills + MCP packaging across major US platform vendors while Anthropic maintains a parallel plugin ecosystem.</p>
 <p><strong>Why it matters:</strong> Multi-client agent products need a portability strategy — either target Agent Plugins clients or maintain separate Anthropic packaging.</p>
 <p><strong>Watch next:</strong> Whether Anthropic adopts or bridges the standard, and whether enterprise governance layers (e.g., OpenAI Presence) become mandatory overlays on open plugin formats.</p>
 
-<h3>Local agentic models are becoming deployable on consumer hardware</h3>
+<h3 id="local-agentic-models-are-becoming-deployable-on-consumer-hardware">Local agentic models are becoming deployable on consumer hardware</h3>
 <p><strong>What's changing:</strong> Muse Glimmer, NVIDIA's local-AI push, and community quantized builds make 24–32GB GPUs viable for always-on agents.</p>
 <p><strong>Why it matters:</strong> Privacy-sensitive workflows (code, documents, email) can stay on-device without cloud dependency.</p>
 <p><strong>Watch next:</strong> Real-world coding-agent benchmark parity vs cloud frontier models on Terminal-Bench and SWE-Bench style tasks.</p>
 
-<h3>Agent security is moving from theory to demonstrated exploit chains</h3>
+<h3 id="agent-security-is-moving-from-theory-to-demonstrated-exploit-chains">Agent security is moving from theory to demonstrated exploit chains</h3>
 <p><strong>What's changing:</strong> Black Hat 2026 disclosures (Intent Collision, ChatMate RPE) plus encrypted-reasoning API flaws show attacks spanning browsers, documents, sandboxes, and API state.</p>
 <p><strong>Why it matters:</strong> Production agents with tools, browsers, and cross-origin access need defense-in-depth — not prompt filters alone.</p>
 <p><strong>Watch next:</strong> Vendor patches and whether regulators mandate adversarial testing for enterprise agent deployments.</p>
 
-<h3>AI infrastructure is becoming a financed asset class</h3>
+<h3 id="ai-infrastructure-is-becoming-a-financed-asset-class">AI infrastructure is becoming a financed asset class</h3>
 <p><strong>What's changing:</strong> NVIDIA partnered with six major investment firms to mobilize $500B+ for AI compute financing, treating GPU capacity as collateralized infrastructure.</p>
 <p><strong>Why it matters:</strong> More compute supply may continue driving inference cost declines — but capital concentration in hyperscale builds affects who gets affordable access.</p>
 <p><strong>Watch next:</strong> Whether financing deals translate to measurable API price drops for developers outside largest enterprises.</p>
 
-<h2 id="developer-coding">💻 Developer & Coding AI</h2>
+<h2 id="developer-coding">Developer & Coding AI</h2>
 <ul>
 <li><strong>Cursor Origin</strong> (Aug 11): Git forge for agent-generated code with MCP, parallel pushes, and merge automation — extends Cursor SDK subagents, custom tools, and Bugbot review.</li>
 <li><strong>Agent Plugins 1.0.0</strong> (Aug 6): Package Skills + MCP once for Cursor, VS Code, Copilot, Codex — reduces per-client repackaging for coding agent extensions.</li>
@@ -181,7 +233,7 @@
 <li><strong>Google Code Strike</strong> internal team (reported): Google assembling coding-focused effort amid frontier model lag — watch for Gemini API coding improvements.</li>
 </ul>
 
-<h2 id="agentic-watch">🧩 Agentic AI Watch</h2>
+<h2 id="agentic-watch">Agentic AI Watch</h2>
 <ul>
 <li><strong>Agent Plugins TSC</strong> includes Cursor, OpenAI, Microsoft, AWS, Vercel — portable MCP + Skills manifest at <a href="https://github.com/agentplugins/agent-plugins-spec" target="_blank" rel="noopener noreferrer">agent-plugins-spec</a>.</li>
 <li><strong>NeMo Switchyard</strong>: Model routing library for multi-step agent workflows — pick cheaper/faster models per subtask.</li>
@@ -189,7 +241,7 @@
 <li><strong>Cursor cloud agents</strong>: Async subagents, nested delegation, configurable state stores, auto-review for risky tool calls — Origin adds repository coordination layer.</li>
 </ul>
 
-<h2 id="security-watch">🔐 AI Security Watch</h2>
+<h2 id="security-watch">AI Security Watch</h2>
 
 <div class="security-item">
 <p><strong>Issue:</strong> <em>Stealing Reasoning Traces</em> (arXiv Aug 10, 2026) — encrypted reasoning blocks from OpenAI, Anthropic, and Google APIs were interchangeable across sessions/users/models within each provider, enabling cross-model decryption via weaker sibling models. Researchers recovered PII and credentials from public session logs.</p>
@@ -212,27 +264,27 @@
 <p><strong>Recommended action:</strong> Apply June 2026 Microsoft security updates; treat uploaded documents as untrusted in agent contexts. <a href="https://forkast.news/remote-prompt-execution-is-a-new-vulnerability-class-chatmate-just-showed-how-it-works-on-copilot/" target="_blank" rel="noopener noreferrer">Forkast</a></p>
 </div>
 
-<h2 id="research">📚 Research Worth Reading</h2>
+<h2 id="research">Research Worth Reading</h2>
 
-<h3>Stealing Reasoning Traces from Proprietary LLM APIs</h3>
+<h3 id="stealing-reasoning-traces-from-proprietary-llm-apis">Stealing Reasoning Traces from Proprietary LLM APIs</h3>
 <p><strong>Problem:</strong> Client-side encrypted reasoning blocks intended to protect chain-of-thought while enabling stateless multi-turn APIs.</p>
 <p><strong>Key idea:</strong> Cross-session/model interchangeability allows injecting flagship-model encrypted traces into weaker models for plaintext extraction — plus PII recovery from public logs.</p>
 <p><strong>Why developers should care:</strong> If you build on reasoning APIs, session state handling and log sharing practices need cryptographic awareness.</p>
 <p><strong>Paper:</strong> <a href="https://arxiv.org/abs/2608.09867v1" target="_blank" rel="noopener noreferrer">arXiv:2608.09867</a></p>
 
-<h3>LongHorizon-Harness: Advancing Long-Horizon Agents for Real-World Tasks</h3>
+<h3 id="longhorizon-harness-advancing-long-horizon-agents-for-real-world-tasks">LongHorizon-Harness: Advancing Long-Horizon Agents for Real-World Tasks</h3>
 <p><strong>Problem:</strong> Long agent runs lose state and propagate incorrect self-assessments in growing context windows.</p>
 <p><strong>Key idea:</strong> Manage-Execute-Audit loop with external task state verified independently from the executor's context.</p>
 <p><strong>Why developers should care:</strong> Practical harness pattern improving Terminal-Bench and OSWorld scores across models — applicable to custom agent orchestration.</p>
 <p><strong>Paper:</strong> <a href="https://arxiv.org/abs/2608.01964v1" target="_blank" rel="noopener noreferrer">arXiv:2608.01964</a></p>
 
-<h3>SkillReason: Reasoning-Enhanced Agent Skill Retrieval</h3>
+<h3 id="skillreason-reasoning-enhanced-agent-skill-retrieval">SkillReason: Reasoning-Enhanced Agent Skill Retrieval</h3>
 <p><strong>Problem:</strong> Users ask for tasks implicitly; matching the right skill from large libraries is hard.</p>
 <p><strong>Key idea:</strong> Train retrievers with chain-of-thought supervision so query embeddings capture implied capabilities without inference-time CoT generation.</p>
 <p><strong>Why developers should care:</strong> Better skill/plugin routing for large agent extension libraries — directly relevant to Agent Plugins adoption.</p>
 <p><strong>Paper:</strong> <a href="https://arxiv.org/html/2608.08640v1" target="_blank" rel="noopener noreferrer">arXiv:2608.08640</a></p>
 
-<h2 id="watch-next">🚀 What I Would Watch Next</h2>
+<h2 id="watch-next">What I Would Watch Next</h2>
 <ul>
 <li><strong>Google Gemini 4 / 3.5 Pro shipping</strong> — leadership reset increases pressure; delayed frontier releases hurt developer confidence (confirmed reorg; release dates unannounced).</li>
 <li><strong>Cursor Origin operating details</strong> — pricing, security, and GitHub migration path will determine if teams move their system of record (launched Aug 11; details pending).</li>
@@ -242,23 +294,31 @@
 </ul>
 
 <div class="bottom-line" id="bottom-line">
-<h3>🎯 Bottom Line</h3>
+<h3>Bottom Line</h3>
 <p>August 12 was dominated by Google's AI leadership reset and Cursor's Origin launch — both signal that coding agents and repository coordination are now central competitive battlegrounds, not side features. Agent Plugins 1.0.0 and Muse Glimmer give developers concrete tools for portable extensions and local agents this week. Security research on encrypted reasoning APIs and agentic browsers reinforces that production agents need architectural defenses beyond prompt filtering.</p>
 <p><strong>Pay attention to:</strong> Gemini release cadence after Google's reorg, Origin's enterprise readiness, and whether you standardize on Agent Plugins for MCP distribution.</p>
 <p><strong>Consider trying:</strong> Muse Glimmer on local hardware if you need private agents; Agent Plugins packaging if you ship extensions to multiple clients; updated GPT-5.6 Sol in ChatGPT if you're a Plus/Pro consumer user.</p>
 </div>
-      <p class="signature">Generated by <strong>AI Intelligence Automation</strong> · <a href="https://github.com/HimanshuRamavat07/HimanshuRamavat07" target="_blank" rel="noopener noreferrer">Source repository</a></p>
+</div>
+</article>
+
+    <section class="related-reports" data-related-reports>
+      <h2>Related reports</h2>
+      <p class="related-reports-note">Browse the <a href="../archive/index.html">archive</a> for earlier briefings.</p>
+
+    <nav class="report-pager" aria-label="Adjacent briefings"><a class="report-next" href="2026-08-13.html">Next day · August 13, 2026 →</a></nav>
+    </section>
+      <p class="signature">Drafted by AI from the sources linked above. Verify details before acting on them. · <a href="https://github.com/HimanshuRamavat07/HimanshuRamavat07" target="_blank" rel="noopener noreferrer">Source repository</a></p>
     </main>
   </div>
 </div>
   <footer class="site-footer">
     <div class="site-footer-inner">
-      <div class="site-footer-brand">Daily Intelligence</div>
+      <p class="site-footer-copy">&copy; 2026 AI Daily Intelligence · Himanshu Ramavat</p>
       <div class="site-footer-links">
         <a href="https://github.com/HimanshuRamavat07/HimanshuRamavat07" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <button type="button" class="automation-info-trigger" data-open-automation-modal>Automation Info</button>
+        <button type="button" class="automation-info-trigger" data-open-automation-modal>Automation</button>
       </div>
-      <p class="site-footer-copy">&copy; 2026 Himanshu Ramavat &middot; Automated by Cursor</p>
     </div>
   </footer>
   <div class="automation-modal-overlay" id="automation-modal-overlay">
@@ -267,15 +327,15 @@
         <span class="material-symbols-outlined" aria-hidden="true" style="font-size:20px">close</span>
       </button>
       <h3 id="automation-modal-title">⚙️ How This Works</h3>
-      <p class="modal-subtitle">Daily AI-generated summaries published via automated scripts</p>
+      <p class="modal-subtitle">Daily AI-drafted briefings published after the site owner merges them</p>
 
       <div class="automation-modal-section">
         <h4>Pipeline</h4>
         <ul class="pipeline-steps">
-          <li class="pipeline-step"><strong>1. Source Collection</strong>Scripts collect public releases, papers, and developer announcements daily</li>
-          <li class="pipeline-step"><strong>2. Model Drafting</strong>A language model drafts summary items into eight fixed sections</li>
-          <li class="pipeline-step"><strong>3. HTML Assembly</strong>Python scripts add metadata, navigation links, search records, and styling</li>
-          <li class="pipeline-step"><strong>4. Automated Publish</strong>GitHub Actions builds and deploys static files to GitHub Pages</li>
+          <li class="pipeline-step"><strong>1. Topic Discovery</strong>An AI agent scans public releases, research papers, and developer announcements daily.</li>
+          <li class="pipeline-step"><strong>2. AI Drafting</strong>The AI agent drafts briefings across eight standardized topic sections.</li>
+          <li class="pipeline-step"><strong>3. Python Assembly</strong>Scripts inject metadata, table of contents, search index records, and styling.</li>
+          <li class="pipeline-step"><strong>4. Merge &amp; Deploy</strong>Reports publish to GitHub Pages after the site owner merges them.</li>
         </ul>
       </div>
 
@@ -293,7 +353,7 @@
 
       <div class="automation-modal-section">
         <h4>Publishing Cadence</h4>
-        <p>Briefings publish once daily without manual review. Content covers model releases, developer tooling, and security reports.</p>
+        <p>Briefings publish daily, typically covering the prior 24 hours. AI drafts the text, and no automated fact-check runs.</p>
       </div>
 
       <div class="automation-modal-section">

@@ -15,7 +15,9 @@
   <meta name="twitter:description" content="Tencent open-sources 770B Hy4 preview with vLLM day-zero; DALL-E GPT retires from ChatGPT; Google Gemini Omni 1.1 Flash ships production video controls.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&family=Source+Sans+3:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="stylesheet" href="../assets/style.css">
   <script type="application/ld+json">
 {
@@ -40,10 +42,10 @@
 <div class="read-progress" aria-hidden="true"><div class="read-progress-bar" id="read-progress"></div></div>
   <header class="site-nav">
     <div class="site-nav-inner">
-      <a class="site-logo" href="../index.html">Daily Intelligence</a>
+      <a class="site-logo" href="../index.html">AI Daily<span class="logo-dot">.</span></a>
       <div class="site-nav-right">
         <nav class="site-nav-links" aria-label="Site">
-          <a href="../index.html">Latest</a>
+          <a href="../index.html">Home</a>
           <a class="is-active" href="../archive/index.html">Archive</a>
           <a href="../feed.xml">RSS</a>
         </nav>
@@ -60,37 +62,79 @@
 <p class="report-back"><a href="../archive/index.html">← Back to archive</a></p>
 <div class="container">
   <header class="report-article-header">
-    <h1>🤖 AI Daily Intelligence — August 30, 2026</h1>
+    <p class="eyebrow">Daily briefing</p>
+    <h1>August 30, 2026</h1>
     <div class="report-meta-row">
       <span class="report-meta-item">Aug 30, 2026</span>
-      <span class="report-meta-sep" aria-hidden="true">|</span>
-      <span class="report-meta-chip">Daily brief</span>
+      <span class="report-meta-sep" aria-hidden="true">·</span>
+      <span class="report-meta-chip">10 min read</span>
     </div>
-    <p class="intro">Daily AI-generated briefing summarizing model releases, developer tooling, infrastructure updates, and security disclosures without manual review.</p>
+    <p class="intro">Daily briefing drafted by AI across models, agents, developer tools, research papers, and security.</p>
   </header>
   <div class="report-layout">
     <aside class="report-sidebar" aria-label="Section navigation">
+      <details class="toc-mobile">
+        <summary>On this page</summary>
 
     <nav class="toc" aria-label="Table of contents">
       <h2>On this page</h2>
       <ul>
         <li><a href="#top-developments">Top Developments</a></li>
+        <li><a href="#tencent-open-sources-hy4-preview-770b-moe-flagship-with-1m-context-and-day-zero-vllm-serving">Tencent open-sources Hy4 preview — 770B MoE flagship with 1M context and day-zero vLLM serving</a></li>
+        <li><a href="#openai-retires-the-official-dall-e-gpt-from-chatgpt-last-day-to-download-stored-images">OpenAI retires the official DALL·E GPT from ChatGPT — last day to download stored images</a></li>
+        <li><a href="#google-ships-gemini-omni-1-1-flash-production-video-api-with-40-second-scene-extension-and-4k-upscaling">Google ships Gemini Omni 1.1 Flash — production video API with 40-second scene extension and 4K upscaling</a></li>
+        <li><a href="#cursor-openai-fallout-enters-resolution-phase-as-anthropic-doubles-down-on-claude-compute">Cursor–OpenAI fallout enters resolution phase as Anthropic doubles down on Claude compute</a></li>
         <li><a href="#emerging-trends">Emerging AI Trends</a></li>
-        <li><a href="#developer-coding">Developer & Coding AI</a></li>
+        <li><a href="#open-weight-frontier-models-now-ship-with-production-serving-stacks-not-just-weights">Open-weight frontier models now ship with production serving stacks, not just weights</a></li>
+        <li><a href="#multimodal-apis-are-becoming-iterative-agent-workflows-not-single-shot-generators">Multimodal APIs are becoming iterative agent workflows, not single-shot generators</a></li>
+        <li><a href="#model-distribution-is-becoming-a-strategic-lever-tied-to-ownership-not-neutrality">Model distribution is becoming a strategic lever tied to ownership, not neutrality</a></li>
+        <li><a href="#developer-coding">Developer &amp; Coding AI</a></li>
         <li><a href="#agentic-watch">Agentic AI Watch</a></li>
         <li><a href="#security-watch">AI Security Watch</a></li>
         <li><a href="#research">Research Worth Reading</a></li>
+        <li><a href="#ui-mate-advancing-open-weight-foundation-gui-agents-with-in-context-demonstrations">UI-Mate: Advancing Open-Weight Foundation GUI Agents with In-Context Demonstrations</a></li>
+        <li><a href="#ahead-adaptive-hindsight-with-environment-augmented-distillation-for-agentic-rl">Ahead: Adaptive Hindsight with Environment-Augmented Distillation for Agentic RL</a></li>
+        <li><a href="#sapo-single-rollout-autoregressive-policy-optimization-for-agentic-reinforcement-learning">SAPO: Single-Rollout Autoregressive Policy Optimization for Agentic Reinforcement Learning</a></li>
         <li><a href="#watch-next">What I Would Watch Next</a></li>
         <li><a href="#bottom-line">Bottom Line</a></li>
       </ul>
     </nav>
+      </details>
+      <div class="toc-desktop">
+
+    <nav class="toc" aria-label="Table of contents">
+      <h2>On this page</h2>
+      <ul>
+        <li><a href="#top-developments">Top Developments</a></li>
+        <li><a href="#tencent-open-sources-hy4-preview-770b-moe-flagship-with-1m-context-and-day-zero-vllm-serving">Tencent open-sources Hy4 preview — 770B MoE flagship with 1M context and day-zero vLLM serving</a></li>
+        <li><a href="#openai-retires-the-official-dall-e-gpt-from-chatgpt-last-day-to-download-stored-images">OpenAI retires the official DALL·E GPT from ChatGPT — last day to download stored images</a></li>
+        <li><a href="#google-ships-gemini-omni-1-1-flash-production-video-api-with-40-second-scene-extension-and-4k-upscaling">Google ships Gemini Omni 1.1 Flash — production video API with 40-second scene extension and 4K upscaling</a></li>
+        <li><a href="#cursor-openai-fallout-enters-resolution-phase-as-anthropic-doubles-down-on-claude-compute">Cursor–OpenAI fallout enters resolution phase as Anthropic doubles down on Claude compute</a></li>
+        <li><a href="#emerging-trends">Emerging AI Trends</a></li>
+        <li><a href="#open-weight-frontier-models-now-ship-with-production-serving-stacks-not-just-weights">Open-weight frontier models now ship with production serving stacks, not just weights</a></li>
+        <li><a href="#multimodal-apis-are-becoming-iterative-agent-workflows-not-single-shot-generators">Multimodal APIs are becoming iterative agent workflows, not single-shot generators</a></li>
+        <li><a href="#model-distribution-is-becoming-a-strategic-lever-tied-to-ownership-not-neutrality">Model distribution is becoming a strategic lever tied to ownership, not neutrality</a></li>
+        <li><a href="#developer-coding">Developer &amp; Coding AI</a></li>
+        <li><a href="#agentic-watch">Agentic AI Watch</a></li>
+        <li><a href="#security-watch">AI Security Watch</a></li>
+        <li><a href="#research">Research Worth Reading</a></li>
+        <li><a href="#ui-mate-advancing-open-weight-foundation-gui-agents-with-in-context-demonstrations">UI-Mate: Advancing Open-Weight Foundation GUI Agents with In-Context Demonstrations</a></li>
+        <li><a href="#ahead-adaptive-hindsight-with-environment-augmented-distillation-for-agentic-rl">Ahead: Adaptive Hindsight with Environment-Augmented Distillation for Agentic RL</a></li>
+        <li><a href="#sapo-single-rollout-autoregressive-policy-optimization-for-agentic-reinforcement-learning">SAPO: Single-Rollout Autoregressive Policy Optimization for Agentic Reinforcement Learning</a></li>
+        <li><a href="#watch-next">What I Would Watch Next</a></li>
+        <li><a href="#bottom-line">Bottom Line</a></li>
+      </ul>
+    </nav>
+      </div>
     </aside>
     <main class="report-content">
-<h2 id="top-developments">🔥 Top Developments</h2>
+<article class="report" data-report-date="2026-08-30" data-report-title="AI Daily Intelligence — August 30, 2026" data-reading-minutes="10">
+<div class="report-body" data-report-body>
+<h2 id="top-developments">Top Developments</h2>
 
 <div class="dev-card">
-  <h3>Tencent open-sources Hy4 preview — 770B MoE flagship with 1M context and day-zero vLLM serving</h3>
-  <p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 5 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Models / Infrastructure</p>
+  <h3 id="tencent-open-sources-hy4-preview-770b-moe-flagship-with-1m-context-and-day-zero-vllm-serving">Tencent open-sources Hy4 preview — 770B MoE flagship with 1M context and day-zero vLLM serving</h3>
+  <p class="meta"><span class="stars">Impact: 5/5</span><span class="visually-hidden">Impact: 5 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Models / Infrastructure</p>
   <p><strong>What happened:</strong> On August 28, Tencent released Hy4 preview under Apache 2.0 — a 770B-parameter MoE model with 49B active tokens per forward pass, 1M-token context, native tool calling, and interleaved deep-reasoning modes. Weights ship on Hugging Face (<code>tencent/Hy4-preview</code> and an FP8 variant), with official vLLM and SGLang recipes, prebuilt Docker images, and merged vLLM framework support on launch day. API access is live via Tencent Cloud TokenHub and OpenRouter at roughly $0.83/M input and $2.50/M output tokens.</p>
   <p><strong>Why it matters:</strong> Hy4 is one of the largest open-weight models ever released with a production-grade serving path on day one — not just weights, but tool-call parsers, reasoning parsers, and speculative decoding via native MTP layers. For developers building agentic coding, long-context analysis, or self-hosted inference, this pushes the open-weight frontier closer to proprietary tiers at aggressive API pricing.</p>
   <p><span class="takeaway">Try it</span> — benchmark via OpenRouter or TokenHub for agent workflows; if you have 8+ GPUs, deploy the official vLLM recipe with <code>--tool-call-parser hy_v4</code> for local agent testing</p>
@@ -98,8 +142,8 @@
 </div>
 
 <div class="dev-card">
-  <h3>OpenAI retires the official DALL·E GPT from ChatGPT — last day to download stored images</h3>
-  <p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 4 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Developer Tools / Models</p>
+  <h3 id="openai-retires-the-official-dall-e-gpt-from-chatgpt-last-day-to-download-stored-images">OpenAI retires the official DALL·E GPT from ChatGPT — last day to download stored images</h3>
+  <p class="meta"><span class="stars">Impact: 4/5</span><span class="visually-hidden">Impact: 4 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Developer Tools / Models</p>
   <p><strong>What happened:</strong> As announced in OpenAI's July 31 release notes, the official DALL·E GPT inside ChatGPT is retired today, August 30, 2026. Image generation continues through ChatGPT Images on all tiers including free; user-created GPTs with image generation enabled are explicitly unaffected. OpenAI has not clarified post-retirement access to images generated through the old GPT interface — the only official guidance is to download anything you want to keep before today.</p>
   <p><strong>Why it matters:</strong> This closes the last consumer-facing DALL·E surface after the DALL·E API was deprecated in May 2026. Teams that built workflows around the dedicated DALL·E GPT (prompt history, stored generations, custom instructions) need to migrate to ChatGPT Images or direct API alternatives. It also signals OpenAI's continued product consolidation around unified multimodal surfaces rather than standalone GPT apps.</p>
   <p><span class="takeaway">Adopt it</span> — if you have assets in the DALL·E GPT, download them today; migrate image workflows to ChatGPT Images or the current image API stack</p>
@@ -107,8 +151,8 @@
 </div>
 
 <div class="dev-card">
-  <h3>Google ships Gemini Omni 1.1 Flash — production video API with 40-second scene extension and 4K upscaling</h3>
-  <p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 4 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Models / Developer Tools</p>
+  <h3 id="google-ships-gemini-omni-1-1-flash-production-video-api-with-40-second-scene-extension-and-4k-upscaling">Google ships Gemini Omni 1.1 Flash — production video API with 40-second scene extension and 4K upscaling</h3>
+  <p class="meta"><span class="stars">Impact: 4/5</span><span class="visually-hidden">Impact: 4 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Models / Developer Tools</p>
   <p><strong>What happened:</strong> On August 27, Google released Gemini Omni 1.1 Flash via the Gemini API, Google AI Studio, and Gemini Enterprise Agent Platform. The update adds scene extension (up to 10 seconds of prior context per increment, 40 seconds cumulative), first/last frame interpolation for camera transitions, 360p draft mode at ~⅓ the cost of 720p, 4K upscaling, and video-reference inputs for character consistency. Adobe Firefly, Figma Weave, GMI Cloud, and Runway are named production users; pricing is token-based at $17.50/M video output tokens (~$0.10/second at 720p).</p>
   <p><strong>Why it matters:</strong> Generative video is shifting from demo clips to controllable production APIs — developers can iterate cheaply in 360p, extend scenes with narrative continuity, and finish at 4K. The Interactions API pattern (multi-turn video refinement via <code>previous_interaction_id</code>) makes video generation composable inside agent workflows, not just one-shot prompts.</p>
   <p><span class="takeaway">Try it</span> — prototype scene-extension workflows in Google AI Studio; use 360p drafts for iteration loops before 4K final renders</p>
@@ -116,32 +160,32 @@
 </div>
 
 <div class="dev-card">
-  <h3>Cursor–OpenAI fallout enters resolution phase as Anthropic doubles down on Claude compute</h3>
-  <p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 4 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Developer Tools / Business</p>
+  <h3 id="cursor-openai-fallout-enters-resolution-phase-as-anthropic-doubles-down-on-claude-compute">Cursor–OpenAI fallout enters resolution phase as Anthropic doubles down on Claude compute</h3>
+  <p class="meta"><span class="stars">Impact: 4/5</span><span class="visually-hidden">Impact: 4 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Developer Tools / Business</p>
   <p><strong>What happened:</strong> Coverage continued through August 29–30 after OpenAI's August 28 announcement ending model supply to Cursor on November 12. Cursor CEO Michael Truell confirmed OpenAI models serve ~5% of Cursor traffic and said the company is engaging OpenAI to resolve the matter. Anthropic co-founder Tom Brown committed to increasing Claude compute in Cursor despite SpaceX ownership. Industry analysis highlights Anthropic's contractual tension: its terms bar customers from building competing products, yet Anthropic rents compute from SpaceX and may face conflicting incentives if it also cuts Cursor off.</p>
   <p><strong>Why it matters:</strong> The November 12 deadline is now the industry's first hard test of change-of-control clauses in frontier-model distribution contracts. Even at 5% traffic, losing OpenAI models — and all future releases including Astra — forces developers to treat IDE model routing as a revocable business relationship, not stable infrastructure.</p>
   <p><span class="takeaway">Monitor it</span> — maintain direct OpenAI/Anthropic/Google API keys as fallbacks; benchmark Claude and Grok on your Cursor workflows before November 12</p>
   <p><strong>Source:</strong> <a href="https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/" target="_blank" rel="noopener noreferrer">OpenAI (Aug 28, 2026)</a> · <a href="https://www.reuters.com/business/media-telecom/openai-end-partnership-with-spacexs-cursor-2026-08-29/" target="_blank" rel="noopener noreferrer">Reuters (Aug 29, 2026)</a> · <a href="https://www.thestateofai.com/news/openai-cursor-cutoff-anthropic-compute-bill" target="_blank" rel="noopener noreferrer">The State of AI analysis (Aug 2026)</a></p>
 </div>
 
-<h2 id="emerging-trends">🧠 Emerging AI Trends</h2>
+<h2 id="emerging-trends">Emerging AI Trends</h2>
 
-<h3>Open-weight frontier models now ship with production serving stacks, not just weights</h3>
+<h3 id="open-weight-frontier-models-now-ship-with-production-serving-stacks-not-just-weights">Open-weight frontier models now ship with production serving stacks, not just weights</h3>
 <p><strong>What's changing:</strong> Tencent Hy4 preview launched with merged vLLM PR support, official Docker images, tool-call parsers, and OpenRouter API routing on day one — following a pattern DeepSeek and others established earlier in 2026.</p>
 <p><strong>Why it matters:</strong> The gap between "model released" and "model deployable in production" is collapsing. Self-hosting teams can evaluate frontier open-weight models within hours, not weeks of integration work.</p>
 <p><strong>Watch next:</strong> Whether Hy4's SWE-bench and agent benchmark claims hold under independent replication; whether other Chinese labs (Qwen, DeepSeek) respond with comparable serving packages.</p>
 
-<h3>Multimodal APIs are becoming iterative agent workflows, not single-shot generators</h3>
+<h3 id="multimodal-apis-are-becoming-iterative-agent-workflows-not-single-shot-generators">Multimodal APIs are becoming iterative agent workflows, not single-shot generators</h3>
 <p><strong>What's changing:</strong> Gemini Omni 1.1's scene extension via multi-turn Interactions API, Hy4's interleaved reasoning + tool calling, and continued MCP agent messaging roadmap all point toward composable, stateful media and code generation pipelines.</p>
 <p><strong>Why it matters:</strong> Developers building creative tools, video editors, and agent platforms should design for conversation-state and incremental refinement — not one-prompt-one-output UX.</p>
 <p><strong>Watch next:</strong> Whether OpenAI and Anthropic ship comparable video-extension APIs; whether agent platforms standardize on interaction/session IDs across modalities.</p>
 
-<h3>Model distribution is becoming a strategic lever tied to ownership, not neutrality</h3>
+<h3 id="model-distribution-is-becoming-a-strategic-lever-tied-to-ownership-not-neutrality">Model distribution is becoming a strategic lever tied to ownership, not neutrality</h3>
 <p><strong>What's changing:</strong> OpenAI's Cursor exit, Anthropic's counter-commitment, and historical precedents (Windsurf, xAI blocks) show frontier labs actively managing who resells their models after acquisitions.</p>
 <p><strong>Why it matters:</strong> Multi-model IDE neutrality has an expiry date tied to corporate politics. Production architectures should decouple application layer from model provider routing.</p>
 <p><strong>Watch next:</strong> Google's Gemini stance in Cursor; whether direct BYOK/API-key routing survives the November 12 shutoff; Anthropic's eventual decision given its SpaceX compute dependency.</p>
 
-<h2 id="developer-coding">💻 Developer & Coding AI</h2>
+<h2 id="developer-coding">Developer & Coding AI</h2>
 <ul>
   <li><strong>Tencent Hy4 preview:</strong> Apache 2.0 weights, OpenAI-compatible API, native tool calling and reasoning modes. Free two-week access on CodeBuddy and WorkBuddy; OpenRouter model ID <code>tencent/hy4-preview</code>. Self-host via official vLLM recipe requiring 8-GPU tensor parallelism for FP8 variant.</li>
   <li><strong>DALL·E GPT retirement (today):</strong> Migrate image workflows to ChatGPT Images. Custom GPTs with image generation are unaffected. Download legacy DALL·E GPT images before access ends.</li>
@@ -150,7 +194,7 @@
   <li><strong>Upcoming (Aug 31):</strong> GPT-5.4 and GPT-5.4 mini reportedly leaving Codex for ChatGPT sign-in users (still available via API key per secondary sources); verify against official OpenAI/Codex docs before changing workflows.</li>
 </ul>
 
-<h2 id="agentic-watch">🧩 Agentic AI Watch</h2>
+<h2 id="agentic-watch">Agentic AI Watch</h2>
 <ul>
   <li><strong>Hy4 agent stack:</strong> Interleaved deep reasoning + tool calling in one model; TokenHub documents adaptive reasoning depth and tool-use compatibility. Positions Hy4 as an agentic coding and analysis backbone, not just chat.</li>
   <li><strong>UI-Mate (Aug 24):</strong> Open-weight 27B GUI agent reaching 77.0% on OSWorld-Verified via environment-grounded training and in-context demonstration learning — one demo raises strict success from 17.2% to 35.4% on long-horizon office tasks.</li>
@@ -158,7 +202,7 @@
   <li><strong>MCP security maturation:</strong> InfoQ's defense-in-depth framework (Aug 2026) maps four layers: execution isolation, management plane separation, outbound egress control, and manifest pinning — responding to real SSRF incidents in Azure MCP Server deployments.</li>
 </ul>
 
-<h2 id="security-watch">🔐 AI Security Watch</h2>
+<h2 id="security-watch">AI Security Watch</h2>
 
 <div class="security-item">
   <p><strong>Issue:</strong> <em>Azure MCP Server SSRF (CVE-2026-26118, CVSS 8.8)</em> — authenticated attackers can coerce the Azure MCP Server into fetching attacker-controlled URLs, potentially reaching cloud metadata endpoints (169.254.169.254) and escalating privileges. Patched in @azure/mcp ≥2.0.0-beta.17 and Azure.Mcp ≥1.0.2.</p>
@@ -174,27 +218,27 @@
   <p><strong>Recommended action:</strong> Centralize MCP through a gateway with OAuth 2.1, per-tool scoped tokens, manifest pinning (SHA-256 baseline), and audit logging. Run MCP servers in isolated containers with egress restrictions — not on developer laptops with production credentials.</p>
 </div>
 
-<h2 id="research">📚 Research Worth Reading</h2>
+<h2 id="research">Research Worth Reading</h2>
 
-<h3>UI-Mate: Advancing Open-Weight Foundation GUI Agents with In-Context Demonstrations</h3>
+<h3 id="ui-mate-advancing-open-weight-foundation-gui-agents-with-in-context-demonstrations">UI-Mate: Advancing Open-Weight Foundation GUI Agents with In-Context Demonstrations</h3>
 <p><strong>Problem:</strong> GUI agents fail on long-horizon office workflows because user-specific tools and tacit conventions vary across runs — success on one attempt doesn't transfer.</p>
 <p><strong>Key idea:</strong> Environment-grounded training stack plus in-context demonstration learning that converts multimodal demos into flexible subtask workflows rather than rigid trajectory replay. UI-Mate-27B hits 77.0% on OSWorld-Verified and 66.2% on WindowsAgentArena.</p>
 <p><strong>Why developers should care:</strong> Demonstrates that open-weight computer-use agents can reach near-proprietary performance with the right training infrastructure — and that a single in-context demo can nearly double strict success on long tasks.</p>
 <p><strong>Paper:</strong> <a href="https://arxiv.org/abs/2608.15930" target="_blank" rel="noopener noreferrer">arXiv:2608.15930</a></p>
 
-<h3>Ahead: Adaptive Hindsight with Environment-Augmented Distillation for Agentic RL</h3>
+<h3 id="ahead-adaptive-hindsight-with-environment-augmented-distillation-for-agentic-rl">Ahead: Adaptive Hindsight with Environment-Augmented Distillation for Agentic RL</h3>
 <p><strong>Problem:</strong> Trajectory-level RL rewards assign uniform credit to every agent step, failing to identify which decisions caused success or failure.</p>
 <p><strong>Key idea:</strong> Step-aware supervision matching environment feedback to routine steps and LLM-generated corrective hints to error steps — +13.3 points on ALFWorld and +11.0 on WebShop over GRPO at 7B scale with minimal algorithm changes.</p>
 <p><strong>Why developers should care:</strong> Practical path to better agent training without expensive critic models — relevant for teams fine-tuning agents on custom tool-use environments.</p>
 <p><strong>Paper:</strong> <a href="https://arxiv.org/abs/2608.24114" target="_blank" rel="noopener noreferrer">arXiv:2608.24114</a></p>
 
-<h3>SAPO: Single-Rollout Autoregressive Policy Optimization for Agentic Reinforcement Learning</h3>
+<h3 id="sapo-single-rollout-autoregressive-policy-optimization-for-agentic-reinforcement-learning">SAPO: Single-Rollout Autoregressive Policy Optimization for Agentic Reinforcement Learning</h3>
 <p><strong>Problem:</strong> Group-relative RL methods need multiple rollouts per task, creating a costly sampling budget vs. performance trade-off and memory overhead from separate critic models.</p>
 <p><strong>Key idea:</strong> Policy and value functions share one autoregressive backbone; SAPO outperforms PPO and GRPO by +15.1 and +12.1 percentage points respectively on ALFWorld/WebShop while cutting per-iteration runtime 33.2% vs PPO.</p>
 <p><strong>Why developers should care:</strong> Shows explicit value learning is achievable without duplicating model weights — lowering the compute barrier for teams training custom agent policies.</p>
 <p><strong>Paper:</strong> <a href="https://arxiv.org/html/2608.19842v1" target="_blank" rel="noopener noreferrer">arXiv:2608.19842</a></p>
 
-<h2 id="watch-next">🚀 What I Would Watch Next</h2>
+<h2 id="watch-next">What I Would Watch Next</h2>
 <ul>
   <li><strong>Hy4 independent benchmarks:</strong> Tencent claims open-source frontier status; watch for third-party SWE-bench, Terminal-Bench, and agent eval replication before committing production workloads.</li>
   <li><strong>Cursor resolution talks:</strong> Truell says Cursor is engaging OpenAI — watch whether November 12 is delayed, narrowed to specific models, or proceeds unchanged.</li>
@@ -204,23 +248,31 @@
 </ul>
 
 <div class="bottom-line" id="bottom-line">
-  <h3>🎯 Bottom Line</h3>
+  <h3>Bottom Line</h3>
   <p>August 30 brings two concrete developer events: Tencent's Hy4 preview — a 770B open-weight MoE with day-zero vLLM serving and sub-dollar API pricing — and OpenAI's retirement of the DALL·E GPT, closing the last standalone DALL·E consumer surface. Google's Gemini Omni 1.1 Flash (Aug 27) adds production-grade controllable video generation to the API toolkit.</p>
   <p>The Cursor–OpenAI fracture continues to ripple: even at 5% traffic, the November 12 shutoff and freeze on future models including Astra make multi-model IDE routing a strategic risk, not a given. Anthropic's compute commitment offers a partial hedge, but the industry's first ownership-triggered model cutoff sets precedent every coding-agent team should plan for.</p>
   <p>Personally, I'd benchmark Hy4 on agent tasks via OpenRouter, download any DALL·E GPT assets today, and establish direct API fallbacks for Cursor workflows before November — while treating MCP deployments as production services requiring egress controls and patched Azure MCP packages.</p>
 </div>
-      <p class="signature">Generated by <strong>AI Intelligence Automation</strong> · <a href="https://github.com/HimanshuRamavat07/HimanshuRamavat07" target="_blank" rel="noopener noreferrer">Source repository</a></p>
+</div>
+</article>
+
+    <section class="related-reports" data-related-reports>
+      <h2>Related reports</h2>
+      <p class="related-reports-note">Browse the <a href="../archive/index.html">archive</a> for earlier briefings.</p>
+
+    <nav class="report-pager" aria-label="Adjacent briefings"><a class="report-prev" href="2026-08-29.html">← Previous day · August 29, 2026</a> <a class="report-next" href="2026-08-31.html">Next day · August 31, 2026 →</a></nav>
+    </section>
+      <p class="signature">Drafted by AI from the sources linked above. Verify details before acting on them. · <a href="https://github.com/HimanshuRamavat07/HimanshuRamavat07" target="_blank" rel="noopener noreferrer">Source repository</a></p>
     </main>
   </div>
 </div>
   <footer class="site-footer">
     <div class="site-footer-inner">
-      <div class="site-footer-brand">Daily Intelligence</div>
+      <p class="site-footer-copy">&copy; 2026 AI Daily Intelligence · Himanshu Ramavat</p>
       <div class="site-footer-links">
         <a href="https://github.com/HimanshuRamavat07/HimanshuRamavat07" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <button type="button" class="automation-info-trigger" data-open-automation-modal>Automation Info</button>
+        <button type="button" class="automation-info-trigger" data-open-automation-modal>Automation</button>
       </div>
-      <p class="site-footer-copy">&copy; 2026 Himanshu Ramavat &middot; Automated by Cursor</p>
     </div>
   </footer>
   <div class="automation-modal-overlay" id="automation-modal-overlay">
@@ -229,15 +281,15 @@
         <span class="material-symbols-outlined" aria-hidden="true" style="font-size:20px">close</span>
       </button>
       <h3 id="automation-modal-title">⚙️ How This Works</h3>
-      <p class="modal-subtitle">Daily AI-generated summaries published via automated scripts</p>
+      <p class="modal-subtitle">Daily AI-drafted briefings published after the site owner merges them</p>
 
       <div class="automation-modal-section">
         <h4>Pipeline</h4>
         <ul class="pipeline-steps">
-          <li class="pipeline-step"><strong>1. Source Collection</strong>Scripts collect public releases, papers, and developer announcements daily</li>
-          <li class="pipeline-step"><strong>2. Model Drafting</strong>A language model drafts summary items into eight fixed sections</li>
-          <li class="pipeline-step"><strong>3. HTML Assembly</strong>Python scripts add metadata, navigation links, search records, and styling</li>
-          <li class="pipeline-step"><strong>4. Automated Publish</strong>GitHub Actions builds and deploys static files to GitHub Pages</li>
+          <li class="pipeline-step"><strong>1. Topic Discovery</strong>An AI agent scans public releases, research papers, and developer announcements daily.</li>
+          <li class="pipeline-step"><strong>2. AI Drafting</strong>The AI agent drafts briefings across eight standardized topic sections.</li>
+          <li class="pipeline-step"><strong>3. Python Assembly</strong>Scripts inject metadata, table of contents, search index records, and styling.</li>
+          <li class="pipeline-step"><strong>4. Merge &amp; Deploy</strong>Reports publish to GitHub Pages after the site owner merges them.</li>
         </ul>
       </div>
 
@@ -255,7 +307,7 @@
 
       <div class="automation-modal-section">
         <h4>Publishing Cadence</h4>
-        <p>Briefings publish once daily without manual review. Content covers model releases, developer tooling, and security reports.</p>
+        <p>Briefings publish daily, typically covering the prior 24 hours. AI drafts the text, and no automated fact-check runs.</p>
       </div>
 
       <div class="automation-modal-section">

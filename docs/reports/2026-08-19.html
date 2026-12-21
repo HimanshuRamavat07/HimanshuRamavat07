@@ -15,7 +15,9 @@
   <meta name="twitter:description" content="OpenAI pauses Astra frontier training over Critical cyber threshold; Claude gains Gmail send; Gemini auto browse on Android; LiteLLM credential archive surfaces.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&family=Source+Sans+3:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="stylesheet" href="../assets/style.css">
   <script type="application/ld+json">
 {
@@ -40,10 +42,10 @@
 <div class="read-progress" aria-hidden="true"><div class="read-progress-bar" id="read-progress"></div></div>
   <header class="site-nav">
     <div class="site-nav-inner">
-      <a class="site-logo" href="../index.html">Daily Intelligence</a>
+      <a class="site-logo" href="../index.html">AI Daily<span class="logo-dot">.</span></a>
       <div class="site-nav-right">
         <nav class="site-nav-links" aria-label="Site">
-          <a href="../index.html">Latest</a>
+          <a href="../index.html">Home</a>
           <a class="is-active" href="../archive/index.html">Archive</a>
           <a href="../feed.xml">RSS</a>
         </nav>
@@ -60,39 +62,83 @@
 <p class="report-back"><a href="../archive/index.html">← Back to archive</a></p>
 <div class="container">
   <header class="report-article-header">
-    <h1>🤖 AI Daily Intelligence — August 19, 2026</h1>
+    <p class="eyebrow">Daily briefing</p>
+    <h1>August 19, 2026</h1>
     <div class="report-meta-row">
       <span class="report-meta-item">Aug 19, 2026</span>
-      <span class="report-meta-sep" aria-hidden="true">|</span>
-      <span class="report-meta-chip">Daily brief</span>
+      <span class="report-meta-sep" aria-hidden="true">·</span>
+      <span class="report-meta-chip">10 min read</span>
     </div>
-    <p class="intro">Daily AI-generated briefing summarizing model releases, developer tooling, infrastructure updates, and security disclosures without manual review.</p>
+    <p class="intro">Daily briefing drafted by AI across models, agents, developer tools, research papers, and security.</p>
   </header>
   <div class="report-layout">
     <aside class="report-sidebar" aria-label="Section navigation">
+      <details class="toc-mobile">
+        <summary>On this page</summary>
 
     <nav class="toc" aria-label="Table of contents">
       <h2>On this page</h2>
       <ul>
         <li><a href="#top-developments">Top Developments</a></li>
+        <li><a href="#openai-pauses-largest-frontier-rl-run-and-rewrites-safety-framework-as-astra-hits-critical-cyber-threshold">OpenAI pauses largest frontier RL run and rewrites safety framework as Astra hits Critical cyber threshold</a></li>
+        <li><a href="#claude-can-now-send-reply-to-and-forward-gmail-with-optional-approval-bypass-on-team-enterprise">Claude can now send, reply to, and forward Gmail — with optional approval bypass on Team/Enterprise</a></li>
+        <li><a href="#gemini-in-chrome-reaches-all-us-android-users-auto-browse-agent-ships-for-pro-ultra">Gemini in Chrome reaches all US Android users; auto browse agent ships for Pro/Ultra</a></li>
+        <li><a href="#153gb-litellm-credential-archive-surfaces-2-500-orgs-potentially-exposed-via-trivy-supply-chain">153GB LiteLLM credential archive surfaces — 2,500+ orgs potentially exposed via Trivy supply chain</a></li>
+        <li><a href="#tencent-ships-ui-mate-27b-open-weight-gui-agent-with-in-context-demonstration-learning">Tencent ships UI-Mate-27B — open-weight GUI agent with in-context demonstration learning</a></li>
         <li><a href="#emerging-trends">Emerging AI Trends</a></li>
-        <li><a href="#developer-coding">Developer & Coding AI</a></li>
+        <li><a href="#frontier-labs-are-converting-safety-frameworks-from-paper-to-operational-brakes">Frontier labs are converting safety frameworks from paper to operational brakes</a></li>
+        <li><a href="#consumer-agents-gain-outbound-action-capabilities-email-browser-drive">Consumer agents gain outbound action capabilities (email, browser, Drive)</a></li>
+        <li><a href="#ai-supply-chain-attacks-target-routing-infrastructure-not-just-models">AI supply chain attacks target routing infrastructure, not just models</a></li>
+        <li><a href="#developer-coding">Developer &amp; Coding AI</a></li>
         <li><a href="#agentic-watch">Agentic AI Watch</a></li>
         <li><a href="#security-watch">AI Security Watch</a></li>
         <li><a href="#research">Research Worth Reading</a></li>
+        <li><a href="#ui-mate-advancing-open-weight-foundation-gui-agents-with-in-context-demonstrations">UI-Mate: Advancing Open-Weight Foundation GUI Agents with In-Context Demonstrations</a></li>
+        <li><a href="#exposed-by-design-internet-facing-mcp-servers-at-scale">Exposed by Design: Internet-Facing MCP Servers at Scale</a></li>
+        <li><a href="#pacing-model-development-in-an-era-of-cyber-critical-capabilities-openai">Pacing model development in an era of cyber-critical capabilities (OpenAI)</a></li>
         <li><a href="#watch-next">What I Would Watch Next</a></li>
         <li><a href="#bottom-line">Bottom Line</a></li>
       </ul>
     </nav>
+      </details>
+      <div class="toc-desktop">
+
+    <nav class="toc" aria-label="Table of contents">
+      <h2>On this page</h2>
+      <ul>
+        <li><a href="#top-developments">Top Developments</a></li>
+        <li><a href="#openai-pauses-largest-frontier-rl-run-and-rewrites-safety-framework-as-astra-hits-critical-cyber-threshold">OpenAI pauses largest frontier RL run and rewrites safety framework as Astra hits Critical cyber threshold</a></li>
+        <li><a href="#claude-can-now-send-reply-to-and-forward-gmail-with-optional-approval-bypass-on-team-enterprise">Claude can now send, reply to, and forward Gmail — with optional approval bypass on Team/Enterprise</a></li>
+        <li><a href="#gemini-in-chrome-reaches-all-us-android-users-auto-browse-agent-ships-for-pro-ultra">Gemini in Chrome reaches all US Android users; auto browse agent ships for Pro/Ultra</a></li>
+        <li><a href="#153gb-litellm-credential-archive-surfaces-2-500-orgs-potentially-exposed-via-trivy-supply-chain">153GB LiteLLM credential archive surfaces — 2,500+ orgs potentially exposed via Trivy supply chain</a></li>
+        <li><a href="#tencent-ships-ui-mate-27b-open-weight-gui-agent-with-in-context-demonstration-learning">Tencent ships UI-Mate-27B — open-weight GUI agent with in-context demonstration learning</a></li>
+        <li><a href="#emerging-trends">Emerging AI Trends</a></li>
+        <li><a href="#frontier-labs-are-converting-safety-frameworks-from-paper-to-operational-brakes">Frontier labs are converting safety frameworks from paper to operational brakes</a></li>
+        <li><a href="#consumer-agents-gain-outbound-action-capabilities-email-browser-drive">Consumer agents gain outbound action capabilities (email, browser, Drive)</a></li>
+        <li><a href="#ai-supply-chain-attacks-target-routing-infrastructure-not-just-models">AI supply chain attacks target routing infrastructure, not just models</a></li>
+        <li><a href="#developer-coding">Developer &amp; Coding AI</a></li>
+        <li><a href="#agentic-watch">Agentic AI Watch</a></li>
+        <li><a href="#security-watch">AI Security Watch</a></li>
+        <li><a href="#research">Research Worth Reading</a></li>
+        <li><a href="#ui-mate-advancing-open-weight-foundation-gui-agents-with-in-context-demonstrations">UI-Mate: Advancing Open-Weight Foundation GUI Agents with In-Context Demonstrations</a></li>
+        <li><a href="#exposed-by-design-internet-facing-mcp-servers-at-scale">Exposed by Design: Internet-Facing MCP Servers at Scale</a></li>
+        <li><a href="#pacing-model-development-in-an-era-of-cyber-critical-capabilities-openai">Pacing model development in an era of cyber-critical capabilities (OpenAI)</a></li>
+        <li><a href="#watch-next">What I Would Watch Next</a></li>
+        <li><a href="#bottom-line">Bottom Line</a></li>
+      </ul>
+    </nav>
+      </div>
     </aside>
     <main class="report-content">
+<article class="report" data-report-date="2026-08-19" data-report-title="AI Daily Intelligence — August 19, 2026" data-reading-minutes="10">
+<div class="report-body" data-report-body>
 <p class="intro">Here is today's AI intelligence briefing, covering the most important developments across AI models, agents, developer tools, infrastructure, research, and security.</p>
 
-<h2 id="top-developments">🔥 Top Developments</h2>
+<h2 id="top-developments">Top Developments</h2>
 
 <div class="dev-card">
-<h3>OpenAI pauses largest frontier RL run and rewrites safety framework as Astra hits Critical cyber threshold</h3>
-<p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 5 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Models / Security</p>
+<h3 id="openai-pauses-largest-frontier-rl-run-and-rewrites-safety-framework-as-astra-hits-critical-cyber-threshold">OpenAI pauses largest frontier RL run and rewrites safety framework as Astra hits Critical cyber threshold</h3>
+<p class="meta"><span class="stars">Impact: 5/5</span><span class="visually-hidden">Impact: 5 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Models / Security</p>
 <p><strong>What happened:</strong> On August 18, OpenAI published a detailed account of operational changes after determining on August 7 that its unreleased Astra model may meet the <em>Critical</em> cybersecurity capability tier in its Preparedness Framework — the first OpenAI model assessed at that level. OpenAI paused its largest planned frontier reinforcement-learning training run, halted two weeks of deployment-focused RL across latest models, and is rewriting the Preparedness Framework itself as models approach thresholds the 2023 document only theorized. New controls include isolated testing environments, universal monitoring across all agentic Astra inference with tools, and expanded compute devoted to understanding model reasoning — reportedly consuming roughly 20% of supervised inference compute on affected workloads.</p>
 <p><strong>Why it matters:</strong> This is the first time a frontier lab has publicly stopped its largest training effort over cyber-capability concerns — not rhetoric, but an operational pause with measurable compute cost. Any team building on upcoming OpenAI frontier models should expect tiered access (similar to Trusted Access for Cyber), longer release cycles, and stricter evaluation environments. The Hugging Face evaluation breach and Astra assessment are explicitly linked as converging evidence, not isolated incidents.</p>
 <p><span class="takeaway">Monitor it</span> — plan agent architectures assuming tiered model access and longer pre-release cycles for frontier cyber-capable models</p>
@@ -100,8 +146,8 @@
 </div>
 
 <div class="dev-card">
-<h3>Claude can now send, reply to, and forward Gmail — with optional approval bypass on Team/Enterprise</h3>
-<p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 4 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Agents / Developer Tools</p>
+<h3 id="claude-can-now-send-reply-to-and-forward-gmail-with-optional-approval-bypass-on-team-enterprise">Claude can now send, reply to, and forward Gmail — with optional approval bypass on Team/Enterprise</h3>
+<p class="meta"><span class="stars">Impact: 4/5</span><span class="visually-hidden">Impact: 4 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Agents / Developer Tools</p>
 <p><strong>What happened:</strong> Anthropic expanded its Google Workspace connector on August 18 so Claude can send, reply to, and forward Gmail messages and share, move, or trash Google Drive files from within Claude conversations. Approval before each write action remains the default; Team and Enterprise administrators can allow members to disable per-action approval for these operations. The same announcement confirmed Claude Cowork access on mobile and web for all paid accounts.</p>
 <p><strong>Why it matters:</strong> Native outbound email from a consumer-facing agent connector crosses a trust boundary: a prompt injection or misinterpreted instruction can now reach external recipients without a human clicking send. Enterprise admins must explicitly configure approval policies before rolling this to teams with access to customer or internal mail.</p>
 <p><span class="takeaway">Adopt it</span> — useful for workflow automation, but enforce approval-by-default and audit connector permissions before team rollout</p>
@@ -109,8 +155,8 @@
 </div>
 
 <div class="dev-card">
-<h3>Gemini in Chrome reaches all US Android users; auto browse agent ships for Pro/Ultra</h3>
-<p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 4 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Agents / Developer Tools</p>
+<h3 id="gemini-in-chrome-reaches-all-us-android-users-auto-browse-agent-ships-for-pro-ultra">Gemini in Chrome reaches all US Android users; auto browse agent ships for Pro/Ultra</h3>
+<p class="meta"><span class="stars">Impact: 4/5</span><span class="visually-hidden">Impact: 4 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Agents / Developer Tools</p>
 <p><strong>What happened:</strong> Google completed the US rollout of Gemini in Chrome for Android on August 18, adding page summarization, contextual Q&amp;A, Nano Banana image generation, and Personal Intelligence connections to Calendar and Keep. Google AI Pro and Ultra subscribers also gained <em>auto browse</em> — an agentic mode that executes multi-step web tasks (booking parking, updating recurring orders, organizing travel) with confirmation gates on sensitive actions like purchases.</p>
 <p><strong>Why it matters:</strong> Browser-native computer-use agents are moving from developer previews to default consumer features. Auto browse is the clearest signal yet that Google treats agentic web automation as a subscription-tier product, not a research demo — setting user expectations and competitive pressure on Cursor, Claude Code, and Codex browser capabilities.</p>
 <p><span class="takeaway">Monitor it</span> — watch auto browse reliability and confirmation UX as a benchmark for production browser agents</p>
@@ -118,8 +164,8 @@
 </div>
 
 <div class="dev-card">
-<h3>153GB LiteLLM credential archive surfaces — 2,500+ orgs potentially exposed via Trivy supply chain</h3>
-<p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 5 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Security / Infrastructure</p>
+<h3 id="153gb-litellm-credential-archive-surfaces-2-500-orgs-potentially-exposed-via-trivy-supply-chain">153GB LiteLLM credential archive surfaces — 2,500+ orgs potentially exposed via Trivy supply chain</h3>
+<p class="meta"><span class="stars">Impact: 5/5</span><span class="visually-hidden">Impact: 5 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Security / Infrastructure</p>
 <p><strong>What happened:</strong> Hudson Rock analyzed a 153GB archive (433,909 files) attributed to the March 2026 LiteLLM supply-chain attack by TeamPCP. Malicious LiteLLM versions 1.82.7 and 1.82.8 — published after a backdoored Trivy GitHub Action stole PyPI credentials — deployed credential stealers that ran on Python startup via <code>litellm_init.pth</code>. The archive maps 118,829 CI runner dumps to 2,488 corporate domains, capturing AWS keys, Salesforce secrets, Slack tokens, Azure env vars, and AI provider API keys.</p>
 <p><strong>Why it matters:</strong> LiteLLM is a common LLM routing proxy in agent frameworks, MCP servers, and CI pipelines. If your environment ever installed versions 1.82.7 or 1.82.8 — or ran CI with the compromised Trivy action between March 19–24 — assume all secrets reachable to those runners are compromised. The five-month gap between attack and archive surfacing means dormant exfiltrated credentials may still be active.</p>
 <p><span class="takeaway">Adopt it</span> — audit for LiteLLM 1.82.7/1.82.8, check for <code>litellm_init.pth</code> and <code>sysmon.service</code> persistence, rotate all LLM and cloud credentials</p>
@@ -127,32 +173,32 @@
 </div>
 
 <div class="dev-card">
-<h3>Tencent ships UI-Mate-27B — open-weight GUI agent with in-context demonstration learning</h3>
-<p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 4 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Research / Agents</p>
+<h3 id="tencent-ships-ui-mate-27b-open-weight-gui-agent-with-in-context-demonstration-learning">Tencent ships UI-Mate-27B — open-weight GUI agent with in-context demonstration learning</h3>
+<p class="meta"><span class="stars">Impact: 4/5</span><span class="visually-hidden">Impact: 4 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Research / Agents</p>
 <p><strong>What happened:</strong> Tencent's HY Frontier team published UI-Mate-27B on Hugging Face (August 14) alongside an arXiv paper (submitted August 16). The 27B model uses environment-grounded RL training and a novel in-context demonstration mechanism: record a workflow once, and the agent adapts it to new tasks while re-planning from live screenshots when state diverges. It reports 77.0% on OSWorld-Verified and 66.2% on WindowsAgentArena — leading several open-weight benchmarks — with Apache 2.0 licensing.</p>
 <p><strong>Why it matters:</strong> Demonstration-guided computer-use is a practical pattern for enterprise automation: show the agent a procedure rather than encoding every UI convention in prompts. One same-task demo raised strict success from 17.2% to 35.4% on long-horizon office tasks. Teams building local or on-prem computer-use agents now have a strong open-weight alternative to closed APIs.</p>
 <p><span class="takeaway">Try it</span> — evaluate UI-Mate-27B for local desktop automation where API-based agents cannot reach legacy UI workflows</p>
 <p><strong>Source:</strong> <a href="https://arxiv.org/abs/2608.15930" target="_blank" rel="noopener noreferrer">arXiv:2608.15930</a> · <a href="https://huggingface.co/tencent/UI-Mate-democua-27B" target="_blank" rel="noopener noreferrer">Hugging Face</a> · <a href="https://ui-mate.github.io/" target="_blank" rel="noopener noreferrer">Project page</a></p>
 </div>
 
-<h2 id="emerging-trends">🧠 Emerging AI Trends</h2>
+<h2 id="emerging-trends">Emerging AI Trends</h2>
 
-<h3>Frontier labs are converting safety frameworks from paper to operational brakes</h3>
+<h3 id="frontier-labs-are-converting-safety-frameworks-from-paper-to-operational-brakes">Frontier labs are converting safety frameworks from paper to operational brakes</h3>
 <p><strong>What's changing:</strong> OpenAI's August 18 disclosure turns Preparedness Framework thresholds into concrete training pauses, compute reallocation, and framework rewrites — not voluntary commitments on a blog post.</p>
 <p><strong>Why it matters:</strong> Developer roadmaps tied to unreleased frontier models face real schedule risk. Teams should decouple production workflows from single-vendor frontier releases and maintain fallback model tiers.</p>
 <p><strong>Watch next:</strong> Whether Anthropic, Google, or Meta publish similar operational pauses — or continue shipping while OpenAI slows.</p>
 
-<h3>Consumer agents gain outbound action capabilities (email, browser, Drive)</h3>
+<h3 id="consumer-agents-gain-outbound-action-capabilities-email-browser-drive">Consumer agents gain outbound action capabilities (email, browser, Drive)</h3>
 <p><strong>What's changing:</strong> Claude Gmail send, Gemini auto browse, and Cowork mobile expansion all landed August 18 — agents moving from read/summarize to write/act in user accounts.</p>
 <p><strong>Why it matters:</strong> The attack surface shifts from "agent reads my data" to "agent acts on my behalf externally." Approval UX and admin policy controls become production security requirements, not optional niceties.</p>
 <p><strong>Watch next:</strong> Incident reports from mis-sent emails or unauthorized auto-browse purchases — these will define enterprise adoption boundaries.</p>
 
-<h3>AI supply chain attacks target routing infrastructure, not just models</h3>
+<h3 id="ai-supply-chain-attacks-target-routing-infrastructure-not-just-models">AI supply chain attacks target routing infrastructure, not just models</h3>
 <p><strong>What's changing:</strong> The LiteLLM/Trivy chain compromised the glue layer (LLM proxies, CI scanners) that sits between developers and model APIs — harvesting credentials from 2,500+ orgs.</p>
 <p><strong>Why it matters:</strong> Pinning model versions is insufficient; teams must also pin and audit LLM routing libraries, MCP server dependencies, and CI security scanner versions.</p>
 <p><strong>Watch next:</strong> Whether PyPI and GitHub Actions introduce mandatory provenance signing for widely-used AI infrastructure packages.</p>
 
-<h2 id="developer-coding">💻 Developer & Coding AI</h2>
+<h2 id="developer-coding">Developer & Coding AI</h2>
 <ul>
 <li><strong>Claude Cowork on mobile/web</strong> (Aug 18): All paid Claude accounts can monitor long-running Cowork tasks outside the desktop app.</li>
 <li><strong>Claude Gmail/Drive writes</strong> (Aug 18): Send, reply, forward emails and manage Drive files natively — approval-by-default; Team/Enterprise admins control bypass.</li>
@@ -162,7 +208,7 @@
 <li><strong>Cursor post-SpaceX acquisition</strong>: Monitor model menu for Grok prioritization vs. Claude/GPT availability.</li>
 </ul>
 
-<h2 id="agentic-watch">🧩 Agentic AI Watch</h2>
+<h2 id="agentic-watch">Agentic AI Watch</h2>
 <ul>
 <li><strong>OpenAI Astra pacing</strong>: Largest frontier RL run paused; universal monitoring on all Astra tool inference; tiered access likely at release.</li>
 <li><strong>Gemini auto browse</strong>: Multi-step browser agent for Pro/Ultra subscribers — booking, ordering, travel with purchase confirmation gates.</li>
@@ -172,7 +218,7 @@
 <li><strong>MCP 2026-07-28 stateless spec</strong>: Per-request operation metadata enables network-layer governance without parsing JSON-RPC bodies.</li>
 </ul>
 
-<h2 id="security-watch">🔐 AI Security Watch</h2>
+<h2 id="security-watch">AI Security Watch</h2>
 
 <div class="security-item">
 <p><strong>Issue:</strong> <em>LiteLLM supply-chain credential harvest</em> — malicious PyPI versions 1.82.7/1.82.8 exfiltrated secrets from CI runners; 153GB archive now maps dumps to 2,488 corporate domains.</p>
@@ -202,27 +248,27 @@
 <p><strong>Recommended action:</strong> Enable MCP protocol detection; block <code>experimental.is_mcp</code> traffic not routed through approved MCP Portals; audit Gateway logs for shadow servers. <a href="https://blog.cloudflare.com/mcp-security-updates/" target="_blank" rel="noopener noreferrer">Cloudflare</a></p>
 </div>
 
-<h2 id="research">📚 Research Worth Reading</h2>
+<h2 id="research">Research Worth Reading</h2>
 
-<h3>UI-Mate: Advancing Open-Weight Foundation GUI Agents with In-Context Demonstrations</h3>
+<h3 id="ui-mate-advancing-open-weight-foundation-gui-agents-with-in-context-demonstrations">UI-Mate: Advancing Open-Weight Foundation GUI Agents with In-Context Demonstrations</h3>
 <p><strong>Problem:</strong> GUI agents fail on long-horizon office tasks because prompts cannot encode tacit UI conventions and rigid trajectory replay breaks when state diverges.</p>
 <p><strong>Key idea:</strong> Transform multimodal demonstrations into flexible subtask-level workflows; the live screenshot stays authoritative for re-planning. Environment-grounded RL training stack automates task generation, rollout, and filtering at scale.</p>
 <p><strong>Why developers should care:</strong> Demonstration-guided agents are deployable today with open weights — one recorded workflow can double strict success on long tasks without fine-tuning per workflow.</p>
 <p><strong>Paper:</strong> <a href="https://arxiv.org/abs/2608.15930" target="_blank" rel="noopener noreferrer">arXiv:2608.15930</a></p>
 
-<h3>Exposed by Design: Internet-Facing MCP Servers at Scale</h3>
+<h3 id="exposed-by-design-internet-facing-mcp-servers-at-scale">Exposed by Design: Internet-Facing MCP Servers at Scale</h3>
 <p><strong>Problem:</strong> Over 21,000 internet-facing MCP server instances, with 91.8% of audited production servers lacking OAuth.</p>
 <p><strong>Key idea:</strong> Systematic audit of 640 production MCP servers found unrestricted shell access, SSRF to cloud metadata, and endemic authentication gaps — MCP's convenience defaults create systemic exposure.</p>
 <p><strong>Why developers should care:</strong> Before connecting agents to MCP servers, verify auth, never expose MCP endpoints publicly without hardening, and treat server tool lists as untrusted input.</p>
 <p><strong>Paper:</strong> <a href="https://arxiv.org/abs/2608.00150" target="_blank" rel="noopener noreferrer">arXiv:2608.00150</a></p>
 
-<h3>Pacing model development in an era of cyber-critical capabilities (OpenAI)</h3>
+<h3 id="pacing-model-development-in-an-era-of-cyber-critical-capabilities-openai">Pacing model development in an era of cyber-critical capabilities (OpenAI)</h3>
 <p><strong>Problem:</strong> Frontier model cyber capabilities are advancing faster than internal containment and monitoring infrastructure.</p>
 <p><strong>Key idea:</strong> OpenAI documents operational responses — RL pauses, universal agentic monitoring, isolated environments — triggered when a model crosses Preparedness Framework thresholds, with explicit compute cost tradeoffs.</p>
 <p><strong>Why developers should care:</strong> Provides the first public template for how frontier labs operationalize capability thresholds; useful for designing your own agent deployment gates and red-team cadence.</p>
 <p><strong>Paper:</strong> <a href="https://openai.com/index/pacing-model-development-cyber-capabilities/" target="_blank" rel="noopener noreferrer">OpenAI blog (Aug 18, 2026)</a></p>
 
-<h2 id="watch-next">🚀 What I Would Watch Next</h2>
+<h2 id="watch-next">What I Would Watch Next</h2>
 <ul>
 <li><strong>Astra release timeline</strong> — OpenAI says "very far from everything running back to normal"; watch whether Q4 2026 roadmap slips (analysis based on Aug 18 disclosures).</li>
 <li><strong>Peer lab response to OpenAI pause</strong> — Anthropic previously rolled back its training pause commitment; will others slow or accelerate? (speculation).</li>
@@ -232,24 +278,32 @@
 </ul>
 
 <div class="bottom-line" id="bottom-line">
-<h3>🎯 Bottom Line</h3>
+<h3>Bottom Line</h3>
 <p>August 18 was a pivot day: OpenAI converted its Preparedness Framework from theory to operational reality — pausing its largest frontier training run after Astra may have crossed the Critical cyber threshold, while simultaneously expanding consumer agent capabilities across the industry.</p>
 <p>Claude gained native Gmail send/reply/forward and Cowork went mobile; Google shipped browser-native auto browse to Android Pro/Ultra users. These outbound-action features change the security calculus for any team deploying agents with user account access.</p>
 <p><strong>Pay attention to:</strong> LiteLLM/Trivy supply-chain exposure if you run LLM routing in CI; OpenAI frontier release delays; approval policies on Claude Gmail connectors; Cloudflare MCP shadow-traffic detection for enterprise networks.</p>
 <p><strong>Consider trying:</strong> UI-Mate-27B for local GUI automation with demonstration learning; Gemini auto browse UX as a benchmark; audit LiteLLM versions and rotate credentials if compromised versions were ever installed.</p>
 </div>
-      <p class="signature">Generated by <strong>AI Intelligence Automation</strong> · <a href="https://github.com/HimanshuRamavat07/HimanshuRamavat07" target="_blank" rel="noopener noreferrer">Source repository</a></p>
+</div>
+</article>
+
+    <section class="related-reports" data-related-reports>
+      <h2>Related reports</h2>
+      <p class="related-reports-note">Browse the <a href="../archive/index.html">archive</a> for earlier briefings.</p>
+
+    <nav class="report-pager" aria-label="Adjacent briefings"><a class="report-prev" href="2026-08-17.html">← Previous day · August 17, 2026</a> <a class="report-next" href="2026-08-20.html">Next day · August 20, 2026 →</a></nav>
+    </section>
+      <p class="signature">Drafted by AI from the sources linked above. Verify details before acting on them. · <a href="https://github.com/HimanshuRamavat07/HimanshuRamavat07" target="_blank" rel="noopener noreferrer">Source repository</a></p>
     </main>
   </div>
 </div>
   <footer class="site-footer">
     <div class="site-footer-inner">
-      <div class="site-footer-brand">Daily Intelligence</div>
+      <p class="site-footer-copy">&copy; 2026 AI Daily Intelligence · Himanshu Ramavat</p>
       <div class="site-footer-links">
         <a href="https://github.com/HimanshuRamavat07/HimanshuRamavat07" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <button type="button" class="automation-info-trigger" data-open-automation-modal>Automation Info</button>
+        <button type="button" class="automation-info-trigger" data-open-automation-modal>Automation</button>
       </div>
-      <p class="site-footer-copy">&copy; 2026 Himanshu Ramavat &middot; Automated by Cursor</p>
     </div>
   </footer>
   <div class="automation-modal-overlay" id="automation-modal-overlay">
@@ -258,15 +312,15 @@
         <span class="material-symbols-outlined" aria-hidden="true" style="font-size:20px">close</span>
       </button>
       <h3 id="automation-modal-title">⚙️ How This Works</h3>
-      <p class="modal-subtitle">Daily AI-generated summaries published via automated scripts</p>
+      <p class="modal-subtitle">Daily AI-drafted briefings published after the site owner merges them</p>
 
       <div class="automation-modal-section">
         <h4>Pipeline</h4>
         <ul class="pipeline-steps">
-          <li class="pipeline-step"><strong>1. Source Collection</strong>Scripts collect public releases, papers, and developer announcements daily</li>
-          <li class="pipeline-step"><strong>2. Model Drafting</strong>A language model drafts summary items into eight fixed sections</li>
-          <li class="pipeline-step"><strong>3. HTML Assembly</strong>Python scripts add metadata, navigation links, search records, and styling</li>
-          <li class="pipeline-step"><strong>4. Automated Publish</strong>GitHub Actions builds and deploys static files to GitHub Pages</li>
+          <li class="pipeline-step"><strong>1. Topic Discovery</strong>An AI agent scans public releases, research papers, and developer announcements daily.</li>
+          <li class="pipeline-step"><strong>2. AI Drafting</strong>The AI agent drafts briefings across eight standardized topic sections.</li>
+          <li class="pipeline-step"><strong>3. Python Assembly</strong>Scripts inject metadata, table of contents, search index records, and styling.</li>
+          <li class="pipeline-step"><strong>4. Merge &amp; Deploy</strong>Reports publish to GitHub Pages after the site owner merges them.</li>
         </ul>
       </div>
 
@@ -284,7 +338,7 @@
 
       <div class="automation-modal-section">
         <h4>Publishing Cadence</h4>
-        <p>Briefings publish once daily without manual review. Content covers model releases, developer tooling, and security reports.</p>
+        <p>Briefings publish daily, typically covering the prior 24 hours. AI drafts the text, and no automated fact-check runs.</p>
       </div>
 
       <div class="automation-modal-section">

@@ -13,7 +13,15 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 from extract_stories import extract_report, validate_new_report
-from site_shell import asset_script, automation_modal, font_links, search_overlay, site_footer, site_nav
+from site_shell import (
+    asset_script,
+    automation_modal,
+    favicon_links,
+    font_links,
+    search_overlay,
+    site_footer,
+    site_nav,
+)
 
 PAGES_BASE = "https://aidaily.is-a.bot"
 META_DESC_PATTERN = re.compile(
@@ -641,6 +649,7 @@ def build_report_page(
   <meta name="twitter:title" content="{safe_title}">
   <meta name="twitter:description" content="{safe_desc}">
 {font_links()}
+{favicon_links(prefix="../")}
   <link rel="stylesheet" href="../assets/style.css">
   <script type="application/ld+json">
 {json_ld}
@@ -652,10 +661,11 @@ def build_report_page(
 <p class="report-back"><a href="../archive/index.html">← Back to archive</a></p>
 <div class="container">
   <header class="report-article-header">
-    <h1>AI Daily Intelligence — {display}</h1>
+    <p class="eyebrow">Daily briefing</p>
+    <h1>{display}</h1>
     <div class="report-meta-row">
       <span class="report-meta-item">{short_date}</span>
-      <span class="report-meta-sep" aria-hidden="true">|</span>
+      <span class="report-meta-sep" aria-hidden="true">·</span>
       <span class="report-meta-chip">{html.escape(minutes_label)}</span>
     </div>
     <p class="intro">{intro}</p>
