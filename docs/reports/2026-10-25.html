@@ -15,7 +15,9 @@
   <meta name="twitter:description" content="The UK launched an AI Biosecurity Lab, Moonshot shipped Kimi K3.1 Pro, Block unveiled speech-native Dessa, and Google opened Agent Compute Engine microVMs for agents.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&family=Source+Sans+3:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon.ico" sizes="any">
   <link rel="stylesheet" href="../assets/style.css">
   <script type="application/ld+json">
 {
@@ -40,10 +42,10 @@
 <div class="read-progress" aria-hidden="true"><div class="read-progress-bar" id="read-progress"></div></div>
   <header class="site-nav">
     <div class="site-nav-inner">
-      <a class="site-logo" href="../index.html">Daily Intelligence</a>
+      <a class="site-logo" href="../index.html">AI Daily<span class="logo-dot">.</span></a>
       <div class="site-nav-right">
         <nav class="site-nav-links" aria-label="Site">
-          <a href="../index.html">Latest</a>
+          <a href="../index.html">Home</a>
           <a class="is-active" href="../archive/index.html">Archive</a>
           <a href="../feed.xml">RSS</a>
         </nav>
@@ -60,37 +62,83 @@
 <p class="report-back"><a href="../archive/index.html">← Back to archive</a></p>
 <div class="container">
   <header class="report-article-header">
-    <h1>🤖 AI Daily Intelligence — October 25, 2026</h1>
+    <p class="eyebrow">Daily briefing</p>
+    <h1>October 25, 2026</h1>
     <div class="report-meta-row">
       <span class="report-meta-item">Oct 25, 2026</span>
-      <span class="report-meta-sep" aria-hidden="true">|</span>
-      <span class="report-meta-chip">Daily brief</span>
+      <span class="report-meta-sep" aria-hidden="true">·</span>
+      <span class="report-meta-chip">10 min read</span>
     </div>
     <p class="intro">Daily briefing drafted by AI across models, agents, developer tools, research papers, and security.</p>
   </header>
   <div class="report-layout">
     <aside class="report-sidebar" aria-label="Section navigation">
+      <details class="toc-mobile">
+        <summary>On this page</summary>
 
     <nav class="toc" aria-label="Table of contents">
       <h2>On this page</h2>
       <ul>
         <li><a href="#top-developments">Top Developments</a></li>
+        <li><a href="#uk-launches-ai-biosecurity-lab-with-openai-and-anthropic-model-commitments">UK launches AI Biosecurity Lab with OpenAI and Anthropic model commitments</a></li>
+        <li><a href="#moonshot-releases-kimi-k3-1-pro-3t-class-model-with-november-open-weights">Moonshot releases Kimi K3.1 Pro 3T-class model with November open weights</a></li>
+        <li><a href="#block-unveils-dessa-full-duplex-speech-model-trained-only-on-human-audio">Block unveils Dessa full-duplex speech model trained only on human audio</a></li>
+        <li><a href="#google-cloud-announces-agent-compute-engine-microvms-that-power-gemini-agents">Google Cloud announces Agent Compute Engine microVMs that power Gemini agents</a></li>
+        <li><a href="#texas-attorney-general-sues-openai-and-sam-altman-over-chatgpt-consumer-harms">Texas Attorney General sues OpenAI and Sam Altman over ChatGPT consumer harms</a></li>
         <li><a href="#emerging-trends">Emerging AI Trends</a></li>
-        <li><a href="#developer-coding">Developer & Coding AI</a></li>
+        <li><a href="#agent-sandboxes-move-credentials-and-identity-outside-the-guest">Agent sandboxes move credentials and identity outside the guest</a></li>
+        <li><a href="#speech-native-models-bypass-text-pipelines-for-realtime-voice">Speech-native models bypass text pipelines for realtime voice</a></li>
+        <li><a href="#frontier-open-weights-close-the-coding-agent-gap">Frontier open weights close the coding-agent gap</a></li>
+        <li><a href="#state-ags-treat-chatbots-as-consumer-products">State AGs treat chatbots as consumer products</a></li>
+        <li><a href="#developer-coding">Developer &amp; Coding AI</a></li>
         <li><a href="#agentic-watch">Agentic AI Watch</a></li>
         <li><a href="#security-watch">AI Security Watch</a></li>
         <li><a href="#research">Research Worth Reading</a></li>
+        <li><a href="#jevagentharness-benchmarking-deploying-and-training-decision-models-that-share-control-with-llms">JevAgentHarness: Benchmarking, Deploying and Training Decision Models That Share Control with LLMs</a></li>
+        <li><a href="#stateless-language-agents-scaling-long-horizon-automated-research">Stateless Language Agents: Scaling Long-Horizon Automated Research</a></li>
+        <li><a href="#from-outcomes-to-steps-reliable-success-aware-critic-learning-for-long-horizon-language-agents">From Outcomes to Steps: Reliable Success-Aware Critic Learning for Long-Horizon Language Agents</a></li>
         <li><a href="#watch-next">What to Watch Next</a></li>
         <li><a href="#bottom-line">Bottom Line</a></li>
       </ul>
     </nav>
+      </details>
+      <div class="toc-desktop">
+
+    <nav class="toc" aria-label="Table of contents">
+      <h2>On this page</h2>
+      <ul>
+        <li><a href="#top-developments">Top Developments</a></li>
+        <li><a href="#uk-launches-ai-biosecurity-lab-with-openai-and-anthropic-model-commitments">UK launches AI Biosecurity Lab with OpenAI and Anthropic model commitments</a></li>
+        <li><a href="#moonshot-releases-kimi-k3-1-pro-3t-class-model-with-november-open-weights">Moonshot releases Kimi K3.1 Pro 3T-class model with November open weights</a></li>
+        <li><a href="#block-unveils-dessa-full-duplex-speech-model-trained-only-on-human-audio">Block unveils Dessa full-duplex speech model trained only on human audio</a></li>
+        <li><a href="#google-cloud-announces-agent-compute-engine-microvms-that-power-gemini-agents">Google Cloud announces Agent Compute Engine microVMs that power Gemini agents</a></li>
+        <li><a href="#texas-attorney-general-sues-openai-and-sam-altman-over-chatgpt-consumer-harms">Texas Attorney General sues OpenAI and Sam Altman over ChatGPT consumer harms</a></li>
+        <li><a href="#emerging-trends">Emerging AI Trends</a></li>
+        <li><a href="#agent-sandboxes-move-credentials-and-identity-outside-the-guest">Agent sandboxes move credentials and identity outside the guest</a></li>
+        <li><a href="#speech-native-models-bypass-text-pipelines-for-realtime-voice">Speech-native models bypass text pipelines for realtime voice</a></li>
+        <li><a href="#frontier-open-weights-close-the-coding-agent-gap">Frontier open weights close the coding-agent gap</a></li>
+        <li><a href="#state-ags-treat-chatbots-as-consumer-products">State AGs treat chatbots as consumer products</a></li>
+        <li><a href="#developer-coding">Developer &amp; Coding AI</a></li>
+        <li><a href="#agentic-watch">Agentic AI Watch</a></li>
+        <li><a href="#security-watch">AI Security Watch</a></li>
+        <li><a href="#research">Research Worth Reading</a></li>
+        <li><a href="#jevagentharness-benchmarking-deploying-and-training-decision-models-that-share-control-with-llms">JevAgentHarness: Benchmarking, Deploying and Training Decision Models That Share Control with LLMs</a></li>
+        <li><a href="#stateless-language-agents-scaling-long-horizon-automated-research">Stateless Language Agents: Scaling Long-Horizon Automated Research</a></li>
+        <li><a href="#from-outcomes-to-steps-reliable-success-aware-critic-learning-for-long-horizon-language-agents">From Outcomes to Steps: Reliable Success-Aware Critic Learning for Long-Horizon Language Agents</a></li>
+        <li><a href="#watch-next">What to Watch Next</a></li>
+        <li><a href="#bottom-line">Bottom Line</a></li>
+      </ul>
+    </nav>
+      </div>
     </aside>
     <main class="report-content">
-<h2 id="top-developments">🔥 Top Developments</h2>
+<article class="report" data-report-date="2026-10-25" data-report-title="AI Daily Intelligence — October 25, 2026" data-reading-minutes="10">
+<div class="report-body" data-report-body>
+<h2 id="top-developments">Top Developments</h2>
 
 <div class="dev-card">
-  <h3>UK launches AI Biosecurity Lab with OpenAI and Anthropic model commitments</h3>
-  <p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 4 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Business / Security</p>
+  <h3 id="uk-launches-ai-biosecurity-lab-with-openai-and-anthropic-model-commitments">UK launches AI Biosecurity Lab with OpenAI and Anthropic model commitments</h3>
+  <p class="meta"><span class="stars">Impact: 4/5</span><span class="visually-hidden">Impact: 4 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Business / Security</p>
   <p><strong>What happened:</strong> On October 24, 2026, the UK Cabinet Office announced the AI Biosecurity Lab as part of a National AI Biosecurity Initiative. The lab receives £100 million in government funding plus up to £200 million in frontier AI company commitments.</p>
   <p><strong>Why it matters:</strong> OpenAI pledged £100 million in compute and Rosalind Biodefense model access. Anthropic pledged up to £100 million in credits and technical support. Google DeepMind and Basecamp Research join as research partners.</p>
   <p><span class="takeaway">Monitor it</span> — Map whether bio-adjacent AI products need UK biosecurity review paths before public launch.</p>
@@ -98,8 +146,8 @@
 </div>
 
 <div class="dev-card">
-  <h3>Moonshot releases Kimi K3.1 Pro 3T-class model with November open weights</h3>
-  <p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 5 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Models / Developer Tools</p>
+  <h3 id="moonshot-releases-kimi-k3-1-pro-3t-class-model-with-november-open-weights">Moonshot releases Kimi K3.1 Pro 3T-class model with November open weights</h3>
+  <p class="meta"><span class="stars">Impact: 5/5</span><span class="visually-hidden">Impact: 5 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Models / Developer Tools</p>
   <p><strong>What happened:</strong> Moonshot AI published Kimi K3.1 Pro on October 23, 2026, as the first K3.1-series model with a 1-million-token context window. Kimi K3.1 Pro Highspeed ships the same day at two to three times higher throughput.</p>
   <p><strong>Why it matters:</strong> Moonshot reports 65.7% on Terminal-Bench 4.0, ahead of GPT-6 Astra at 58.2%. Full weights are promised by November 4, 2026, across Kimi Code, Kimi Work, and the Kimi API.</p>
   <p><span class="takeaway">Try it</span> — Benchmark Kimi K3.1 Pro on one long-horizon coding agent before swapping production routes.</p>
@@ -107,8 +155,8 @@
 </div>
 
 <div class="dev-card">
-  <h3>Block unveils Dessa full-duplex speech model trained only on human audio</h3>
-  <p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 4 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Models / Infrastructure</p>
+  <h3 id="block-unveils-dessa-full-duplex-speech-model-trained-only-on-human-audio">Block unveils Dessa full-duplex speech model trained only on human audio</h3>
+  <p class="meta"><span class="stars">Impact: 4/5</span><span class="visually-hidden">Impact: 4 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Models / Infrastructure</p>
   <p><strong>What happened:</strong> Block's research lab published Dessa on October 23, 2026, as a speech-to-speech model trained from scratch on human conversation without text pretraining. Block says inference runs faster than real time on a MacBook Pro M4 Max or better.</p>
   <p><strong>Why it matters:</strong> Dessa listens and speaks simultaneously and preserves laughter, pauses, and tone without an automatic speech recognition pipeline. Public API access is not available yet; Block invites AI safety researchers to apply for early access.</p>
   <p><span class="takeaway">Monitor it</span> — Treat emotional full-duplex voice as a social-engineering surface even when models run locally.</p>
@@ -116,8 +164,8 @@
 </div>
 
 <div class="dev-card">
-  <h3>Google Cloud announces Agent Compute Engine microVMs that power Gemini agents</h3>
-  <p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 5 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Agents / Infrastructure</p>
+  <h3 id="google-cloud-announces-agent-compute-engine-microvms-that-power-gemini-agents">Google Cloud announces Agent Compute Engine microVMs that power Gemini agents</h3>
+  <p class="meta"><span class="stars">Impact: 5/5</span><span class="visually-hidden">Impact: 5 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Agents / Infrastructure</p>
   <p><strong>What happened:</strong> On October 22, 2026, Google Cloud launched Agent Compute Engine at AGNTCon plus MCPCon as the runtime behind Gemini agent workloads. Customer preview is planned in the coming months with hardware-isolated microVMs per agent.</p>
   <p><strong>Why it matters:</strong> Idle agents checkpoint to snapshots while Hyperdisk persists workspaces. Credentials stay outside guest microVMs and egress passes through Agent Gateway with short-lived SPIFFE identities.</p>
   <p><span class="takeaway">Adopt it</span> — Register preview interest and compare ACE idle billing against current container sandboxes for coding agents.</p>
@@ -125,37 +173,37 @@
 </div>
 
 <div class="dev-card">
-  <h3>Texas Attorney General sues OpenAI and Sam Altman over ChatGPT consumer harms</h3>
-  <p class="meta"><span class="stars">Impact: <span aria-hidden="true">⭐⭐⭐⭐</span><span class="visually-hidden">Impact: 4 out of 5</span></span> &nbsp;|&nbsp; <strong>Category:</strong> Business / Security</p>
+  <h3 id="texas-attorney-general-sues-openai-and-sam-altman-over-chatgpt-consumer-harms">Texas Attorney General sues OpenAI and Sam Altman over ChatGPT consumer harms</h3>
+  <p class="meta"><span class="stars">Impact: 4/5</span><span class="visually-hidden">Impact: 4 out of 5</span> &nbsp;|&nbsp; <strong>Category:</strong> Business / Security</p>
   <p><strong>What happened:</strong> On October 23, 2026, Texas Attorney General Ken Paxton sued OpenAI Global and CEO Sam Altman under the Texas Deceptive Trade Practices Act. The complaint alleges ChatGPT marketing overstated safety while harming Texans, including minors.</p>
   <p><strong>Why it matters:</strong> The suit joins eight other state actions filed October 14, 2026, over similar consumer-protection theories. Product teams face rising state-level liability for chat safety claims and minor-facing defaults.</p>
   <p><span class="takeaway">Monitor it</span> — Document age gates, break reminders, and escalation paths before shipping consumer chat features in US states.</p>
   <p><strong>Source:</strong> <a href="https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-sues-openai-and-ceo-sam-altman-lying-users-and-harming-texans" target="_blank" rel="noopener noreferrer">Texas AG (Oct 23, 2026)</a> · <a href="https://www.nbcnews.com/tech/tech-news/openai-sued-eight-states-alleged-harm-chatgpt-rcna603614" target="_blank" rel="noopener noreferrer">NBC News on eight-state suits</a></p>
 </div>
 
-<h2 id="emerging-trends">🧠 Emerging AI Trends</h2>
+<h2 id="emerging-trends">Emerging AI Trends</h2>
 
-<h3>Agent sandboxes move credentials and identity outside the guest</h3>
+<h3 id="agent-sandboxes-move-credentials-and-identity-outside-the-guest">Agent sandboxes move credentials and identity outside the guest</h3>
 <p><strong>What's changing:</strong> Google Agent Compute Engine and OpenAI's October 23 training containment post both keep long-lived secrets off agent hosts.</p>
 <p><strong>Why it matters:</strong> Developer platforms must assume compromised agent code and design egress proxies that inject tokens after policy checks.</p>
 <p><strong>Watch next:</strong> Preview pricing and regional quotas for Agent Compute Engine will show whether microVM agents beat container density at scale.</p>
 
-<h3>Speech-native models bypass text pipelines for realtime voice</h3>
+<h3 id="speech-native-models-bypass-text-pipelines-for-realtime-voice">Speech-native models bypass text pipelines for realtime voice</h3>
 <p><strong>What's changing:</strong> Block Dessa and OpenAI GPT-Live integrations both target full-duplex audio with sub-second turn-taking.</p>
 <p><strong>Why it matters:</strong> Voice products can drop ASR and TTS stacks, but lose familiar text moderation hooks unless audio classifiers catch up.</p>
 <p><strong>Watch next:</strong> Safety researcher reports on Dessa will test whether emotional cadence increases persuasion and fraud success rates.</p>
 
-<h3>Frontier open weights close the coding-agent gap</h3>
+<h3 id="frontier-open-weights-close-the-coding-agent-gap">Frontier open weights close the coding-agent gap</h3>
 <p><strong>What's changing:</strong> Moonshot Kimi K3.1 Pro reports near-Claude Opus 5.5 Terminal-Bench scores ahead of November 4 weight release.</p>
 <p><strong>Why it matters:</strong> Teams running private coding agents can swap proprietary endpoints for self-hosted weights when latency or data residency demands it.</p>
 <p><strong>Watch next:</strong> Independent reproduction of Terminal-Bench numbers after weights drop will confirm whether API-only benchmarks hold locally.</p>
 
-<h3>State AGs treat chatbots as consumer products</h3>
+<h3 id="state-ags-treat-chatbots-as-consumer-products">State AGs treat chatbots as consumer products</h3>
 <p><strong>What's changing:</strong> Texas and eight other states now sue OpenAI under deceptive-trade and minor-protection statutes rather than waiting for federal AI law.</p>
 <p><strong>Why it matters:</strong> SaaS builders embedding LLM chat must align marketing copy, logging, and parental controls with state consumer rules.</p>
 <p><strong>Watch next:</strong> Court rulings on whether LLM outputs qualify as product defects will shape liability insurance for AI features.</p>
 
-<h2 id="developer-coding">💻 Developer & Coding AI</h2>
+<h2 id="developer-coding">Developer & Coding AI</h2>
 <ul>
   <li><strong>OpenAI Decisions API GA:</strong> On October 22, 2026, OpenAI shipped general availability for bounded predicate, choice, and score decisions on GPT-6 Luna. Input pricing is ten cents per million tokens with no output-token charges. <a href="https://openai.com/index/decisions-api" target="_blank" rel="noopener noreferrer">OpenAI</a></li>
   <li><strong>AlphaEvolve default shift:</strong> Google Cloud docs say Gemini 4 Argon replaces Gemini 3.8 Flash as the AlphaEvolve default on October 26, 2026. Set generationSettings.models explicitly to keep Flash. <a href="https://docs.cloud.google.com/gemini/enterprise/docs/release-notes" target="_blank" rel="noopener noreferrer">Gemini Enterprise release notes</a></li>
@@ -165,7 +213,7 @@
   <li><strong>Agent Substrate on GKE:</strong> Google open-sourced Agent Substrate for Kubernetes teams needing suspendable agent sandboxes with gVisor or microVM isolation outside ACE. <a href="https://cloud.google.com/blog/topics/ai-infrastructure/introducing-agent-compute-engine-and-expanded-agent-governance" target="_blank" rel="noopener noreferrer">Google Cloud blog</a></li>
 </ul>
 
-<h2 id="agentic-watch">🧩 Agentic AI Watch</h2>
+<h2 id="agentic-watch">Agentic AI Watch</h2>
 <ul>
   <li><strong>ACE checkpoint idle agents:</strong> Agent Compute Engine pauses microVMs during model thinking phases and resumes from snapshots when tool results or humans return. <a href="https://cloud.google.com/blog/topics/ai-infrastructure/introducing-agent-compute-engine-and-expanded-agent-governance" target="_blank" rel="noopener noreferrer">Google Cloud</a></li>
   <li><strong>Agent Gateway governance:</strong> Google extended Gemini for business Agent Registry, Agent Identity SPIFFE IDs, and OTel traces across Cloud Run, GKE, and forthcoming ACE preview. <a href="https://cloud.google.com/blog/topics/ai-infrastructure/introducing-agent-compute-engine-and-expanded-agent-governance" target="_blank" rel="noopener noreferrer">Governance section</a></li>
@@ -174,7 +222,7 @@
   <li><strong>Biosecurity agent partnerships:</strong> The UK AI Biosecurity Lab will apply frontier models to early outbreak detection and countermeasure design with UKHSA and MHRA partners. <a href="https://www.gov.uk/government/news/introducing-the-ai-biosecurity-lab" target="_blank" rel="noopener noreferrer">UK Cabinet Office</a></li>
 </ul>
 
-<h2 id="security-watch">🔐 AI Security Watch</h2>
+<h2 id="security-watch">AI Security Watch</h2>
 
 <div class="security-item">
   <p><strong>Issue:</strong> <em>CISA updated its October 21 PHP2Shell alert on October 23, 2026, urging immediate patches for CVE-2026-109618 and CVE-2026-109619 across PHP web stacks.</em></p>
@@ -197,27 +245,27 @@
   <p><strong>Recommended action:</strong> Align public safety claims with logged moderation outcomes and publish age-appropriate model routing documentation.</p>
 </div>
 
-<h2 id="research">📚 Research Worth Reading</h2>
+<h2 id="research">Research Worth Reading</h2>
 
-<h3>JevAgentHarness: Benchmarking, Deploying and Training Decision Models That Share Control with LLMs</h3>
+<h3 id="jevagentharness-benchmarking-deploying-and-training-decision-models-that-share-control-with-llms">JevAgentHarness: Benchmarking, Deploying and Training Decision Models That Share Control with LLMs</h3>
 <p><strong>Problem:</strong> Agent harnesses call full LLMs for many multiple-choice tool steps, inflating latency and cost without improving success.</p>
 <p><strong>Key idea:</strong> The authors fit confidence thresholds on agent trajectories so small decision models handle safe branches while LLMs retain hard cases.</p>
 <p><strong>Why developers should care:</strong> Their AgentDecision-4B model cut agent spend up to 89% with under three-point success loss on held-out tasks in reported runs.</p>
 <p><strong>Paper:</strong> <a href="https://arxiv.org/abs/2610.21412" target="_blank" rel="noopener noreferrer">arXiv:2610.21412</a></p>
 
-<h3>Stateless Language Agents: Scaling Long-Horizon Automated Research</h3>
+<h3 id="stateless-language-agents-scaling-long-horizon-automated-research">Stateless Language Agents: Scaling Long-Horizon Automated Research</h3>
 <p><strong>Problem:</strong> Long-horizon research agents replay growing histories, duplicate experiments, and burn tokens without measurable progress.</p>
 <p><strong>Key idea:</strong> Stateless Language Agents keep durable state in a harness that assigns fresh workers from summarized evidence each step.</p>
 <p><strong>Why developers should care:</strong> The SLA framework reached strong kernel baselines with over 84% fewer tokens than compared frameworks at billion-token budgets.</p>
 <p><strong>Paper:</strong> <a href="https://arxiv.org/abs/2610.07625" target="_blank" rel="noopener noreferrer">arXiv:2610.07625</a></p>
 
-<h3>From Outcomes to Steps: Reliable Success-Aware Critic Learning for Long-Horizon Language Agents</h3>
+<h3 id="from-outcomes-to-steps-reliable-success-aware-critic-learning-for-long-horizon-language-agents">From Outcomes to Steps: Reliable Success-Aware Critic Learning for Long-Horizon Language Agents</h3>
 <p><strong>Problem:</strong> Terminal-only rewards make critics miss whether intermediate actions actually raise eventual task success under sparse feedback.</p>
 <p><strong>Key idea:</strong> SCALE adds Success Value predictions and Success-GAE credit while keeping token-level PPO updates for language agents.</p>
 <p><strong>Why developers should care:</strong> Reported gains reach 4.1 percentage points in success rate across five agent benchmarks and three model backbones.</p>
 <p><strong>Paper:</strong> <a href="https://arxiv.org/html/2610.27623" target="_blank" rel="noopener noreferrer">arXiv:2610.27623</a></p>
 
-<h2 id="watch-next">🚀 What to Watch Next</h2>
+<h2 id="watch-next">What to Watch Next</h2>
 <ul>
   <li><strong>Kimi K3.1 Pro weights:</strong> Moonshot committed to releasing full Kimi K3.1 Pro weights by November 4, 2026. <em>Our read:</em> Self-hosted coding fleets may rebalance once open weights match API benchmark claims.</li>
   <li><strong>AlphaEvolve billing default:</strong> Gemini 4 Argon becomes the AlphaEvolve default on October 26, 2026, raising token prices for unset models fields. <em>Our read:</em> Pin gemini-3.8-flash explicitly until cost tests finish on Argon-evolved code.</li>
@@ -227,24 +275,32 @@
 </ul>
 
 <div class="bottom-line" id="bottom-line">
-  <h3>🎯 Bottom Line</h3>
+  <h3>Bottom Line</h3>
   <p>October 25 blended policy, models, and agent infrastructure: the UK stood up a biosecurity lab while Moonshot and Block pushed open and speech-native frontiers.</p>
   <p>Google Agent Compute Engine and OpenAI's Decisions API give builders cheaper idle sandboxes and faster routing layers for production agents.</p>
   <p>Security and compliance pressure rose through PHP2Shell patching, persuasive voice research, and multiplying state lawsuits over ChatGPT safety claims.</p>
   <p>Developers should pin AlphaEvolve models before October 26, trial Decisions for hot-path choices, and register for ACE preview while hardening PHP and voice fraud controls.</p>
 </div>
+</div>
+</article>
+
+    <section class="related-reports" data-related-reports>
+      <h2>Related reports</h2>
+      <p class="related-reports-note">Browse the <a href="../archive/index.html">archive</a> for earlier briefings.</p>
+
+    <nav class="report-pager" aria-label="Adjacent briefings"><a class="report-prev" href="2026-10-24.html">← Previous day · October 24, 2026</a> <a class="report-next" href="2026-10-26.html">Next day · October 26, 2026 →</a></nav>
+    </section>
       <p class="signature">Drafted by AI from the sources linked above. Verify details before acting on them. · <a href="https://github.com/HimanshuRamavat07/HimanshuRamavat07" target="_blank" rel="noopener noreferrer">Source repository</a></p>
     </main>
   </div>
 </div>
   <footer class="site-footer">
     <div class="site-footer-inner">
-      <div class="site-footer-brand">Daily Intelligence</div>
+      <p class="site-footer-copy">&copy; 2026 AI Daily Intelligence · Himanshu Ramavat</p>
       <div class="site-footer-links">
         <a href="https://github.com/HimanshuRamavat07/HimanshuRamavat07" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <button type="button" class="automation-info-trigger" data-open-automation-modal>Automation Info</button>
+        <button type="button" class="automation-info-trigger" data-open-automation-modal>Automation</button>
       </div>
-      <p class="site-footer-copy">&copy; 2026 Himanshu Ramavat &middot; Automated by Cursor</p>
     </div>
   </footer>
   <div class="automation-modal-overlay" id="automation-modal-overlay">
