@@ -45,7 +45,7 @@
     <section class="hero hero-archive">
       <p class="eyebrow">Technical journal</p>
       <h1>Archive<span class="logo-dot">.</span></h1>
-      <p class="subtitle">112 daily briefings. Search and filter by year, month, or topic.</p>
+      <p class="subtitle">113 daily briefings. Search and filter by year, month, or topic.</p>
     </section>
     <div class="archive-controls" data-archive-controls>
       <label class="archive-search-label">
@@ -56,6 +56,7 @@
         <label>Year
           <select id="archive-year">
             <option value="">All years</option>
+          <option value="2027">2027</option>
           <option value="2026">2026</option>
           </select>
         </label>
@@ -88,6 +89,7 @@
       </div>
     </div>
     <nav class="month-index" aria-label="Months">
+        <a class="month-chip" href="#m-2027-01" data-month-jump="2027-01">2027-01</a>
         <a class="month-chip" href="#m-2026-12" data-month-jump="2026-12">2026-12</a>
         <a class="month-chip" href="#m-2026-11" data-month-jump="2026-11">2026-11</a>
         <a class="month-chip" href="#m-2026-10" data-month-jump="2026-10">2026-10</a>
@@ -95,8 +97,18 @@
         <a class="month-chip" href="#m-2026-08" data-month-jump="2026-08">2026-08</a>
     </nav>
     <section class="archive-section" aria-labelledby="archive-heading">
-      <h2 id="archive-heading" class="archive-heading">All reports (112)</h2>
+      <h2 id="archive-heading" class="archive-heading">All reports (113)</h2>
       <div class="report-list" id="archive-report-list">
+      <a class="report-row archive-row" id="m-2027-01" href="../reports/2027-01-01.html"
+         data-date="2027-01-01" data-year="2027"
+         data-month="01" data-topics="ai,software-development,technology,startups">
+        <span class="report-row-body">
+          <span class="report-row-title">OpenAI disables Codex Git diff analytics after June opt-out bypass</span>
+        <span class="report-row-desc">Raw Git diffs left the workstation even when Codex reported analytics disabled.</span>
+        <span class="report-row-meta"><time class="report-row-date" datetime="2027-01-01">January 01, 2027</time> · <span class="report-row-mins">9 min read</span></span>
+        <span class="report-row-topics"><span class="topic-chip">AI</span><span class="topic-chip">Software &amp; Development</span><span class="topic-chip">Technology</span><span class="topic-chip">Startups</span></span>
+        </span>
+      </a>
       <a class="report-row archive-row" id="m-2026-12" href="../reports/2026-12-31.html"
          data-date="2026-12-31" data-year="2026"
          data-month="12" data-topics="ai,technology,startups">
@@ -1145,7 +1157,7 @@
   </main>
   <footer class="site-footer">
     <div class="site-footer-inner">
-      <p class="site-footer-copy">&copy; 2026 AI Daily Intelligence · Himanshu Ramavat</p>
+      <p class="site-footer-copy">&copy; 2027 AI Daily Intelligence · Himanshu Ramavat</p>
       <div class="site-footer-links">
         <a href="../feed.xml">RSS</a>
         <a href="https://github.com/HimanshuRamavat07/HimanshuRamavat07" target="_blank" rel="noopener noreferrer">GitHub</a>
